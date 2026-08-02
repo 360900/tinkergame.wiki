@@ -1,8 +1,8 @@
-# [Game Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Files)
+# [Game Files](https://github.com/360900/tinkergame/wiki/Game-Files)
 
 Of course every game has several game files, both inside the game directory and outside.
 
-**steamtinkerlaunch** offers an option to automatically open a menu with following game files and directories found, to easily open the selected ones using `xdg-open`:
+**TinkerGame** offers an option to automatically open a menu listing the following game files and directories, so you can easily open the selected ones using `xdg-open`:
 - "Gamedir"
 - "Wineprefix"
 - "Appmanifest"
@@ -10,6 +10,6 @@ Of course every game has several game files, both inside the game directory and 
 
 The menu can be opened via:
 
-- [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon)
-- [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button)
-- [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
+- [Tray-Icon](https://github.com/360900/tinkergame/wiki/Tray-Icon)
+- [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button)
+- [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line)

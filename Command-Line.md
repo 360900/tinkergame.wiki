@@ -1,9 +1,9 @@
-# [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
+# [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line)
 
-**steamtinkerlaunch** has multiple command line options.
-Several of them are also useful without steam running.
+**tinkergame** has multiple command line options.
+Several of them are also useful without Steam running.
 
-For available options please check `steamtinkerlaunch help`
+For available options, please check `tinkergame help`
 *(some more might also be available undocumented)*
 
 

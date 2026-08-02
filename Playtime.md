@@ -1,8 +1,8 @@
-# [PlayTime](https://github.com/frostworx/steamtinkerlaunch/wiki/Playtime)
+# [PlayTime](https://github.com/360900/tinkergame/wiki/Playtime)
 
-**optional logging of the netto PlayTime in seconds**
+**Optional logging of the net PlayTime in seconds**
 
-With the global config `LOGPLAYTIME` being enabled *(default)* the actual Playtime of every game run is logged in seconds per game.
+With the global config `LOGPLAYTIME` enabled *(default)*, the actual PlayTime of every game run is logged in seconds per game.
 
-Besides being informative in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu),
-it is used for the [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess)
+Besides being informative in the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu),
+it is used for the [CrashGuess](https://github.com/360900/tinkergame/wiki/Crash-Guess).

@@ -1,9 +1,9 @@
-# [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu)
+# [Global Menu](https://github.com/360900/tinkergame/wiki/Global-Menu)
 
-The global menu covers all global configuration options, means which are used for all games from one single [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Global-Config) 
+The Global Menu covers all global configuration options, which are used for all games from a single [Global Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#Global-Config) 
 
 Too many options to list them here.
 
 ![Global Menu](https://github.com/frostworx/repo-assets/blob/master/pics/Global-Menu.jpg)
 
-This menu supports [Gui-Columns](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Columns)!
+This menu supports [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)!

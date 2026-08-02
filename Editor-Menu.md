@@ -1,13 +1,13 @@
-# [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu)
+# [Editor Menu](https://github.com/360900/tinkergame/wiki/Editor-Menu)
  
-The Editor Menu is a little file selection requester giving some configuration options for selected files and can be opened
-- from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu),
-- directly as [Start Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Start-Menu)
+The Editor Menu is a small file selection requester that gives configuration options for the selected files. It can be opened
+- from the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu),
+- directly as [Start Menu](https://github.com/360900/tinkergame/wiki/Start-Menu)
 - or via [Command Line](https://github.com/frostworx/wiki/Command-Line).
 
 Available options are:
-- the selected files can be opened with a texteditor *(see #texteditor)*
-- the selected files can be hidden from the Editor Menu *(a hide file is created which is listed then as well)*
+- the selected files can be opened with a text editor *(see #texteditor)*
+- the selected files can be hidden from the Editor Menu *(a hide file is created, which is then listed as well)*
 - the selected files can be removed *(with confirmation requester)*
 - the directory of the first selected file can be opened with the system file manager using xdg-open
 
@@ -15,7 +15,7 @@ Available options are:
 
 # texteditor
 
-If xdg-open is configured as `STLEDITOR` or if the configured editor is not found, **steamtinkerlaunch** tries to autoconfigure an installed texteditor.
-*(first trying to find it through 'xdg-mime query', then check binary availability in this order: geany, gedit, leafpad, kwrite)*
+If xdg-open is configured as `STLEDITOR` or if the configured editor is not found, **TinkerGame** tries to auto-configure an installed text editor.
+*(it first tries 'xdg-mime query', then checks binary availability in this order: geany, gedit, leafpad, kwrite)*
 
-If a [Help-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Help-Url) is defined, this Url is opened automatically in the browser for the current SteamGame.
+If a [Help-Url](https://github.com/360900/tinkergame/wiki/Help-Url) is defined, it is opened automatically in the browser for the current SteamGame.

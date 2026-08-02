@@ -1,46 +1,46 @@
-# [Proton Versions](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions)
+# [Proton Versions](https://github.com/360900/tinkergame/wiki/Proton-Versions)
 
 **switch between Proton-Versions, automatically download custom Proton builds...**
 
-A specific Proton Version can be easily selected per game, by simply selecting one from an auto-generated dropdown Menu in
-the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu).
-**The selected Proton version is only used when steamtinkerlaunch was started as [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool)
-and ignored when steamtinkerlaunch was used as [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)**
+A specific Proton version can be easily selected per game by simply choosing one from an auto-generated dropdown menu in
+the [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu).
+**The selected Proton version is only used when tinkergame is started as a [Steam Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool)
+and ignored when tinkergame is used as a [Steam Launch Option](https://github.com/360900/tinkergame/wiki/Steam-Launch-Option).**
 
-The List of available Proton Versions is generated on the first **steamtinkerlaunch** launch *(in `/dev/shm`)* and recreated when a new Proton Version was added on the fly.
+The list of available Proton versions is generated on the first **tinkergame** launch *(in `/dev/shm`)* and recreated whenever a new Proton version is added on the fly.
 
-**steamtinkerlaunch** searches in the following sources for Proton Versions to generate the list:
+**tinkergame** searches the following sources for Proton versions to generate the list:
 - user installed compatibility tools *(~/.steam/steam/compatibilitytools.d/)*
 - system-wide compatibility tools *(/usr/share/steam/compatibilitytools.d)*
 - official proton versions installed via Steam in default SteamLibrary *(~/.steam/steam/steamapps/common/)*
-- official proton versions installed via Steam in additional SteamLibrary Paths *(the additional Paths are extraced from ~/.steam/steam/config/config.vdf)*
+- official proton versions installed via Steam in additional SteamLibrary Paths *(the additional paths are extracted from ~/.steam/steam/config/config.vdf)*
 - a [custom Proton List](#custom-proton-list)
 
 ##### Custom Proton List
-The optional custom Proton List `CUSTOMPROTONLIST` in [`STLCFGDIR`](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#User-Configuration)
-is used as additional source for custom Proton Versions for inclusion into the auto-generated Proton Version (dropdown) List.
+The optional custom Proton List `CUSTOMPROTONLIST` in [`STLCFGDIR`](https://github.com/360900/tinkergame/wiki/Configuration-Files#User-Configuration)
+is used as an additional source for custom Proton versions for inclusion in the auto-generated Proton version (dropdown) list.
 
 ###### Adding Entries to the Custom Proton List
 
 There are several methods to add new entries to the list
-*(besides editing it manually / via [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu))*:
+*(besides editing it manually / via [Editor Menu](https://github.com/360900/tinkergame/wiki/Editor-Menu))*:
 
 ###### Adding local Custom Proton
 a locally installed Custom Proton can be added
-- via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line): `steamtinkerlaunch addcustomproton` or just `steamtinkerlaunch acp` 
+- via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line): `tinkergame addcustomproton` or just `tinkergame acp` 
   *(accepting an absolute path to a proton executable as optional argument)*
 
-A `proton` file can be selected via file-requester
+A `proton` file can be selected via a file-requester
 and an optional "proton version name" can be entered in a separate field.
 
-###### [Download Custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton)
+###### [Download Custom Proton](https://github.com/360900/tinkergame/wiki/Download-Custom-Proton)
 
 ###### Automatic Proton version
-Using the variable `WANTPROTON` in configs and tweaks it is possible to automatically request a specific proton version to be used with the corresponding game.
-If `AUTOPULLPROTON` is enabled *(it is by default)* **steamtinkerlaunch** will automatically download the specific proton version and install it.
+Using the variable `WANTPROTON` in configs and tweaks, it is possible to automatically request a specific proton version to be used with the corresponding game.
+If `AUTOPULLPROTON` is enabled *(it is by default)* **tinkergame** will automatically download the specific proton version and install it.
 
-###### Switching the Proton version for all games using **steamtinkerlaunch**
-This can be simply done via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line).
-**Example:*
+###### Switching the Proton version for all games using **tinkergame**
+This can be simply done via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line).
+**Example:**
 
-`steamtinkerlaunch set USEPROTON all "Proton-6.18-GE-2"`
+`tinkergame set USEPROTON all "Proton-6.18-GE-2"`

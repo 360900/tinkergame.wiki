@@ -1,9 +1,9 @@
-# [Zink](https://github.com/frostworx/steamtinkerlaunch/wiki/Zink)
+# [Zink](https://github.com/360900/tinkergame/wiki/Zink)
 
-*(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
+*(in [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu) and [Game Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#Game-Config))*
 - `USEZINK`: set to 1 to enable Zink support for a game.
 
-Using Zink OpenGL games are rendered via Vulkan.
-This feature is only available via mesa _(AMD/Intel)_
+With Zink, OpenGL games are rendered via Vulkan.
+This feature is only available via Mesa _(AMD/Intel)_.
 
-Enabling Zink is also possible by simply adding the game to the "Zink" [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections).
+Enabling Zink is also possible by simply adding the game to the "Zink" [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections)..

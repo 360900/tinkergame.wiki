@@ -1,35 +1,37 @@
-# [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool)
+# [Steam Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool)
 
 ## Overview
-To add SteamTinkerLaunch as a compatibility tool, simply run `steamtinkerlaunch compat add`. If SteamTinkerLaunch is not on your PATH, you can run the script with `./path/to/steamtinkerlaunch compat add`. Once added, Steam will need to be restarted for SteamTinkerLaunch to become available, as with any other third-party compatibility tool. 
+To use TinkerGame as a Steam Compatibility Tool, run `tinkergame compat add`. If TinkerGame is not on your PATH, you can run the script with `./path/to/tinkergame compat add`. Once added, Steam will need to be restarted for TinkerGame to become available, as with any other third-party compatibility tool. 
 
-![Steam-Compatibility-Tool](https://github.com/frostworx/repo-assets/blob/master/gifs/Steam-Compatibility-Tool.gif)
+When TinkerGame is selected as the compatibility tool for a game, Steam will **always** download the **Windows** release. The Proton version to use with a game can be selected from the Game Menu within TinkerGame.
 
-When selecting SteamTinkerLaunch as a compatibility tool for a game, Steam will **always** download the **Windows** release. The Proton version to use a game with can be selected from the Game Menu within SteamTinkerLaunch.
-
-If you want to use SteamTinkerLaunch with a native Linux game, you can use the [Steam Launch Option](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Steam-Launch-Option).
+If you want to use TinkerGame with a native Linux game, use the [Steam Launch Option](https://github.com/360900/tinkergame/wiki/Steam-Launch-Option) instead.
 
 ## Command-Line Usage
-SteamTinkerLaunch can be configurated as Steam Compatibility Tool simply by using the **steamtinkerlaunch** built-in [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) options:
-- `steamtinkerlaunch compat add` - adds SteamTinkerLaunch to `/path/to/steam/compatibilitytools.d/SteamTinkerLaunch`
-- `steamtinkerlaunch compat del` - removes SteamTinkerLaunch from `/path/to/steam/compatibilitytools.d/SteamTinkerLaunch`
-- `steamtinkerlaunch compat (get)` checks the state of `/path/to/steam/compatibilitytools.d/SteamTinkerLaunch`
+TinkerGame can be configured as a Steam Compatibility Tool with the built-in [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) options:
+- `tinkergame compat add` - adds TinkerGame to the Steam `compatibilitytools.d` folder
+- `tinkergame compat del` - removes TinkerGame from the Steam `compatibilitytools.d` folder
+- `tinkergame compat get` - checks whether TinkerGame is installed as a Compatibility Tool and where its symlink points
 
-The `add` command will create a symlink to the `steamtinkerlaunch` script from wherever it was installed (such as `/usr/bin/steamtinkerlaunch` or `~/stl/prefix/steamtinkerlaunch`) to the Steam `compatibilitytools.d` folder. It will also create two other files: `toolmanifest.vdf` which contains information needed for Steam to properly execute SteamTinkerLaunch as a compatibility tool, and `compatibilitytool.vdf` which tells Steam some information about SteamTinkerLaunch (such as what internal name and display name to use).
+Running `compat add` creates a TinkerGame directory inside Steam's `compatibilitytools.d` folder and:
+- symlinks the `tinkergame` script into it (from wherever it was installed, such as `/usr/bin/tinkergame` or `~/tg/prefix/tinkergame`)
+- writes a `toolmanifest.vdf` containing the commandline Steam needs to launch TinkerGame
+- writes a `compatibilitytool.vdf` describing the tool to Steam, including the internal name `Proton-tg` (used for Non-Steam shortcut assignments too)
+
+The `Generic` menu entry `Steam-Tools`/`add as Steam Compatibility Tool` does the same thing from inside the GUI.
 
 ## Global Usage
-It is possible to use SteamTinkerLaunch globally as the default compatibility tool if you want, though users in the past have reported in the past that this may not work ([#278 (comment)]((https://github.com/sonic2kk/steamtinkerlaunch/issues/278#issuecomment-932826852))), likely due to a Steam client bug.
+It is possible to use TinkerGame globally as the default compatibility tool if you want, though users in the past have reported that this may not work ([#278 (comment)](https://github.com/360900/tinkergame/issues/278#issuecomment-932826852)), likely due to a Steam client bug.
 
-If you run into this issue, you can fix it manually by opening the `/path/to/steam/config/config.vdf` file, and updating the `name` field for the `0` entry under `CompatToolMapping`. This block of the config file defines which AppIDs use which compatibility tools (determined by the `name` field). In this case, `0` refers to the default compatibility tool, and the `name` field should be updated to `Proton-stl`, which is the name defined in SteamTinkerLaunch's `/path/to/steam/compatibilitytools.d/SteamTinkerLaunch/compatibilitytool.vdf` file.
+If you run into this issue, you can fix it manually by opening the `/path/to/steam/config/config.vdf` file, and updating the `name` field for the `0` entry under `CompatToolMapping`. This block of the config file defines which AppIDs use which compatibility tools (determined by the `name` field). In this case, `0` refers to the default compatibility tool, and the `name` field should be updated to `Proton-tg`, which is the internal name defined in the `compatibilitytool.vdf` written by `tinkergame compat add`:
 ```
 "CompatToolMapping"
 {
 	"0"
 	{
-		"name"		"Proton-stl"
+		"name"		"Proton-tg"
 		"config"		""
 		"Priority"		"75"
 	}
 }
 ```
-

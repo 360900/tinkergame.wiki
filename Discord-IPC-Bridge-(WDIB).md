@@ -1,8 +1,8 @@
 # Discord IPC Bridge
 
-The [Wine Discord IPC Bridge](https://github.com/0e4ef622/wine-discord-ipc-bridge) (WDIB) is a program that enables other programs which are running under Wine to send its own Rich Presence data to a Linux Discord client.  It works by bridging the gap between Windows named pipes (`\\.\pipe\discord-ipc-0`) and Unix domain sockets (`/run/user/$UID/discord-ipc-0`).
+The [Wine Discord IPC Bridge](https://github.com/0e4ef622/wine-discord-ipc-bridge) (WDIB) is a program that enables other programs which are running under Wine to send their own Rich Presence data to a Linux Discord client. It works by bridging the gap between Windows named pipes (`\\.\pipe\discord-ipc-0`) and Unix domain sockets (`/run/user/$UID/discord-ipc-0`).
 
-Steamtinkerlaunch can automate this process using `USE_WDIB` in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Default Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Default-Menu).
+TinkerGame can automate this process using `USE_WDIB` in the [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu) and [Default Menu](https://github.com/360900/tinkergame/wiki/Default-Menu).
 
 <details><summary>Screenshots</summary><p>
 
@@ -41,21 +41,21 @@ Flatpak Steam may or may not need [permission](https://flathub.org/apps/details/
 
 ## Caveats to WDIB
 
-The project has noted itself to be a proof-of-concept and is still undergoing some development process, with a goal to eventually support Snap as well. As such, it has a few [caveats](https://github.com/frostworx/steamtinkerlaunch/issues/511) and [issues](https://github.com/0e4ef622/wine-discord-ipc-bridge/issues?q=is%3Aissue).
+The project has noted itself to be a proof-of-concept and is still undergoing some development process, with a goal to eventually support Snap as well. As such, it has a few [caveats](https://github.com/360900/tinkergame/issues/511) and [issues](https://github.com/0e4ef622/wine-discord-ipc-bridge/issues?q=is%3Aissue).
 
-First of all, it only works with games that officially supports Rich Presence Data through the `\\.\pipe\discord-ipc-0` pipe. It does nothing for games that does not support it.
+First of all, it only works with games that officially support Rich Presence Data through the `\\.\pipe\discord-ipc-0` pipe. It does nothing for games that do not support it.
 
-Second, it has been tested on certain systems (currently mainly affects Arch-based distribution) to sometimes prevent the launching of the game until the pipe terminal window is closed.
+Second, it has been tested on certain systems (currently mainly affects Arch-based distributions) to sometimes prevent the launching of the game until the pipe terminal window is closed.
 
 Lastly, there may be issues involving mixing and matching of native vs flatpak Steam and Discord.
 
 ## Alternative (rpc-wine)
 
-You can also use the older [rpc-wine](https://github.com/mellowagain/rpc-wine) bridge as well, although this isn't supported directly by steamtinkerlaunch. Following [this guide](https://libredd.it/r/linux_gaming/comments/mcy80d/enabling_discord_rpc/), you can use the rpc-wine by:
+You can also use the older [rpc-wine](https://github.com/mellowagain/rpc-wine) bridge, although this isn't supported directly by tinkergame. Following [this guide](https://libredd.it/r/linux_gaming/comments/mcy80d/enabling_discord_rpc/), you can use the rpc-wine by:
 
 1. Download the [latest release](https://github.com/mellowagain/rpc-wine/releases) ([direct link](https://github.com/mellowagain/rpc-wine/releases/download/1.0.0/rpc-wine.tar.gz))
 2. Extract it to a directory readable by Steam
-3. Add the dll path to the game's [environment variable](https://github.com/frostworx/steamtinkerlaunch/wiki/ENV-Variables) (`WINEDLLPATH=$WINEDLLPATH:/path/to/discord-rpc/bin64:/path/to/discord-rpc/bin32`)
+3. Add the dll path to the game's [environment variable](https://github.com/360900/tinkergame/wiki/ENV-Variables) (`WINEDLLPATH=$WINEDLLPATH:/path/to/discord-rpc/bin64:/path/to/discord-rpc/bin32`)
 4. Add the dll override `discord-rpc=n,b` (can also be added manually using winetricks/protontricks)
 
 <details><summary>Example</summary><p>

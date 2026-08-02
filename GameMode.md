@@ -1,17 +1,17 @@
 
-# [GameMode](https://github.com/frostworx/steamtinkerlaunch/wiki/GameMode)
-**There have been reports of this preventing other options such as cheat-engine and GDB debugging. See this [issue](https://github.com/frostworx/steamtinkerlaunch/issues/378) for example**
+# [GameMode](https://github.com/360900/tinkergame/wiki/GameMode)
+**There have been reports of this preventing other options such as cheat-engine and GDB debugging. See this [issue](https://github.com/360900/tinkergame/issues/378) for example**
 
 *(Project Page: [gamemode](https://github.com/FeralInteractive/gamemode))* 
-*(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
+*(in [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu) and [Game Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#Game-Config))*
 
-Really cool tool by Linux game porting company Feral. You can tweak many options such as:
+Really cool tool by the Linux game porting company Feral. You can tweak many options such as:
 * CPU governor
 * I/O priority
 * Process niceness
 * Kernel scheduler (SCHED_ISO)
 * Screensaver inhibiting
 * GPU performance mode (NVIDIA and AMD), GPU overclocking (NVIDIA)
-* Custom scripts for game launch and game end (EX: Stop the desktop compositor on game launch and resume it when the game quits or disable a second monitor and then enable)
+* Custom scripts for game launch and game end (e.g. stop the desktop compositor on game launch and resume it when the game quits, or disable a second monitor and re-enable it)
 
 `USEGAMEMODERUN`: set to 1 to start the game with gamemoderun

@@ -1,5 +1,4 @@
-# [Urls](https://github.com/frostworx/steamtinkerlaunch/wiki/Urls)
+# [Urls](https://github.com/360900/tinkergame/wiki/Urls)
 
-Every Url used in **steamtinkerlaunch** can be easily found *(and changed if required)* in the 
-Urls [Category Menus](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
-This category menu supports [Gui-Columns](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Columns)!
+Every URL used in **tinkergame** can be easily found *(and changed if required)* in the Urls [Category Menus](https://github.com/360900/tinkergame/wiki/Category-Menus).
+This category menu supports [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)!

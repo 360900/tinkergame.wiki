@@ -1,42 +1,42 @@
-# [Gui](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui)
+# [GUI](https://github.com/360900/tinkergame/wiki/Gui)
 
-**steamtinkerlaunch** uses [Yad](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad) for the gui
+**TinkerGame** uses [Yad](https://github.com/360900/tinkergame/wiki/Yad) for the GUI.
 
-In the `Gui` [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
+In the `Gui` [Category Menu](https://github.com/360900/tinkergame/wiki/Category-Menus)
 the following options and components can be configured *(list might be incomplete)*
 
-* [Language](https://github.com/frostworx/steamtinkerlaunch/wiki/Multi-Language-Support)
-* [Start Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Start-Menu)
-* [Wait-Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Wait-Requester)
-* [Toggle Open Windows](https://github.com/frostworx/steamtinkerlaunch/wiki/Toggle-Open-Windows)
-* [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon)
-* [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier)
-* [Game Data](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Data)
-* [Game Pictures](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Pictures)
-* [Game-Desktop-Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Desktop-Files)
-* [Game Launcher](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Launcher)
+* [Language](https://github.com/360900/tinkergame/wiki/Multi-Language-Support)
+* [Start Menu](https://github.com/360900/tinkergame/wiki/Start-Menu)
+* [Wait-Requester](https://github.com/360900/tinkergame/wiki/Wait-Requester)
+* [Toggle Open Windows](https://github.com/360900/tinkergame/wiki/Toggle-Open-Windows)
+* [Tray-Icon](https://github.com/360900/tinkergame/wiki/Tray-Icon)
+* [Notifier](https://github.com/360900/tinkergame/wiki/Notifier)
+* [Game Data](https://github.com/360900/tinkergame/wiki/Game-Data)
+* [Game Pictures](https://github.com/360900/tinkergame/wiki/Game-Pictures)
+* [Game-Desktop-Files](https://github.com/360900/tinkergame/wiki/Game-Desktop-Files)
+* [Game Launcher](https://github.com/360900/tinkergame/wiki/Game-Launcher)
 
-![Gui](https://github.com/frostworx/repo-assets/blob/master/pics/Gui.jpg)
+![GUI](https://github.com/frostworx/repo-assets/blob/master/pics/Gui.jpg)
 
-This category menu supports [Gui-Columns](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Columns)!
+This category menu supports [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)!
 
-For additional info for above or further gui options see also
+For additional information on the options above or further GUI options, see also:
 
-# [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
-* [Multiple Extra Buttons](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) are available from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
-* [Category Menus](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
-* [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)
-* [Default Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Default-Menu)
-* [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu)
-* [Favorites Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Favorites-Menu)
-* [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu)
+# [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
+* [Multiple Extra Buttons](https://github.com/360900/tinkergame/wiki/Extra-Button) are available from the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
+* [Category Menus](https://github.com/360900/tinkergame/wiki/Category-Menus)
+* [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu)
+* [Default Menu](https://github.com/360900/tinkergame/wiki/Default-Menu)
+* [Global Menu](https://github.com/360900/tinkergame/wiki/Global-Menu)
+* [Favorites Menu](https://github.com/360900/tinkergame/wiki/Favorites-Menu)
+* [Editor Menu](https://github.com/360900/tinkergame/wiki/Editor-Menu)
 
 and
 
-* [Gui Options Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Options-Menu)
-* [Gui Sort Order](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Sort-Order)
-* [Gui Window Size](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Window-Size)
-* [Gui-Hide-Categories](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Hide-Categories)
-* [Gui-Columns](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Columns)
-* [F1-Hotkey](https://github.com/frostworx/steamtinkerlaunch/wiki/F1-Hotkey): F1-Hotkey
+* [GUI Options Menu](https://github.com/360900/tinkergame/wiki/Gui-Options-Menu)
+* [GUI Sort Order](https://github.com/360900/tinkergame/wiki/Gui-Sort-Order)
+* [GUI Window Size](https://github.com/360900/tinkergame/wiki/Gui-Window-Size)
+* [GUI-Hide-Categories](https://github.com/360900/tinkergame/wiki/Gui-Hide-Categories)
+* [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)
+* [F1-Hotkey](https://github.com/360900/tinkergame/wiki/F1-Hotkey): F1-Hotkey
 

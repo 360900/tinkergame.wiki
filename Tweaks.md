@@ -1,10 +1,10 @@
-# [Tweaks](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks)
+# [Tweaks](https://github.com/360900/tinkergame/wiki/Tweaks)
 
-Tweaks *(minimal configurations to make a game functional)* can be installed *(to /usr/share/steamtinkerlaunch/tweaks)* from the optional external repo [steamtinkerlaunch-tweaks](https://github.com/frostworx/steamtinkerlaunch-tweaks)
+Tweaks *(minimal configurations to make a game functional)* can be installed *(to /usr/share/tinkergame/tweaks)* from the optional external repo [tinkergame-tweaks](https://github.com/sonic2kk/steamtinkerlaunch-tweaks).
 
-If a game tweak in this dir is found steamtinkerlaunch loads that tweak before starting the game
-and opens a [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier)
+If a game tweak is found in this directory, tinkergame loads that tweak before starting the game
+and opens a [Notifier](https://github.com/360900/tinkergame/wiki/Notifier).
 
-Support for user defined tweaks is still built in, but unlikely it is worth any documentation.
+Support for user-defined tweaks is still built in, but it is unlikely to be worth any documentation.
 
-for SBS-Tweaks see [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR)
+For SBS-Tweaks, see [SBS-VR](https://github.com/360900/tinkergame/wiki/Side-by-Side-VR).

@@ -1,11 +1,11 @@
-# [VR](https://github.com/frostworx/steamtinkerlaunch/wiki/VR)
+# [VR](https://github.com/360900/tinkergame/wiki/VR)
 
-VR is one of the available categories in the [Category Menus](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
-This category menu supports [Gui-Columns](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Columns)!
+VR is one of the available categories in the [Category Menus](https://github.com/360900/tinkergame/wiki/Category-Menus).
+This category menu supports [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)!
 
-- [Flat2VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Flat2VR)
-- [Side by Side VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR)
-- [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR)
+- [Flat2VR](https://github.com/360900/tinkergame/wiki/Flat2VR)
+- [Side by Side VR](https://github.com/360900/tinkergame/wiki/Side-by-Side-VR)
+- [OpenVR-FSR](https://github.com/360900/tinkergame/wiki/OpenVR-FSR)
 
-**For a comprehensive Software Status of VR on linux [this wiki](https://gitlab.com/vr-on-linux/VR-on-Linux) is highly recommended!**
+**For a comprehensive Software Status of VR on Linux, [this wiki](https://gitlab.com/vr-on-linux/VR-on-Linux) is highly recommended!**
 

@@ -1,11 +1,11 @@
-# [Gui-Columns](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Columns)
+# [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)
 
-Several **steamtinkerlaunch** windows allow to use multiple columns.
-The column number is stored in above config files as well and can be changed either manually via texteditor or using [F1-Hotkey](https://github.com/frostworx/steamtinkerlaunch/wiki/F1-Hotkey)
+Several **TinkerGame** windows allow you to use multiple columns.
+The column number is also stored in the config files above and can be changed manually with a text editor or using the [F1-Hotkey](https://github.com/360900/tinkergame/wiki/F1-Hotkey)
 
-* [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)
-* [Default Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Default-Menu)
-* [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu)
-* [Favorites Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Favorites-Menu)
+* [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu)
+* [Default Menu](https://github.com/360900/tinkergame/wiki/Default-Menu)
+* [Global Menu](https://github.com/360900/tinkergame/wiki/Global-Menu)
+* [Favorites Menu](https://github.com/360900/tinkergame/wiki/Favorites-Menu)
 
-![Gui-Columns](https://github.com/frostworx/repo-assets/blob/master/pics/Gui-Columns.jpg)
+![GUI-Columns](https://github.com/frostworx/repo-assets/blob/master/pics/Gui-Columns.jpg)

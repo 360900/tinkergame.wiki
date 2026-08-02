@@ -1,10 +1,10 @@
-# [PEV - PE32 file analysis](https://github.com/frostworx/steamtinkerlaunch/wiki/PEV-PE32-file-analysis)
+# [PEV - PE32 file analysis](https://github.com/360900/tinkergame/wiki/PEV-PE32-file-analysis)
 
-[pev](https://github.com/merces/pev) is a mighty PE file analysis toolkit, which allows to analyse and/or extract windows exe files easily.
+[pev](https://github.com/merces/pev) is a mighty PE file analysis toolkit, which allows you to analyse and/or extract Windows exe files easily.
 
-**steamtinkerlaunch** allows to use multiple of its tools to automatically extract data (and files) from the corresponding game exe:
-All tools can be enabled per game separately under the [Tools](https://github.com/frostworx/steamtinkerlaunch/wiki/Tools) [category](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
-of the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu).
+**tinkergame** allows you to use multiple of its tools to automatically extract data (and files) from the corresponding game exe:
+All tools can be enabled per game separately under the [Tools](https://github.com/360900/tinkergame/wiki/Tools) [category](https://github.com/360900/tinkergame/wiki/Category-Menus)
+of the [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu).
 
 Currently supported tools are:
 - `peldd` _(shows library dependencies for a given PE file)_
@@ -17,8 +17,8 @@ Currently supported tools are:
 
 _(see project page for details)_
 
-Every enabled tool will automatically extract its data into its correpsonding subdirectory under `~/.config/steamtinkerlaunch/games/pev/$TOOLNAME/$SteamAppId/`
-even before the **steamtinkerlaunch** [Wait Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Wait-Requester) appears.
-The tools are started forked _(so using `&`)_ and therefore do not block the further progress and are skipped automatically, if the destination file already exists.
+Every enabled tool will automatically extract its data into its corresponding subdirectory under `~/.config/tinkergame/games/pev/$TOOLNAME/$SteamAppId/`
+even before the **tinkergame** [Wait Requester](https://github.com/360900/tinkergame/wiki/Wait-Requester) appears.
+The tools are started forked _(so using `&`)_ and therefore do not block the further progress; they are also skipped automatically if the destination file already exists.
 
-All supported tools can be used automatically on the game exe, by dropping the game into a "PEV" [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
+All supported tools can be used automatically on the game exe, by dropping the game into a "PEV" [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections).
