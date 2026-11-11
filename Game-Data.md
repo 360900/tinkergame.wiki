@@ -5,9 +5,11 @@ Both [Game Pictures](https://github.com/360900/tinkergame/wiki/Game-Pictures) an
 *(for the [Game Launcher](https://github.com/360900/tinkergame/wiki/Game-Launcher))* are auto-generated or downloaded
 on each game start by default, but can also be batch created via the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line):
 
-- `tinkergame update gamedata` *(updates missing desktopfiles and pictures of installed games and exits - depending on the missing files this might need some time)*
-- `tinkergame update gamedata $APPID` *(updates missing desktopfiles and picture for game `$APPID`)*
-- `tinkergame update allgamedata` *(updates missing desktopfiles and pictures of **all** games in 'sharedconfig.vdf' and exit - depending on the missing files this might need some time)*
+- for all installed games *(depending on the missing files this might need some time)*
+- for a single game
+- for **all** games in 'sharedconfig.vdf' *(depending on the missing files this might need some time)*
+
+See the UPDATE section of `tinkergame help` for the commands.
 
 ## Steam Deck Compatibility
 TinkerGame also fetches Steam Deck compatibility information. This is fetched from `https://store.steampowered.com/saleaction/ajaxgetdeckappcompatibilityreport?nAppID=`, where the AppID parameter is based on the current game's AppID. This returns a JSON response, and the raw response is stored at `STLCFGDIR/games/deckinfo/<appid>-deckcompatrating.json`.

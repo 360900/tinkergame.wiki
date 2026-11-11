@@ -18,8 +18,8 @@ Both extracting the raw data and extracting the metadata can optionally be
 - for all owned games
 via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line)
 
-Appending any additional argument forcefully updates the raw data and the [Metadata](https://github.com/360900/tinkergame/wiki/Metadata-Support)
-*( so f.e. `tinkergame caim o F` to update all raw data and metadata info for all owned games)*
+The raw data and the [Metadata](https://github.com/360900/tinkergame/wiki/Metadata-Support) can also be forcefully updated, f.e. for all owned games
+*(see the META section of `tinkergame help`)*
 
 *(be aware that extracting the data for many files can take a long time - >30min for ~6500 SteamAppIds when testing)*
 

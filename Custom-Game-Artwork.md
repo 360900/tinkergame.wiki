@@ -15,16 +15,14 @@ Not all artwork is mandatory, you only need to select or input the paths to the 
 
 ## Usage
 ### GUI
-You can open the GUI for setting the artwork with `tinkergame setgameart <app_id>` and no other arguments. From the GUI you can click on the file picker which will allow you to browse to your images.
+You can open the GUI for setting the artwork for a game from the command line *(see the ARTWORK section of `tinkergame help`)*. From the GUI you can click on the file picker which will allow you to browse to your images.
 
 This is a standard GTK filepicker, meaning you can press Ctrl+L to bring up a textbox where you can manually enter a path to your file. You can also drag files into this dialog which will open the folder where the file is located, and highlight that file.
 
 Similarly, you can also drag the images you wish to use onto the file picker button itself, negating the need to browse to the file at all.
 
 ### Command Line
-It is also possible to use this functionality from the command line. The arguments and shorthands used are detailed on the `tinkergame help` page. By default, if no flag on how to set the art is provided, it will default to `--copy`.
-
-An example command may look something like this: `tinkergame sga 206440 --logo="/home/gaben/Pictures/GameGrids/206440/logo.png"`
+It is also possible to use this functionality from the command line, by passing the AppID and the absolute paths to the artwork files. The arguments are detailed in the ARTWORK section of `tinkergame help`. By default, if no method for setting the art is chosen, the files are copied.
 
 It is a good idea to surround your file paths with quotes, especially if they contain spaces!
 
@@ -35,7 +33,7 @@ TinkerGame will not validate the AppID to ensure it is a valid game. This is for
 There are various ways to find out the AppID for a game:
 - The store page URL
 - The game files directory's `steam_appid.txt`
-- TinkerGame's built-in command: `tinkergame gi <game name>`
+- TinkerGame's built-in AppID lookup *(see the GET section of `tinkergame help`)*
 - Within Steam under a game's Properties -> Updates
 
 ### Restart Steam

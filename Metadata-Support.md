@@ -34,7 +34,7 @@ Temporary vdf files created during [Steam First Time Setup](https://github.com/3
 Additionally, a symlink with the `GAMENAME` is created on `closeSTL` under `eval/title`.
 
 ##### Storing Metadata
-When metadata is created via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) *(either directly using the `meta` argument or indirectly the `menu` command line argument)*
+When metadata is created via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) *(see the META section of `tinkergame help`)*
 only the `GAMEID`, `GAMENAME`, [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix) and the `GAMEDIR` are created/updated,
 as `GAMEEXE`, `GAMEWINDOW` and any other values are simply not available outside Steam.
 When launching a game via Steam using **tinkergame** *(here it doesn't matter if the game is actually started, or if the user exits the launch via tinkergame)*,

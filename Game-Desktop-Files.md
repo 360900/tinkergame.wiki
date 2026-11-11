@@ -23,13 +23,10 @@ The desktop file can be created as
 
 by
 - setting `CREATEDESKTOPICON` in the [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu) to the corresponding value
-- appending the corresponding value to the createdesktopicon|cdi [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) option
-  Example:
-  `tinkergame cdi 780280 3`
-  creates an internal desktop file, if not available and then creates a Desktop file and an Application Menu for "Summer Funland" (780280).
+- passing the corresponding value to the desktop icon [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) option *(see the GAME section of `tinkergame help`)*
+  This creates an internal desktop file, if not available, and then the requested Desktop file and/or Application Menu item for the game.
   If the [Metadata Support](https://github.com/360900/tinkergame/wiki/Metadata-Support) for a game exists and has a valid `GAMENAME`,
   the correct game title can be used instead of the [SteamAppID](https://github.com/360900/tinkergame/wiki/SteamAppID) as well.
   
-  Alternatively `all` can be used instead of the [SteamAppID](https://github.com/360900/tinkergame/wiki/SteamAppID),
-  which will create the corresponding [game icon](https://github.com/360900/tinkergame/wiki/Game-Icons) and desktopfile for every [SteamAppID](https://github.com/360900/tinkergame/wiki/SteamAppID) found`
-  with the mode provided as the second argument *(not recommended as it is slow!)*
+  It is also possible to create the corresponding [game icon](https://github.com/360900/tinkergame/wiki/Game-Icons) and desktopfile
+  for every [SteamAppID](https://github.com/360900/tinkergame/wiki/SteamAppID) found at once *(not recommended as it is slow!)*

@@ -6,7 +6,7 @@ TinkerGame v14.0.20231018-1 and above offers significant integration with [Steam
 
 SteamGridDB offers a number of filters when searching for game art, and TinkerGame allows you to set these filters on the Global Menu.
 
-When downloading artwork, TinkerGame will search SteamGridDB for the **best match** and return the first one it gets back each time. If you are unhappy with the artwork chosen, you can manually overwrite it in the Steam grids folder, which you can access with `tinkergame opengridfolder`.
+When downloading artwork, TinkerGame will search SteamGridDB for the **best match** and return the first one it gets back each time. If you are unhappy with the artwork chosen, you can manually overwrite it in the Steam grids folder, which TinkerGame can open for you *(see the ARTWORK section of `tinkergame help`)*.
 
 If you make frequent use of SteamGridDB and enjoy their service, please consider supporting them! This integration would not be possible without their awesome endpoints and the community that submit artworks.
 
@@ -16,7 +16,7 @@ Once artwork is downloaded, Steam will have to be restarted before it can pick u
 ### API Key
 To use the [SteamGridDB](https://www.steamgriddb.com) integration, an individual API key has to be created. This is free, though requires a SteamGridDB account, and can be done on your SteamGridDB Profile Preferences section.
 
-You can enter this API key on the [Global Menu](https://github.com/360900/tinkergame/wiki/Global-Menu), under the "SteamGridDB Api Key" field, or by setting the `SGDBAPIKEY` variable in the [Global Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#Global-Config). It can also be set via the commandline with `tinkergame set SGDBAPIKEY global <apikey>`.
+You can enter this API key on the [Global Menu](https://github.com/360900/tinkergame/wiki/Global-Menu), under the "SteamGridDB Api Key" field, or by setting the `SGDBAPIKEY` variable in the [Global Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#Global-Config). It can also be set globally via the commandline *(see `tinkergame help`)*.
 
 ### Dependencies
 SteamGridDB integration requires the `jq` dependency. Make sure you have this installed before trying to use SteamGridDB. On many distributions including SteamOS, this should already be installed.
@@ -39,11 +39,11 @@ You can also tell TinkerGame how to manage games which already have grids in the
 **NOTE**: When TinkerGame sets its own *internal* game picture (seen on the Main Menu, Game Menu, and other places), this is downloaded directly from Steam. However, for Non-Steam Games, it will use the game's hero artwork in the Steam grid folder if it exists.
 
 ### Per-Game GUI
-There is a command to open a GUI to download SteamGridDB artwork for a given game. Running `tinkergame sgdb <appid>` will open a GUI.
+There is a command to open a GUI to download SteamGridDB artwork for a given game *(see the ARTWORK section of `tinkergame help`)*.
 
 ![image](https://github.com/360900/tinkergame/assets/7917345/f8eb4b62-6c38-4e99-b0f2-aef7fa09c3b6)
 
-This GUI is a frontend for the command line usage below; the information entered here is automatically passed as parameters to the command. It functions identically to the command line usage.
+This GUI is a frontend for the command line usage below; the information entered here is automatically passed to the command. It functions identically to the command line usage.
 
 ### Commandline Usage
 You can download artwork from SteamGridDB for all owned games, all installed games, or on a per-game basis from the commandline.
@@ -53,68 +53,19 @@ Commandline usage will respect any configuration set in the Global Menu, but som
 This command will search SteamGridDB for, and download, all artwork types enabled on the Global Menu that it can find. If you have disabled, for example, hero artwork, then this command will not download that artwork type. Make sure you configure your artwork preferences on the Global Menu beforehand.
 
 #### Single Game
-To download artwork for a single game, you can use the `steamgriddb` command, or its `sgdb` shorthand. Below is the list of flags that can be passed to the command, along with some background on them. You can also review this at any time from the help screen using `tinkergame help`.
+Artwork for a single game can be downloaded by giving TinkerGame an ID to search SteamGridDB with. The available options are listed in the ARTWORK section of `tinkergame help`. They cover:
 
-| Flag | Description | Example |
-|------|-------------|---------|
-| `--search-id` | The ID to search SteamGriDB with. Assumed to be a Steam Store AppID by default. | `--search-id="22330"` |
-| `--search-name` | Search SteamGridDB for a Game ID and return its best match using this name. This will automatically apply the `--nonsteam` option, however you **must** specify the `--filename-appid` when using this option since it will search using the SteamGridDB Game ID internally. | `--search-name="A Hat in Time"` |
-| `--filename-appid` | The ID to use in the filename. If searching on SteamGridDB Game ID, you'll need to give the Steam AppID of a game (for Non-Steam Games, this is the AppID of the game in your library, **not** the store AppID). | `--filename-appid="402857602"` |
-| `--steam` | Tell SteamGridDB that you're searching on Steam Store AppID. This is set by default, but you may want to explicitly set this every so often. This flag takes no values. | N/A. |
-| `--nonsteam` | Tell SteamGridDB that you're searching on SteamGridDB Game ID. This needs to be set if, for example, you're setting artwork for a Non-Steam Game. This flag takes no values. | N/A. |
-| `--apply` | Save this artwork to Steam
+- **Search ID** - The ID to search SteamGridDB with. Assumed to be a Steam Store AppID by default, but it can also be a SteamGridDB Game ID.
+- **Search name** - Search SteamGridDB for a Game ID and use its best match for this name. This implies searching on a SteamGridDB Game ID, so you **must** also give the filename AppID.
+- **Filename AppID** - The ID to use in the filename. If searching on SteamGridDB Game ID, you'll need to give the Steam AppID of a game (for Non-Steam Games, this is the AppID of the game in your library, **not** the store AppID). When searching on a Steam AppID, the search ID is used to name the file automatically.
+- **Steam or Non-Steam search** - Whether the search ID is a Steam Store AppID (the default) or a SteamGridDB Game ID. The latter needs to be set if, for example, you're setting artwork for a Non-Steam Game.
+- **Apply** - Save this artwork to Steam.
+- **Existing artwork handling** - Skip, back up or replace existing artwork for the game, overriding the Global Menu setting.
 
-Here is a very basic example to show how to download artwork for the game "Geometry Wars: Retro Evolved" and apply it immediately to the Steam Client. This game currently has very little artwork by default on Steam which is why it has been chosen for this example. The command assumes no artwork is already downloaded for the game.
-
-```bash
-tinkergame sgdb --search-id="8400" --apply
-```
-
-Below are some examples of the command, to better illustrate how you might want to use it.
-
-**Get artwork for game in Steam library using Steam AppID**
-```bash
-# Download artwork for "The Elder Scrolls IV: Oblivion Game of the Year Edition" using its Steam AppID
-# Note that the filename AppID is not specified. We use Search ID to name the file automatically as it is the Steam AppID
-tinkergame sgdb --search-id="22330" --steam --apply --skip-existing
-```
-
-**Get artwork for game in Steam library using SteamGridDB Game ID**
-```bash
-# Download artwork for "The Elder Scrolls IV: Oblivion Game of the Year Edition" using its SteamGridDB Game ID
-# Searches using the SteamGridDB Game ID but since the game is owned on Steam, name it after the actual Steam AppID
-tinkergame sgdb --search-id="5258102" --filename-appid="22330" --nonsteam --apply --skip-existing
-```
-
-**Get artwork for Non-Steam Game that is available on Steam using Steam AppID**
-```bash
-# Download artwork for "The Elder Scrolls IV: Oblivion Game of the Year Edition" using its Steam AppID despite it being added as a shortcut
-# Assumes this is a Non-Steam Game (shortcut) but we're searching on the Steam AppID, yet naming the file after the Non-Steam AppID in the library
-tinkergame sgdb --search-id="22330" --filename-appid="12123123" --steam --apply --skip-existing
-```
-
-**Get artwork for Non-Steam Game using SteamGridDB Game ID**
-```bash
-# Download artwork for "The Elder Scrolls IV: Oblivion Game of the Year Edition", added as a Steam shortcut, using the SteamGridDB Game ID
-# We search using SteamGridDB's Game ID and then name the downloaded file after the Steam shortcut ID
-tinkergame sgdb --search-id="5258102" --filename-appid="12123123" --nonsteam --apply --skip-existing
-```
+For example, you can search on a SteamGridDB Game ID but name the file after the actual Steam AppID of a game you own on Steam, or search on a Steam AppID and name the file after the Non-Steam AppID of a shortcut in your library.
 
 #### All Owned/Installed/Non-Steam Games
-You can bulk-download grids for three different types of games: All owned games, all installed games, or all Non-Steam Games. The distinction for Non-Steam Games may seem odd at first, but they are tracked separately by Steam, so the command differentiates between them accordingly.
-
-```bash
-# Note that all of this usage is also documented on the help screen, `tinkergame help`
-#
-## Download grids for all owned games
-tinkergame update grid owned
-
-## Download grids for all installed games
-tinkergame update grid installed
-
-## Download grids for all Non-Steam Games
-tinkergame update grid nonsteam  # alternatively, you can use "shortcuts" instead of "nonsteam"
-```
+You can bulk-download grids for three different types of games: All owned games, all installed games, or all Non-Steam Games. The distinction for Non-Steam Games may seem odd at first, but they are tracked separately by Steam, so the command differentiates between them accordingly. See the UPDATE section of `tinkergame help` for the command.
 
 When bulk-adding for Non-Steam Games, TinkerGame will also download and update the icon for Non-Steam Games, something which is not possible to update for Steam games.
 
@@ -123,7 +74,7 @@ Keep in mind that for many games, you may be rate-limited by the SteamGridDB API
 ### Non-Steam Game
 *(See also the [Add Non-Steam Game wiki page](https://github.com/360900/tinkergame/wiki/Add-Non-Steam-Game))*
 
-When adding games from the TinkerGame Add Non-Steam Game GUI, you can pass the SteamGridDB Game ID. When adding the game, TinkerGame can search for the artwork and download it before adding the shortcut to Steam. When adding games using the `addnonsteamgame` command, you can pass the `--steamgriddb-game-id` option to give the SteamGridDB Game ID to search on.
+When adding games from the TinkerGame Add Non-Steam Game GUI, you can pass the SteamGridDB Game ID. When adding the game, TinkerGame can search for the artwork and download it before adding the shortcut to Steam. When adding games from the command line, you can also give the SteamGridDB Game ID to search on *(see the STEAM section of `tinkergame help`)*.
 
 One distinction to make for Non-Steam games is that TinkerGame will download icons from SteamGridDB. This is only possible for Non-Steam Games because Steam allows you to set icons for these, whereas there is no permanent way to set the icon for a Steam game.
 
