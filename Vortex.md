@@ -149,7 +149,7 @@ The only exception is the partition where Steam itself is installed ("/" or "/ho
 Here the default "Vortex Staging directory" is `STLVORTEXDIR/staging` instead.
 
 Other additional paths can be added easily, just make a suggestion.
-If you don't want that automation, just set `DISABLE_AUTOSTAGES` to 1 and set them manually instead:
+If you don't want that automation, just set `DISABLE_AUTOSTAGES` to 1 and set them manually instead (the Vortex staging command is listed under MODS in `tinkergame help`).
 
 ### Script Extender
 Several games *(Skyrim, Fallout flavours)* have many mods which depends on a special "Script Extender" program ("SE").

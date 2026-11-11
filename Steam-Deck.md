@@ -94,7 +94,7 @@ TinkerGame's controller mapping will be automatically updated by TinkerGame if i
 #### Command-Line Usage
 Below is a list of commands for using TinkerGame's controller mappings on Steam Deck. If you are not comfortable with the command line you may want to skip these instructions.
 - To enable the controller mapping for your game, from the command line, run `steam steam://forceinputappid/$SteamAppId`, replacing `$SteamAppId` with your game's AppID. You can get your game's AppID by looking it up by name with TinkerGame *(see the GET section of `tinkergame help`)*.
-- To reset the loaded configuration back to the default value, from the command line, run `steam tinkergame://forceinputappid/0`.
+- To reset the loaded configuration back to the default value, from the command line, run `steam steam://forceinputappid/0`.
 - If you want to load the Steam Deck Interface controller mapping, from the command line, run `steam steam://forceinputappid/769` (This app is `"ValveTestApp769"`)
 
 **Note**: In testing, it was noted that sometimes controls may need to be reset manually. Keep the above commands in mind in case anything goes wrong! 
