@@ -23,18 +23,14 @@ Letting the requester timeout does not count as cancelled.
 The "Cancelled counter" is stored directly in the [Game Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#Game-Config) as `ASKCNT`
 and is reset to 0 when `MAXASK` is reached and `WAITEDITOR` is set to 0.
 
-The Wait Requester can also be altered via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) using the waitrequester|wr command line option with an additional argument:
-
-`waitrequester|wr <option>`
-where `<option>`
-can be one of:
-- `e` : <e>nable the waitrequester for the launched game.
+The Wait Requester can also be altered via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) _(see the GAME section of `tinkergame help`)_, to:
+- enable the waitrequester for the launched game.
         _(only useful for games where it has been permanently set to 0 via `WAITEDITOR` (see above))_
-- `s` : <s>kip the Wait Requester temporarily _(*1)_ for all upcoming games
-- `u` : <u>nskip the temporary(*1) waitrequester skip
+- skip the Wait Requester temporarily _(*1)_ for all upcoming games
+- unskip the temporary(*1) waitrequester skip
         _(only useful if a temporary skip was activated before)_
 
 
 *1: The Wait Requester is automatically skipped if the file `/dev/shm/tinkergame/SWR.txt` does exist.
-This file is created via `tinkergame wr s`
-and removed via `tinkergame wr u`.
+This file is created when skipping the Wait Requester via command line
+and removed when unskipping it.

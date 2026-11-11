@@ -8,6 +8,4 @@ _(default is `notify-send` using the **tinkergame icon**)_
 
 Enable `USENOTIFIER` in the [Global Menu](https://github.com/360900/tinkergame/wiki/Global-Menu) to show those messages
 
-For testing the configured notifier, **tinkergame** accepts the `noty` command line parameter _(with an optional 2nd parameter for the shown text message)_
-e.g.
-`tinkergame noty "Polyommatus dorylas"`
+For testing the configured notifier, **tinkergame** can show a test notification from the command line, optionally with a custom text message _(see `tinkergame help`)_

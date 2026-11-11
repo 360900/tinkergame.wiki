@@ -16,33 +16,21 @@ and can be done via [command line](#command-line) or via [GUI](#GUI)
 
 ## command line
 To trigger the standalone launch of any program simply start
-**tinkergame** with the `play` argument followed by one of:
+**tinkergame** with the standalone launch command _(see `tinkergame help`)_ followed by one of:
 - an absolute path to a windows or linux program
 - the title of a previously started program _(by default the exename)_
 - the AppID of a previously used program
 
-As an example, any of the following commands could be valid:
-`tinkergame play /usr/bin/geany`
-`tinkergame play /home/apfelmus/Downloads/randomgame/blah.exe`
-`tinkergame play 994058311199`
-`tinkergame play xterm`
-
 The exe used for an already existing installation can be changed by simply appending the absolute path to the new executable
-to either the title or AppID command.
-
-For example:
-`tinkergame play 994058311199 /path/to/other/blubb.exe`
-`tinkergame play xterm /usr/bin/tilix`
+to either the title or AppID.
  _(the new exe will be stored as default exe, so no need to do that a second time)_
 
 ## GUI
-When starting **tinkergame** like
-`tinkergame play gui`
+When starting the standalone launcher in GUI mode _(see `tinkergame help`)_,
 a menu opens where any previously added standalone game can be easily picked and started with one click.
 
 ## editor
-When starting **tinkergame** like
-`tinkergame play ed [AppID or title]`
+When starting the standalone launcher in editor mode, optionally with an AppID or title _(see `tinkergame help`)_,
 a menu opens where the following parameters can be changed for an already installed game:
 
 - Game executable
