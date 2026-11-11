@@ -87,7 +87,6 @@ The following packages are required to build and install TinkerGame:
 | `pgrep`    |                                                   |
 | `unzip`    |                                                   |
 | `wget`     |                                                   |
-| `xdotool`  |                                                   |
 | `xprop`    |                                                   |
 | `xrandr`   |                                                   |
 | `xxd`      | Part of `vim`.                                    |
@@ -125,6 +124,7 @@ As TinkerGame offers a lot of third-party functionality, there are a number of o
 | [Wine](https://winehq.org/) | Runs Windows applications on Unix systems.<br />Used for running applications with system Wine and performing associated Wine configurations. | [Available](https://github.com/360900/tinkergame/wiki/Wine). |
 | [Winetricks](https://github.com/Winetricks/winetricks) | Provides workarounds for various problems with Wine.<br />Used for installing Winetricks workarounds/verbs on Wine/Proton prefixes. | [Available](https://github.com/360900/tinkergame/wiki/Winetricks). |
 | [xdg-utils](https://www.freedesktop.org/wiki/Software/xdg-utils/) | Desktop environment application integration, such as for opening default browsers or text editors. | N/A |
+| [xdotool](https://github.com/jordansissel/xdotool) | X11 window automation.<br />Used to toggle open windows, pick or focus the game window, and by IGCS, the UUU patch, side-by-side VR and pausing from the tray icon. | N/A |
 
 ### Download
 #### Latest Stable
@@ -255,7 +255,7 @@ This will install TinkerGame with its dependencies, including an up-to-date vers
 #### Manual
 TinkerGame can be installed on Ubuntu and Ubuntu-based distributions manually with the following steps. Please make sure you have met all of TinkerGame's [Hard Dependencies](https://github.com/360900/tinkergame/wiki/Installation#hard-dependencies).
 
-1. Install some missing core dependencies with `sudo apt install -y git make gawk xdotool`.
+1. Install some missing core dependencies with `sudo apt install -y git make gawk`.
 2. Install Yad in **one** of the following ways:
     - [Yad from source systemwide](https://github.com/v1cont/yad/issues/180).
     - [Install the Yad AppImage](https://github.com/360900/tinkergame/wiki/Yad#appimage).
