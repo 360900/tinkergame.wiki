@@ -7,17 +7,14 @@ The automatic installation is normally done via the [Steam First Time Setup](htt
 
 **tinkergame** offers the option to manually trigger and modify the [Steam First Time Setup](https://github.com/360900/tinkergame/wiki/Steam-First-Time-Setup),
 and can also install the Steamworks Shared packages easily into any
-[Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix) using any [Wine](https://github.com/360900/tinkergame/wiki/Wine) version via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line).
+[Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix) using any [Wine](https://github.com/360900/tinkergame/wiki/Wine) version via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) _(see the STEAM section of `tinkergame help`)_.
 
-**tinkergame steamworksshared l** _(or short tinkergame sws l)_
-lists all available packages _(shipped as a static list in /usr/share/tinkergame/misc/steamworks-shared.txt`)_
-
-**tinkergame steamworksshared i** _(or short tinkergame sws i)_
-installs a package using the following additional parameters:
-- <packagename> _(a valid packagename from `tinkergame sws l`)_
-- <SteamAppID or pfx>x _(either a [SteamAppID](https://github.com/360900/tinkergame/wiki/SteamAppID) of an installed game
-                       or any absolute path to a writable directory to be used as[Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix) )_
-- optional <wine> _(optionally an absolute path to any wine binary to be used for the installation)_
+It can list all available packages _(shipped as a static list in /usr/share/tinkergame/misc/steamworks-shared.txt`)_
+and install a package, given:
+- a valid package name _(from the package list)_
+- either a [SteamAppID](https://github.com/360900/tinkergame/wiki/SteamAppID) of an installed game
+  or any absolute path to a writable directory to be used as [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix)
+- optionally an absolute path to any wine binary to be used for the installation
 
 
 If a [SteamAppID](https://github.com/360900/tinkergame/wiki/SteamAppID) was used as parameter **tinkergame** tries to autodetect both
@@ -28,6 +25,4 @@ version and uses them.
 If the wine version was not provided as optional argument and could not be determined as well,
 the currently set default from the [Game Default Template Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#Default-Config) is used.
 
-_example:_
-`tinkergame sws i openal /tmp/blah`
-will install openal into the _(empty)_ directory `/tmp/blah` using the default [Proton](https://github.com/360900/tinkergame/wiki/Proton) -> [Wine](https://github.com/360900/tinkergame/wiki/Wine)
+So installing f.e. openal into an _(empty)_ directory without giving a wine binary uses the default [Proton](https://github.com/360900/tinkergame/wiki/Proton) -> [Wine](https://github.com/360900/tinkergame/wiki/Wine)

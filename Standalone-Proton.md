@@ -2,26 +2,15 @@
 
 **tinkergame** has the option to start any Windows exe easily using a customizable Proton in its own `[Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata)` and [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix) without Steam!
 
-This feature is available via the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line)
+This feature is available via the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) *(see the PROTON section of `tinkergame help`)*
 and offers both a "direct start" and a GUI mode:
-	`tinkergame proton|p <title> <X>`
-**Start and/or create <title> with Proton without using Steam. The optional <X> opens the GUI**
 
-Examples:
-
-`tinkergame p`
-Opens the [GUI](#Standalone-GUI) directly.
-
-`tinkergame p gametitle`
-If the **tinkergame** config file `gametitle` already exists, the game in this config is started directly and silently using the Proton version, [Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) and command line arguments from the same config.
-If it doesn't exist yet, the [GUI](#Standalone-GUI) is opened using `gametitle` as game title.
-
-`tinkergame p gametitle X`
-If any additional parameter is appended *(here 'X')*, the [GUI](#Standalone-GUI) opens in any case.
-If the **tinkergame** config file `gametitle` already exists, the values are autofilled in the [GUI](#Standalone-GUI) with the stored values.
-
-`tinkergame p list`
-Simply lists all found gametitles.
+- Without a game title, the [GUI](#Standalone-GUI) is opened directly.
+- With a game title, if the **tinkergame** config file for that title already exists, the game in this config is started directly and silently using the Proton version, [Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) and command line arguments from the same config.
+  If it doesn't exist yet, the [GUI](#Standalone-GUI) is opened using the given title as game title.
+- With an additional argument after the game title, the [GUI](#Standalone-GUI) opens in any case.
+  If the **tinkergame** config file for that title already exists, the values are autofilled in the [GUI](#Standalone-GUI) with the stored values.
+- All found game titles can also be listed.
 
 #Standalone-GUI
 

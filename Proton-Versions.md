@@ -27,7 +27,7 @@ There are several methods to add new entries to the list
 
 ###### Adding local Custom Proton
 a locally installed Custom Proton can be added
-- via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line): `tinkergame addcustomproton` or just `tinkergame acp` 
+- via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) *(see the PROTON section of `tinkergame help`)*
   *(accepting an absolute path to a proton executable as optional argument)*
 
 A `proton` file can be selected via a file-requester
@@ -40,7 +40,4 @@ Using the variable `WANTPROTON` in configs and tweaks, it is possible to automat
 If `AUTOPULLPROTON` is enabled *(it is by default)* **tinkergame** will automatically download the specific proton version and install it.
 
 ###### Switching the Proton version for all games using **tinkergame**
-This can be simply done via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line).
-**Example:**
-
-`tinkergame set USEPROTON all "Proton-6.18-GE-2"`
+This can be simply done via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line), by setting the `USEPROTON` option for all games at once *(see `tinkergame help`)*.

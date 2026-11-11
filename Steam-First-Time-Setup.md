@@ -109,14 +109,12 @@ The priority between `REGULAR` and `CUSTOM` depends on the launch constellation 
 
 # Create Custom-First-Time-Setup
 **tinkergame** offers the option to also create a First-Time-Setup Evaluator Script via GUI, either started via [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) from the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
-or via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line).
-Open GUI to create a Steam First Time Setup:
- `tinkergame createfirstinstall|cfi <gameid>  <a|c|r|file>`
-where the single letter as optional last parameter stands for the file which is used as a template to pre-enable the available packages:
-- a *(the `ADDON` file will be used as a template)*
-- c *(the `CUSTOM` file will be used as a template)*
-- r *(the `REGULAR` file will be used as a template)*
-Without a template shortcut, no files are preselected. The location of the available packages is `GLOBALEVALDIR` *(i.e. /usr/share/tinkergame/eval/packages/)*
+or via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) *(see the GAME section of `tinkergame help`)*.
+Optionally, one of the existing files can be used as a template to pre-enable the available packages:
+- the `ADDON` file
+- the `CUSTOM` file
+- the `REGULAR` file
+Without a template, no files are preselected. The location of the available packages is `GLOBALEVALDIR` *(i.e. /usr/share/tinkergame/eval/packages/)*
 The path could be expanded with a custom one; generally, more features could be added, and this wiki probably is missing some features which are already implemented.
 
 When done with selecting packages, one can choose from the following options:
@@ -126,7 +124,7 @@ When done with selecting packages, one can choose from the following options:
 
 ![CreateCustomEvaluatorScript](https://github.com/frostworx/repo-assets/blob/master/pics/CreateCustomEvaluatorScript.jpg)
 
-**If the last parameter is a valid writeable path, the created file will be stored under that filename!**
+**If a valid writeable path is given on the command line instead of a template, the created file will be stored under that filename!**
 
 # Skip First-Time-Setup
 The whole `iscriptevaluator` process can be skipped by simply creating the [Metadata](https://github.com/360900/tinkergame/wiki/Metadata-Support) file
@@ -148,9 +146,8 @@ Depending on the availability of the `EVALSC` files, the Setup is either a [Regu
 **
 
 This can be done either by simply clicking the `RE-CREATE WINEPREFIX` [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) from the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
-or by using the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line):
- `tinkergame createcompatdata|ccd <gameid>`: (re-)create [Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) for <gameid>
-*(optional 2nd GUI parameter opens [Create Custom GUI](https://github.com/360900/tinkergame/wiki/Steam-First-Time-Setup#Create-Custom-First-Time-Setup) to configure custom setup)*
+or by using the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) to (re-)create the [Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) for a game *(see the GAME section of `tinkergame help`)*
+*(optionally opening the [Create Custom GUI](https://github.com/360900/tinkergame/wiki/Steam-First-Time-Setup#Create-Custom-First-Time-Setup) to configure custom setup)*
 When started manually, the Steam-internal requester showing the installation status doesn't open; that's why the [Notifier](https://github.com/360900/tinkergame/wiki/Notifier) is used here instead.
 **Note: Steam does not even have to be running for the manual install method!**
 

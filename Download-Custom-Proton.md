@@ -2,13 +2,12 @@
 
 Custom Proton packages can be [downloaded](https://github.com/360900/tinkergame/wiki/Downloads) and added in one of the following ways:
 - using the `Download Custom Proton` [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) from the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
-- via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line): `tinkergame dlcustomproton|dcp <url|{latest,l|latestge,lge|latesttkg,ltgk}>`
-  *(accepting direct download URL or 'latest|l' as optional argument)*
+- via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) *(see the PROTON section of `tinkergame help`)*
+  *(accepting a direct download URL or a request for the latest version as optional argument)*
 
 **Please note that `jq` is required for this functionality to work.**
 
-**The command line `tinkergame dcp l` (or `tinkergame dcp lge`) will download and extract the latest available Proton-GE and integrate it into the list of available Proton versions in TinkerGame**
-**`tinkergame dcp ltkg` does the same for the latest Proton TKG**
+**The command line can also directly download and extract the latest available Proton-GE or Proton TKG and integrate it into the list of available Proton versions in TinkerGame**
 
 With either method a download requester with a dropdown menu is opened.
 

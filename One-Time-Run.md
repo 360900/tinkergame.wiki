@@ -32,20 +32,20 @@ Winecfg and Winetricks will use the game's Proton version and **not** the versio
 Winetricks will run the system-wide Winetricks if it is installed, or it will fetch Winetricks from source and run that if it is not already installed on your system. This will use "native" Winetricks and show an actual Winetricks menu as opposed to the TinkerGame Winetricks menu. 
 
 ### Default
-The "DEFAULT" button on the menu resets all the One-Time Run values for this game to their default states (i.e. sets all relevant One-Time Run variables in the game config file to blank). This can also be done from the command-line with `--default`.
+The "DEFAULT" button on the menu resets all the One-Time Run values for this game to their default states (i.e. sets all relevant One-Time Run variables in the game config file to blank). This can also be done from the command-line.
 
 ### Command Line Usage
-Newer versions of TinkerGame offer the ability to use One-Time Run entirely from the command line. You can use `tinkergame otr <appid>` to launch the One-Time Run GUI menu for a given game, or pass the various menu parameters via the command line to avoid the GUI entirely.
-- `--exe="<path>"` - Absolute Path to the game executable. If you use TinkerGame with your game, and it is a Proton game, this option is the only hard requirement as TinkerGame will use the same Proton version as the game does.
-- `--proton="<name>"` - Name of the Proton version, which you can find with `tinkergame lp name`. If not provided, One-Time Run will use the Per-Game Proton Version (`USEPROTON`)
-- `--args="<args>"` - Arguments to append to the executable launch. 
-- `--workingdir="<path>"` - Absolute path for the executable working directory. By default, TinkerGame will use the directory it was launched from as the working directory. Some executables require a custom working directory, such as a specific nested directory to access some files.
-- `--useexedir` - This is a simple switch that takes no parameters which uses **the passed `exe`cutable's directory as the working directory**. This is required for some executables, such as the Committee of Zero patches.
-- `--forceproton` - Explicitly declare that an executable should be launched with Proton.
-- `--useslr` - Force the program to run inside of the Steam Linux Runtime (either native Steam Linux Runtime or the one specified by in a Proton version's `toolmanifest.vdf`), if available
+Newer versions of TinkerGame offer the ability to use One-Time Run entirely from the command line. You can launch the One-Time Run GUI menu for a given game, or pass the various menu values via the command line to avoid the GUI entirely *(see the GAME section of `tinkergame help`)*. The following can be passed:
+- **Executable** - Absolute Path to the game executable. If you use TinkerGame with your game, and it is a Proton game, this option is the only hard requirement as TinkerGame will use the same Proton version as the game does.
+- **Proton version** - Name of the Proton version *(the PROTON section of `tinkergame help` lists how to show all known names)*. If not provided, One-Time Run will use the Per-Game Proton Version (`USEPROTON`)
+- **Arguments** - Arguments to append to the executable launch. 
+- **Working directory** - Absolute path for the executable working directory. By default, TinkerGame will use the directory it was launched from as the working directory. Some executables require a custom working directory, such as a specific nested directory to access some files.
+- **Use executable directory** - A simple switch which uses **the passed executable's directory as the working directory**. This is required for some executables, such as the Committee of Zero patches.
+- **Force Proton** - Explicitly declare that an executable should be launched with Proton.
+- **Use Steam Linux Runtime** - Force the program to run inside of the Steam Linux Runtime (either native Steam Linux Runtime or the one specified by in a Proton version's `toolmanifest.vdf`), if available
     - If not available, you can install the required runtime from Steam manually, or run one game once with the version of Proton you're trying to use so that Steam will download the required runtime before game launch.
-- `--save` - Switch to tell TinkerGame to save the passed options. This means the next time the One-Time Run GUI is opened, these options will be saved.
-- `--default` - Reset all stored One-Time Run options to their default values
+- **Save** - Switch to tell TinkerGame to save the passed options. This means the next time the One-Time Run GUI is opened, these options will be saved.
+- **Default** - Reset all stored One-Time Run options to their default values
 
 Command-line One-Time Run usage may be useful for creating automatic tasks using TinkerGame.
 
