@@ -11,14 +11,14 @@ TinkerGame also has built-in support for [Vortex Mod Manager](https://github.com
 
 Refer to the [ModOrganizer 2 documentation](https://www.modorganizer.org/) for general guidance on how to get started.
 
-**NOTE**: On Steam Deck, you should be using the most up-to-date SteamOS Stable release, and the most recent TinkerGame-git release. After each SteamOS version update, **before installing ModOrganizer 2 for the first time** you should run `tinkergame cleardeckdeps` to remove outdated dependencies, and TinkerGame will download the most up-to-date dependencies on its next run (including Yad, which may take time to download again). This does not apply to existing ModOrganizer 2 installs, only existing TinkerGame installs without ModOrganizer 2.
+**NOTE**: On Steam Deck, you should be using the most up-to-date SteamOS Stable release, and the most recent TinkerGame-git release. After each SteamOS version update, **before installing ModOrganizer 2 for the first time** you should clear the downloaded Steam Deck dependencies *(see the STEAM section of `tinkergame help`)* to remove outdated dependencies, and TinkerGame will download the most up-to-date dependencies on its next run (including Yad, which may take time to download again). This does not apply to existing ModOrganizer 2 installs, only existing TinkerGame installs without ModOrganizer 2.
 
 ## ModOrganizer 2 v2.5.0
 As of writing (28/11/2023) ModOrganizer 2 v2.5.0 does not work under Proton. It requires a patch that is only available in Wine 8.21 or above, and currently no GE-Proton or Valve Proton version is available with this. It may be possible to use a custom Proton-tkg build to run ModOrganizer 2 v2.5.0, but game compatibility has not been confirmed. For now, **TinkerGame is hard-coded to use ModOrganizer 2 v2.4.4.**
 
 If you have previously tried to install ModOrganizer 2 v2.5 or above while it is incompatible, you will need to remove the ModOrganizer 2 installation at `~/.config/tinkergame/mo2/compatdata`, and if you attempted to start ModOrganizer 2 with a game, you will need to remove it from that game's prefix. Below are some instructions if you find yourself in such a situation, you only need to follow these instructions if you tried to install ModOrganizer 2 v2.5.0 and now MO2 won't start with your game.
-1. Locate the game prefix with `tinkergame gc <appid>`, or alternatively go to the `steamapps` folder for the library folder where the game is installed, and go to `compatdata/<appid>`. 
-    a. If you do not know the AppID for your game, you can get it from the store page, or with `tinkergame gi <Game Name>`.
+1. Locate the game prefix with TinkerGame's compatdata lookup *(see the GET section of `tinkergame help`)*, or alternatively go to the `steamapps` folder for the library folder where the game is installed, and go to `compatdata/<appid>`. 
+    a. If you do not know the AppID for your game, you can get it from the store page, or look it up by name with TinkerGame *(also in the GET section)*.
 2. Once you have found the prefix, go to `pfx/drive_c` and rename the `MO2` folder to something else (or remove it entirely, if you're brave)
     a. Repeat this for as many games as you tried to launch with ModOrganizer 2
 3. Re-run your game in MO2 GUI mode, it should re-install MO2 into the game prefix. 
@@ -55,17 +55,17 @@ In the future, there may be options to choose whether to use a ModOrganizer 2 be
 ModOrganizer 2 can be installed either from the command line or from the TinkerGame Main Menu.
 
 ### Command Line
-To install from the command line, you can install ModOrganizer 2 with `tinkergame mo2 start`. This will download, install and start ModOrganizer 2.
+ModOrganizer 2 can be downloaded, installed and started from the command line, either in one go or one step at a time *(see the MODS section of `tinkergame help`)*.
 
-If you only want to download the ModOrganizer 2 executable, you can run `tinkergame mo2 download`. If you want to download and install ModOrganizer 2 but you don't want it to run, you can run `tinkergame mo2 install`. If you want to install a custom ModOrganizer 2 executable version that you have downloaded locally (such as a fork or a custom build you have made, or to install MO2 offline), you can pass that path to the install command. For example: `tinkergame mo2 install '/path/to/mo2setup.exe'`. This will take priority over the default ModOrganizer 2 executable that TinkerGame will download from GitHub (by default the latest non-pre-release version) as well as any custom executable selected on the Global Menu. You do not have to enable the Custom MO2 executable option on the Global Menu beforehand (`USEMO2CUSTOMINSTALLER`); if a valid executable path is passed to `install`, TinkerGame will use it automatically.
+If you want to install a custom ModOrganizer 2 executable version that you have downloaded locally (such as a fork or a custom build you have made, or to install MO2 offline), you can pass that path to the install command. This will take priority over the default ModOrganizer 2 executable that TinkerGame will download from GitHub (by default the latest non-pre-release version) as well as any custom executable selected on the Global Menu. You do not have to enable the Custom MO2 executable option on the Global Menu beforehand (`USEMO2CUSTOMINSTALLER`); if a valid executable path is passed to `install`, TinkerGame will use it automatically.
 
-If you have already selected a custom ModOrganizer 2 installer executable on the Global Menu, assuming it is enabled, `tinkergame mo2 install` will automatically pick up that executable. The order of priority is: `Installer path given to install command -> Installer path on Global Menu -> Installer will be downloaded from GitHub if neither are found`.
+If you have already selected a custom ModOrganizer 2 installer executable on the Global Menu, assuming it is enabled, the install command will automatically pick up that executable. The order of priority is: `Installer path given to install command -> Installer path on Global Menu -> Installer will be downloaded from GitHub if neither are found`.
 
 ### Main Menu
 You can install ModOrganizer 2 from the Main Menu by pressing the "ModOrganizer 2" button. This will download, install and start ModOrganizer 2.
 
 ### Global Menu
-You can tweak how TinkerGame will set up the Wine environment for ModOrganizer 2 from the Global Menu, such as changing the ModOrganizer 2 Proton version (`USEMO2PROTON`), the prefix location (`MO2COMPDATA`), or if you have one, you can select a custom ModOrganizer 2 executable to use (`MO2CUSTOMINSTALLER`). Make sure to enable the checkbox to use the custom MO2 executable (`USEMO2CUSTOMINSTALLER`). This will take priority over the default behaviour to download ModOrganizer 2 from GitHub, and `tinkergame mo2 install` will use this executable by default if the option is enabled and a valid executable is given (though passing a custom executable to `tinkergame mo2 install` will still take priority over this Global Menu option).
+You can tweak how TinkerGame will set up the Wine environment for ModOrganizer 2 from the Global Menu, such as changing the ModOrganizer 2 Proton version (`USEMO2PROTON`), the prefix location (`MO2COMPDATA`), or if you have one, you can select a custom ModOrganizer 2 executable to use (`MO2CUSTOMINSTALLER`). Make sure to enable the checkbox to use the custom MO2 executable (`USEMO2CUSTOMINSTALLER`). This will take priority over the default behaviour to download ModOrganizer 2 from GitHub, and the install command will use this executable by default if the option is enabled and a valid executable is given (though passing a custom executable to the install command will still take priority over this Global Menu option).
 
 ## Usage
 You can start ModOrganizer 2 either in [Standalone Mode](#Standalone-Mode) or [Game Mode](#Game-Mode).
@@ -118,12 +118,12 @@ This option will turn ModOrganizer 2 off, allowing you to start your game as tho
 ### Standalone Mode
 In Standalone Mode, ModOrganizer 2 is launched in its own [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix)/[Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata), which can optionally use its own [Proton version](https://github.com/360900/tinkergame/wiki/Proton-Versions). It can be used to configure mods for multiple games. However, it is **not** meant to be used to launch games. If you wish to run your games, you should use [Game Mode](#Game-Mode).
 
-To use Standalone Mode, you can launch ModOrganizer 2 via the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) with `tinkergame mo2 start`. You can also use the "ModOrganizer 2" [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) on the Main Menu, or use the [Tray Icon](https://github.com/360900/tinkergame/wiki/Tray-Icon).
+To use Standalone Mode, you can launch ModOrganizer 2 via the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) *(see the MODS section of `tinkergame help`)*. You can also use the "ModOrganizer 2" [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) on the Main Menu, or use the [Tray Icon](https://github.com/360900/tinkergame/wiki/Tray-Icon).
 
 No matter which mode is used, all ModOrganizer 2 data _(configs, downloads and so on)_ are stored in the MO2 [Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) and are just symlinked into the Steam game's [Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) when using [Game Mode](#Game-Mode).
 
 ### Command line options
-There are several more [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) options for ModOrganizer 2 besides those mentioned above. Run `tinkergame help` and look under the `MO2` section for a list of available commands.
+There are several more [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) options for ModOrganizer 2 besides those mentioned above. Run `tinkergame help` and look under the MODS section for a list of available commands.
 
 ## Configuration
 ### Overview
@@ -174,7 +174,7 @@ There can be instances where the ModOrganizer 2 prefix gets corrupted, and by de
 1. Change your ModOrganizer 2 version in the Global Menu to a version that you know will work - A commonly reported broken version is **`GE-Proton7-43`**, so a version newer or older than this may be best
 2. Go to `~/.config/tinkergame/mo2`, this is where the ModOrganizer 2 prefix is created - Note that this path may be different on Flatpak
 3. Rename the existing prefix so that a new prefix can be generated
-4. From the command line, run `tinkergame mo2 start`. Alternatively, using the Extra Button on the Main Menu should work as well.
+4. Start ModOrganizer 2 from the command line *(see the MODS section of `tinkergame help`)*. Alternatively, using the Extra Button on the Main Menu should work as well.
 5. ModOrganizer 2 should open, follow the steps and select an empty instance and then close MO2
 6. At `~/.config/tinkergame/mo2` you should now have a fresh `compatdata` folder.
 7. Open two file explorer windows at `~/.config/tinkergame/mo2`, and in each of your `compatdata` folders (the fresh one and the one that was renamed), navigate to `pfx/drive_c/users/steamuser/AppData/Local`
@@ -202,20 +202,20 @@ Once you have all of these values, your command to repair the prefix should look
 STEAM_COMPAT_CLIENT_INSTALL_PATH="/home/gaben/.local/share/Steam" STEAM_COMPAT_DATA_PATH="/home/gaben/.config/tinkergame/mo2/compatdata" "/home/gaben/.local/share/Steam/compatibilitytools.d/GE-Proton8-20/proton" run winecfg
 ```
 
-Winecfg should start, once it does you can close the window and then run `tinkergame mo2 start`, and it should work again.
+Winecfg should start, once it does you can close the window and then start ModOrganizer 2 again, and it should work.
 
-#### ModOrganizer 2 `repairpfx` Command
+#### ModOrganizer 2 Prefix Repair Command
 Newer versions of TinkerGame have a command built-in that does the above steps automatically, using the selected version of ModOrganizer 2. However, before running this, **make sure you back up your existing prefix!**
 
-To use the command, simply run `tinkergame mo2 repairpfx`. This should run relatively quickly, and once completed, `tinkergame mo2 start` should succeed.
+The command is listed in the MODS section of `tinkergame help`. It should run relatively quickly, and once completed, starting ModOrganizer 2 should succeed.
 
-This option is intentionally left out of the help screen for now as it is highly experimental, and may be integrated automatically when the ModOrganizer 2 Proton version changes.
+This option is highly experimental, and may be integrated automatically when the ModOrganizer 2 Proton version changes.
 
 ### MO2 Won't Start
 For troubleshooting/reporting a bug you might want to do the following clean test:
 1.  Move/Rename your TinkerGame configuration directory (typically `~/.config/tinkergame`). Doing this "hides" all your TinkerGame configuration files from TinkerGame, so it will set itself up again like a fresh install. Doing this is better than deleting the folder because it means you can recover all your configuration information later!
 2. Delete `/dev/shm/tinkergame` to remove any lingering files from previous launches
-3. Reinstall ModOrganizer 2 with the following command: `tinkergame mo2 start`
+3. Reinstall ModOrganizer 2 by starting it from the command line *(see the MODS section of `tinkergame help`)*
 4. Many things happen under the hood, so be patient and wait for installation to finish up. The more modable games that you have installed, the longer it can take. Watch the status windows for updates. You might also want to read the TinkerGame wiki or ModOrganizer 2 documentation in the meantime.
 5. ModOrganizer 2 should eventually start.
 
@@ -224,68 +224,7 @@ If ModOrganizer 2 still does not launch after this, feel free to [open an issue]
 ### "Mod Manager" button on Nexus Mods isn't working
 The most prominent issue you might run into is that using the "Mod Manager" button on Nexus Mods may not work. This seems to only happen if you are running ModOrganizer 2 in Standalone Mode. Try running in Game Mode and then try again.
 
-If you still run into issues, check `~/.local/share/applications` and see if you have a file called `ModOrganizer-tinkergame-dl.desktop`. If you don't have this file, copy one of the templates below and replace `<stl_config_dir_path>` with the path to your TinkerGame configuration folder.
-
-#### Package Manager / Manual Root Install
-The following is only if you have TinkerGame installed in a system directory, such as `/usr/bin/tinkergame`. Double check the path to TinkerGame before using this, `which tinkergame` should show you what to use.
-```
-[Desktop Entry]
-Type=Application
-Categories=Game;
-Name=ModOrganizer (TinkerGame - tinkergame)
-MimeType=x-scheme-handler/nxm;x-scheme-handler/nxm-protocol
-Terminal=false
-X-KeepTerminal=false
-Path=<stl_config_dir_path>/mo2/compatdata/pfx/drive_c/Modding/MO2
-Exec=/usr/bin/tinkergame mo2 u %u
-NoDisplay=true
-```
-
-#### ProtonUp-Qt / Steam Deck
-TinkerGame should always be installed to the same path when using ProtonUp-Qt and/or installing on Steam Deck. Just replace `user` with your username.
-```
-[Desktop Entry]
-Type=Application
-Categories=Game;
-Name=ModOrganizer (TinkerGame - tinkergame)
-MimeType=x-scheme-handler/nxm;x-scheme-handler/nxm-protocol
-Terminal=false
-X-KeepTerminal=false
-Path=<stl_config_dir_path>/mo2/compatdata/pfx/drive_c/Modding/MO2
-Exec=/home/user/tg/prefix/tinkergame mo2 u %u
-NoDisplay=true
-```
-
-#### Manual Non-Root Install
-If you are using TinkerGame on the Linux Desktop without installing via ProtonUp-Qt, you will need to locate your TinkerGame folder and replace `path/to/tinkergame` with its path - Remember, the path is to the TinkerGame **script** and **not** the folder.
-```
-[Desktop Entry]
-Type=Application
-Categories=Game;
-Name=ModOrganizer (TinkerGame - tinkergame)
-MimeType=x-scheme-handler/nxm;x-scheme-handler/nxm-protocol
-Terminal=false
-X-KeepTerminal=false
-Path=<stl_config_dir_path>/mo2/compatdata/pfx/drive_c/Modding/MO2
-Exec=/path/to/tinkergame mo2 u %u
-NoDisplay=true
-```
-
-#### Flatpak
-If you're using Flatpak, the following should work (big thanks to user har-nick in [#734](https://github.com/360900/tinkergame/issues/734#issuecomment-1427151635) for creating this):
-```
-[Desktop Entry]
-Type=Application
-Categories=Game;
-Name=ModOrganizer (TinkerGame - tinkergame)
-MimeType=x-scheme-handler/nxm;x-scheme-handler/nxm-protocol
-Terminal=false
-X-KeepTerminal=false
-Exec=flatpak run --command=tinkergame com.valvesoftware.Steam mo2 u %u
-NoDisplay=false
-```
-
-Once you have filled out the path, save the file to `~/.local/share/applications/` and name it `ModOrganizer-tinkergame-dl.desktop`. After this, close TinkerGame and remove the `/dev/shm/tinkergame/` folder.
+If you still run into issues, check `~/.local/share/applications` and see if you have a file called `ModOrganizer-tinkergame-dl.desktop`. TinkerGame writes and registers this nxm handler itself. If the file is missing or outdated, you can regenerate it with the command listed under MODS in `tinkergame help`. After this, close TinkerGame and remove the `/dev/shm/tinkergame/` folder.
 
 If this still does not resolve the problem, feel free to [open an issue](https://github.com/360900/tinkergame/issues).
 

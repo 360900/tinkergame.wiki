@@ -7,7 +7,7 @@ TinkerGame currently has support for the following modding tools:
 
 This wiki page is meant to become a small collection of tutorials on how to get certain modding tools and components working under Wine/Proton. If you have any hints or useful tips which you feel might be helpful for others, feel free to share them on the [issue tracker](https://github.com/360900/tinkergame/issues) and we can add them here!
 
-On Steam Deck, you should run `tinkergame cleardeckdeps` after a SteamOS version bump (such as going from SteamOS 3.4 to 3.5).
+On Steam Deck, you should clear the downloaded Steam Deck dependencies *(see the STEAM section of `tinkergame help`)* after a SteamOS version bump (such as going from SteamOS 3.4 to 3.5).
 
 ## General
 ### Resident Evil 4 HD
@@ -144,10 +144,10 @@ The fix for this is to symlink your game folder from this location to the equiva
 
 As an example, if you're modding "The Elder Scrolls V: Skyrim Special Edition" (489830), once Skyrim Script Extender (SKSE) is installed you could do the below steps to accomplish this. If you're modding another game, such as Fallout 4, the same should apply but the folder names will likely be different.
 1. In your file manager, go to the Vortex prefix and navigate to `drive_c/users/steamuser/AppData/Local` - You should then find a `Skyrim Special Edition` folder here containing two files: `plugins.txt` and `loadorder.txt`
-    - If you're unsure where the Vortex prefix is, running `tinkergame vortex gp` should give you the full path
+    - If you're unsure where the Vortex prefix is, TinkerGame can print its full path *(see the MODS section of `tinkergame help`)*
     - The default path is usually `~/.config/tinkergame/vortex/compatdata/pfx` (may be different on Flatpak)
 2. In another file manager window, go to your Skyrim game prefix and navigate to the same `drive_c/users/steamuser/AppData/Local` directory
-    - If you're unsure where the Skyrim prefix is, you can run `tinkergame gc Skyrim` and it should return the path
+    - If you're unsure where the Skyrim prefix is, TinkerGame can look up the game's compatdata path by name or AppID *(see the GET section of `tinkergame help`)*
     - Generally speaking, the path to the prefix is usually `/path/to/steamapps_with_game/compatdata/game_appid/pfx`, though on Steam Deck this may be different due to a long-standing Steam Client bug
 3. If the `Skyrim Special Edition` folder already exists here, remove it
 4. Symlink the `Skyrim Special Edition` folder *from* the Vortex prefix *to* the Skyrim prefix. There are various ways you could do this depending on your Desktop Environment, but one way would be the following command, replacing the paths in the command with your actual paths `ln -s /path/to/Vortex/pfx/drive_c/users/steamuser/AppData/Local/Skyrim Special Edition /path/to/Skyrim/pfx/drive_c/users/steamuser/AppData/Local/Skyrim Special Edition`

@@ -52,8 +52,7 @@ Vortex 1.8.0 and above require .NET 6, but Vortex can install it itself. On firs
 ![Install Vortex GUI](https://github.com/frostworx/repo-assets/blob/master/pics/InstallVortexGui.jpg)
 
 ### Latest Stable
-Vortex can be installed via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) by using
-- `tinkergame vortex install` or `tinkergame vortex i` _(to only install it)_
+Vortex can be installed *(without starting it)* via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) _(see the MODS section of `tinkergame help`)_.
 
 ### Pre-Release
 You can install the latest Vortex Pre-Release version by enabling the "Vortex Pre-Release" checkbox from the Global Menu. Be aware that, as always, **compatibility is not guaranteed**, but using Pre-Release versions may allow you to troubleshoot issues with upcoming Vortex versions under Wine. Feel free to open an issue with a warning/resolution steps if an upcoming Vortex version will not work under Wine, and document the reason why (something along the lines of [#792](https://github.com/360900/tinkergame/issues/792)).
@@ -70,7 +69,7 @@ When this option is selected, Vortex still gives you the option to manually sear
 ### Custom Version
 It is also possible to specify a Vortex version. You can do this by enabling the option on the Global Menu under Vortex Options, and then selecting/entering your desired version.
 
-You can install a custom version from the commandline as well by passing a GitHub version tag after `download`, `install` or `start`. Example usage would be `tinkergame vortex start v1.8.0`. You can see a list of Vortex versions on the [Vortex GitHub project page](https://github.com/Nexus-Mods/Vortex/tags). This will allow you to install an older version of Vortex, such as v1.7.X, but beware that installing older versions of Vortex may mean you have to manage the dependencies for this version yourself.
+You can install a custom version from the commandline as well by passing a GitHub version tag when downloading, installing or starting Vortex _(see the MODS section of `tinkergame help`)_. You can see a list of Vortex versions on the [Vortex GitHub project page](https://github.com/Nexus-Mods/Vortex/tags). This will allow you to install an older version of Vortex, such as v1.7.X, but beware that installing older versions of Vortex may mean you have to manage the dependencies for this version yourself.
 
 Custom versions will still follow Vortex's default of choosing either Stable or Beta release channels, so if you don't want Vortex to update your current version, be sure to **disable automatic Vortex updates**.
 
@@ -87,7 +86,7 @@ The nxm-protocol mime type is automatically configured and updated for directly 
 
 ## Quick Start
 - Drag a supported game into a _(self-created)_ "Vortex" [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections) and start the game _(using **tinkergame**, of course)_ 
-- [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line): `tinkergame vortex start` or `tinkergame vortex s`
+- [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line): start Vortex directly _(see the MODS section of `tinkergame help`)_
 
 ### Vortex Configuration Options
 Most of the Vortex options can either be configured via the Vortex [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) from the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
@@ -116,7 +115,7 @@ Enable `USEVORTEX` in the [Game Menu](https://github.com/360900/tinkergame/wiki/
 
 ### Vortex Game GUI
 A Vortex GUI, where one can enable/disable Vortex for all supported and installed games, can be opened
-using the `tinkergame vortex games` [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line).
+from the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) _(see the MODS section of `tinkergame help`)_.
 
 ![vortex-list-GUI](https://github.com/frostworx/repo-assets/blob/master/pics/vortex-list-gui.jpg)
 
@@ -173,7 +172,7 @@ For troubleshooting/reporting a bug you might want to do the following clean tes
 
 1) rename `~/.config/tinkergame` # to make sure no changed configuration conflict
 2) delete `/dev/shm/tinkergame` recursively # to make sure temp files do not conflict
-3) `tinkergame vortex start`
+3) start Vortex from the command line _(see the MODS section of `tinkergame help`)_
 4) wait, many things happen under the hood, so be patient. The more moddable games are installed, the longer it takes. Watch the status windows. You might also want to read the tinkergame wiki for Vortex in the meantime _(again)_.
 
 ### Additional Vortex Notes
