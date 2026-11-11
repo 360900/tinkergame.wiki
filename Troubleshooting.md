@@ -18,7 +18,7 @@ You can follow the steps to configure your locale on your distribution, but you 
 
 <hr>
 
-This issue could also be caused because you've pressed the "Cancel" button several times to skip the wait requester. From the command line and with your game open, you can run `tinkergame wr e` to re-enable the Wait Requester for your game.
+This issue could also be caused because you've pressed the "Cancel" button several times to skip the wait requester. From the command line and with your game open, you can re-enable the Wait Requester for your game *(see the GAME section of `tinkergame help`)*.
 
 ## TinkerGame gives warnings about "Locale Not Supported By C Library"
 Same issue as above.
@@ -40,7 +40,7 @@ If you have multiple Steam accounts and TinkerGame cannot parse the `loginusers.
 Failing everything else, you can force a Steam UserID in the `global.conf` file by specifying `STEAMUSERID="your_steam_user_id"`. For example if your Steam UserID is `12345`, you would set `STEAMUSERID="12345"` in the `global.conf` file. This option will take priority over all other methods of determining the UserID, so make sure it is correct, and remove it if you want TinkerGame to prefer the auto-detection.
 
 ## Yad is Missing From My System
-Many distributions either do not have Yad installed or have a very outdated version. It is available via package manager for several distributions, but if you are still having difficulties it is possible to install Yad via an AppImage with `tinkergame yad ai`. You can either provide the path to your own AppImage for Yad, or by default TinkerGame will fetch one.
+Many distributions either do not have Yad installed or have a very outdated version. It is available via package manager for several distributions, but if you are still having difficulties it is possible to install Yad via an AppImage from the command line *(see the CONFIG section of `tinkergame help`)*. You can either provide the path to your own AppImage for Yad, or by default TinkerGame will fetch one.
 
 For more information, see the [TinkerGame Yad wiki page](https://github.com/360900/tinkergame/wiki/Yad) as well as the [TinkerGame FAQ section on Yad](https://github.com/360900/tinkergame/wiki/FAQ#how-can-i-install-yad-on-my-distribution).
 

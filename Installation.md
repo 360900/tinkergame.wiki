@@ -149,7 +149,7 @@ $ sudo make install
 
 This will usually install TinkerGame to `/usr/bin/tinkergame`. To find out where it is on your system, you can run `which tinkergame` to find the exact path.
 
-After installation, make sure to add TinkerGame as a [Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool) by running `tinkergame compat add`, then restart steam.
+After installation, make sure to add TinkerGame as a [Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool) *(see `tinkergame help`)*, then restart steam.
 
 #### Local (Non-Root)
 It is possible to install TinkerGame locally, without having to install it system-wide (initially proposed in [#548](https://github.com/360900/tinkergame/issues/548)). One of the benefits of installing locally is simple uninstallation compared to system-wide manual installation.
@@ -157,13 +157,13 @@ It is possible to install TinkerGame locally, without having to install it syste
 Below are the steps to install TinkerGame locally:
 
 1. Navigate to your downloaded TinkerGame folder from the command line, and make TinkerGame executable if it is not already with `chmod +x tinkergame`.
-2. Set the language for TinkerGame by running `tinkergame lang=lang/langfile.txt`, replacing `langfile.txt` with the name of a language file from the `lang` folder.
-    - For example, if you wanted to set your language to Dutch, you would run `tinkergame lang=lang/dutch.txt`.
+2. Run TinkerGame once with the language option, pointing it to a language file from the `lang` folder *(see the DETAILS part of `tinkergame help`)*.
+    - For example, if you wanted to set your language to Dutch, you would use `lang/dutch.txt`.
     - TinkerGame's languages are mostly community-maintained and may be incomplete. If you want to update existing translations or translate TinkerGame into your language, PRs are welcome!
 3. Now that TinkerGame has been initially run, you should copy your desired language file to the `lang` folder in the TinkerGame config directory
     - This folder is usually `~/.config/tinkergame`
     - Using the example of Dutch again, you would copy the `dutch.txt` file to `~/.config/tinkergame/lang`.
-4. Run `tinkergame compat add` to add TinkerGame as a [Steam Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool).
+4. Add TinkerGame as a [Steam Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool) *(see `tinkergame help`)*.
 5. Add the path to the `tinkergame` script to your `PATH` variable so that you can run TinkerGame commands from anywhere. Refer to your distribution/shell documentation for specific steps on how to do this, but some general steps are listed below.
     - The specific steps to do this vary between shells/distributions, but the `PATH` variable is usually defined in your shell profile (such as `~/.zshrc` or `~/.bash_profile`).
     - If you downloaded TinkerGame to your Downloads folder, on a regular distribution your path might be something like `/home/gaben/Downloads/tinkergame/tinkergame`.
@@ -195,8 +195,8 @@ Installing TinkerGame on Steam Deck is different from installing it on a regular
 2. Right click on the file `tinkergame` and go to Properties (Alt+Enter with the file highlighted if you have a keyboard attached)
 3. Go to the "Permissions" tab and check the "Is Executable" checkbox, then press "Ok"
 4. On an empty part of the folder, right click and select "Open Terminal" (Shift+F4 if you have a keyboard attached).
-5. From here, you can run `./tinkergame`. You can simply type `./steamt` and press "Tab" to autocomplete (either with a physical keyboard or your on-screen keyboard)
-6. Wait for the script to finish, and then run `./tinkergame compat add` to ensure TinkerGame is added as a compatibility tool in Steam.  
+5. From here, run the `tinkergame` script in this folder. You can simply type the first few letters of its name and press "Tab" to autocomplete (either with a physical keyboard or your on-screen keyboard)
+6. Wait for the script to finish, and then add TinkerGame as a compatibility tool in Steam *(see `tinkergame help`)*.  
 
 Once again, remember to restart Steam and/or your Steam Deck after installing TinkerGame to ensure the list of Compatibility Tools in Steam is updated.
 
@@ -241,7 +241,7 @@ Some Software Center GUI frontends that allow you to search Flathub, such as KDE
 ### Ubuntu and Ubuntu-based Distributions (Pop!_OS, Linux Mint, etc)
 **Note: TinkerGame requires Ubuntu 21.04 or later. If you are using an Ubuntu-based distribution please ensure it is using Ubuntu 21.04 or later. See the [Ubuntu wiki page](https://github.com/360900/tinkergame/wiki/Ubuntu-&-Derivitives).**
 
-TinkerGame can be installed on Ubuntu and Ubuntu-based distros either via the [Pacstall](https://github.com/pacstall/pacstall) package manager, or it can be installed manually. You may still need to run `tinkergame compat add` after installing with either of these methods.
+TinkerGame can be installed on Ubuntu and Ubuntu-based distros either via the [Pacstall](https://github.com/pacstall/pacstall) package manager, or it can be installed manually. You may still need to add TinkerGame as a [Steam Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool) after installing with either of these methods *(see `tinkergame help`)*.
 
 #### Pacstall
 TinkerGame can be installed via the Pacstall package manager with the following command:
@@ -271,9 +271,9 @@ TinkerGame can be installed on Ubuntu and Ubuntu-based distributions manually wi
 8. From here, run `ls -l` to list all the files in this directory. This will list all the languages that TinkerGame is available in.
 9. Look for the name of the language you want to use TinkerGame in, or English if your language is not available.
 10. Run `cp your_lang_file.txt ~/.config/tinkergame/lang`, replacing `your_lang_file.txt` with the name of the actual file.
-11. Run `./tinkergame` to configure TinkerGame for the first time. This will properly create all of the configuration files at `~/.config/tinkergame`.
+11. Run the `tinkergame` script once to configure TinkerGame for the first time. This will properly create all of the configuration files at `~/.config/tinkergame`.
 12. Update GTK Icons with `gtk-update-icon-cache`.
-13. Run `tinkergame compat add`.
+13. Add TinkerGame as a [Steam Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool) *(see `tinkergame help`)*.
 14. Restart Steam to refresh the list of Compatibility Tools.
 
 ### Nobara
@@ -310,7 +310,7 @@ User [SolarNyan](https://github.com/SolarNyan) has outlined the steps for instal
 SteamTinkerLaunch is also available in the form of [various community packages](https://software.opensuse.org/package/steamtinkerlaunch?locale=en) for OpenSUSE. If one of these packages is up-to-date, feel free to use it as well.
 
 ## Uninstall
-TinkerGame is very straightforward to uninstall. The first step is to run `tinkergame compat del`, which will remove TinkerGame as a compatibility tool from Steam.
+TinkerGame is very straightforward to uninstall. The first step is to remove TinkerGame as a compatibility tool from Steam *(see `tinkergame help`)*.
 
 Next, remove the `/dev/shm/tinkergame` folder. This stores some temporary files which are fairly small but removing it will give you a clean uninstall. If there are other similarly named folders in `/dev/shm`, feel free to remove them too.
 

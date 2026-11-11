@@ -8,7 +8,7 @@ I give very little time to my Steam Deck in general these days, and I have no us
 
 TinkerGame on Steam Deck has only been tested against Valve's official SteamOS, in particular it sees the most testing against the SteamOS Beta channel. It has not been tested against third-party distributions that can run on Steam Deck. Though there should not be issues, support may be limited on Steam Deck when running a distribution other than Valve's official SteamOS.
 
-After each major SteamOS update, if you plan to install tools like [ModOrganizer 2](https://github.com/360900/tinkergame/wiki/Mod-Organizer-2) you should run `tinkergame cleardeckdeps` and then re-run TinkerGame, in order to refresh any required dependencies.
+After each major SteamOS update, if you plan to install tools like [ModOrganizer 2](https://github.com/360900/tinkergame/wiki/Mod-Organizer-2) you should clear the downloaded Steam Deck dependencies *(see the STEAM section of `tinkergame help`)* and then re-run TinkerGame, in order to refresh any required dependencies.
 
 ## Table of Contents
 - [Installation](#installation)
@@ -93,7 +93,7 @@ TinkerGame's controller mapping will be automatically updated by TinkerGame if i
 
 #### Command-Line Usage
 Below is a list of commands for using TinkerGame's controller mappings on Steam Deck. If you are not comfortable with the command line you may want to skip these instructions.
-- To enable the controller mapping for your game, from the command line, run `steam steam://forceinputappid/$SteamAppId`, replacing `$SteamAppId` with your game's AppID. You can get your game's AppID by searching for it with `$HOME/tg/prefix/tinkergame gi $GameName`, where `$GameName` is the name of your game.
+- To enable the controller mapping for your game, from the command line, run `steam steam://forceinputappid/$SteamAppId`, replacing `$SteamAppId` with your game's AppID. You can get your game's AppID by looking it up by name with TinkerGame *(see the GET section of `tinkergame help`)*.
 - To reset the loaded configuration back to the default value, from the command line, run `steam tinkergame://forceinputappid/0`.
 - If you want to load the Steam Deck Interface controller mapping, from the command line, run `steam steam://forceinputappid/769` (This app is `"ValveTestApp769"`)
 

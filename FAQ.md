@@ -8,7 +8,7 @@ TinkerGame's UI is written using [Yad](https://github.com/v1cont/yad), a GTK3 to
 ## How Can I Install Yad On My Distribution?
 Yad is a project entirely independent from TinkerGame ([GitHub Link](https://github.com/v1cont/yad)). It is what TinkerGame uses for its UI. Due to a combination of factors, Yad is either unavailable or outdated on several distributions, including popular ones such as Ubuntu and its derivatives. It is possible to compile Yad yourself from source on any distribution, and there is also some guidance available on their GitHub page. This is the recommended way to get the most up-to-date Yad, should it be unavailable from your distribution or package manager.
 
-If you are not comfortable installing Yad from any of these methods, it should also be possible to install Yad using the TinkerGame command line options, `tinkergame yad ai`.
+If you are not comfortable installing Yad from any of these methods, it should also be possible to install a Yad AppImage using the TinkerGame command line options *(see the CONFIG section of `tinkergame help`)*.
 
 For more information on TinkerGame and Yad, see the [Yad wiki page](https://github.com/360900/tinkergame/wiki/Yad).
 
