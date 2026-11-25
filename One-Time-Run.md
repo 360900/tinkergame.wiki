@@ -1,6 +1,6 @@
 # [One Time Run](https://github.com/360900/tinkergame/wiki/One-Time-Run)
 ## Overview
-Using the One-Time-Run [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) in the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu) it is possible to select and run a custom executable inside the current game's [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix) with a selected version of Proton. There may be a few advantages to running a custom command specifically in the current game's prefix, but usually this is not strictly necessary, One-Time Run just provides an easy interface to run an executable once with a pre-defined prefix and Proton version.
+Using the "One time run" row in the Extras tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu) it is possible to select and run a custom executable inside the current game's [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix) with a selected version of Proton. There may be a few advantages to running a custom command specifically in the current game's prefix, but usually this is not strictly necessary, One-Time Run just provides an easy interface to run an executable once with a pre-defined prefix and Proton version.
 
 A good use-case for One-Time Run would be game patch installers such as [Resident Evil 4 HD](https://www.re4hd.com/) or the [Committee of Zero STEINS;GATE patch](https://github.com/CommitteeOfZero/sghd-patch).
 

@@ -14,7 +14,7 @@ TinkerGame exposes various GameScope features, including those that may not yet 
 *(in [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu) and [Game Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#Game-Config))*
 Set `USEGAMESCOPE` to 1 to automatically start GameScope when the game starts, either per game or globally. The command-line arguments used *(`GAMESCOPE_ARGS`)* can be configured both per game and globally as well. Some GameScope features exposed in TinkerGame are very new and may require a version of GameScope built from the latest Git release.
 
-GameScope can be easily configured *(and enabled)* with the built-in GameScope GUI, which can be found as [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) in the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu). **Please note that GameScope options are disabled on Steam Deck Game Mode** as it is unnecessary with Game Mode's bundled GameScope. However, GameScope **is** available in Steam Deck Desktop Mode.
+GameScope can be easily configured *(and enabled)* with the built-in GameScope GUI, which can be found as "Gamescope settings" row in the Look tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu). The Gamescope switch in the Quick settings tab turns it on or off. **Please note that GameScope options are disabled on Steam Deck Game Mode** as it is unnecessary with Game Mode's bundled GameScope. However, GameScope **is** available in Steam Deck Desktop Mode.
 
 There is a "Default" button available on the GameScope menu which allows you to easily reset all of your GameScope command options to default.
 

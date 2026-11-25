@@ -9,7 +9,7 @@
   - all installed shader repos which belong to a blocked repo *(see [Shader Repos](https://github.com/360900/tinkergame/wiki/Shader-Repositories))* are removed automatically
   - The Shader Selection Menu can be started
     - via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) _(with any directory as destination path)_
-    - directly from the [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) from the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
+    - directly from the "ReShade shaders for this game" row in the Look tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
     - automatically before game start
     - via [Tray-Icon](https://github.com/360900/tinkergame#Tray-Icon) _(so Shaders could be installed while the game is already running)_
 - for games with launchers not being in the same path as the actual game exe the destination path can be overridden _(used for both Shaders and [ReShade](https://github.com/360900/tinkergame/wiki/ReShade))_
@@ -48,7 +48,7 @@ TextureSearchPaths=.\reshade-shaders\Textures
 PreprocessorDefinitions=RESHADE_DEPTH_LINEARIZATION_FAR_PLANE=1000.0,RESHADE_DEPTH_INPUT_IS_UPSIDE_DOWN=0,RESHADE_DEPTH_INPUT_IS_REVERSED=1,RESHADE_DEPTH_INPUT_IS_LOGARITHMIC=0
 ```
 
-## Clicking "Game Shaders" in the main menu of TinkerGame:
+## Opening "ReShade shaders for this game" in the Look tab of the Main Menu:
 
 - It first downloads all shaders. (Trying this later on a different game was instant, no need to download the shaders again for the next game, nice.)
 - The new GUI for selecting shaders is perfect, with entire collections enabled/disabled at once.

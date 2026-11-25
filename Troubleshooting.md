@@ -45,7 +45,7 @@ Many distributions either do not have Yad installed or have a very outdated vers
 For more information, see the [TinkerGame Yad wiki page](https://github.com/360900/tinkergame/wiki/Yad) as well as the [TinkerGame FAQ section on Yad](https://github.com/360900/tinkergame/wiki/FAQ#how-can-i-install-yad-on-my-distribution).
 
 ## My Game Doesn't Start With TinkerGame
-This is commonly caused by an unresolved Proton version mismatch. Go to the Main Menu and re-select your Proton version. For example, there may be an unresolved GE-Proton or Proton Experimental version mismatch.
+This is commonly caused by an unresolved Proton version mismatch. Go to the Quick settings tab of the Main Menu and re-select your Proton version. For example, there may be an unresolved GE-Proton or Proton Experimental version mismatch.
 
 This can also be caused by trying to run Proton games using TinkerGame as a Launch Option, which is incorrect. To resolve this, you should use TinkerGame as a [Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool) for Proton games.
 

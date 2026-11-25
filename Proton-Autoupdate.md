@@ -1,13 +1,15 @@
 # [Proton Autoupdate](https://github.com/360900/tinkergame/wiki/Proton-Autoupdate)
 
-Both regular and custom (GE) Proton versions can be automatically updated if the corresponding option is set:
+Both regular and custom (GE-Proton, CachyOS Proton) Proton versions can be automatically updated if the corresponding option is set:
 
-# Proton-GE
+# GE-Proton and CachyOS Proton
 
-Optionally enable version bumps of the Proton-GE version per game by enabling `AUTOBUMPGE` _(="Auto last Proton-GE")_ in the [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu)
-When enabled **tinkergame**
-- checks for a new version upstream, prepares it if available
-- updates the Proton-GE version used for the current game automatically to the latest Proton-GE version if the currently used Proton is a Proton-GE version
+`AUTOBUMPGE` _(="Keep custom Proton up to date")_ in the [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu) is enabled by default.
+When the game uses a GE-Proton or CachyOS Proton build, **tinkergame**
+- checks upstream for a newer build of the same family once a day at most, and downloads it into `compatibilitytools.d` (older builds are kept)
+- switches the current game to the newest installed build of that family
+
+Rolling builds such as "Proton-GE Latest" and Valve's own Proton builds are left alone. Steam updates Valve's builds itself.
 
 # regular Proton
 

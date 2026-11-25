@@ -1,7 +1,7 @@
 # [Wine](https://github.com/360900/tinkergame/wiki/Wine)
 
 ## Overview
-TinkerGame allows for downloading and using Wine to run games. This can be useful for Non-Steam Games. Wine can be enabled from the Game Menu with a checkbox, and custom versions of Wine can be selected. Wine versions can be downloaded using the [Download Custom Wine](https://github.com/360900/tinkergame/wiki/Download-Custom-Wine) Extra Button on the Main Menu.
+TinkerGame allows for downloading and using Wine to run games. This can be useful for Non-Steam Games. Wine can be enabled from the Game Menu with a checkbox, and custom versions of Wine can be selected. Wine versions can be downloaded using the [Download Custom Wine](https://github.com/360900/tinkergame/wiki/Download-Custom-Wine) row in the Extras tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu).
 
 ## Adding Custom Wine Builds
 ### Download Custom Wine

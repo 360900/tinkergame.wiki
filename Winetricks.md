@@ -11,6 +11,10 @@ Silent winetricks installation:
 
 Set `DLWINETRICKS` to 1 to download and automatically update winetricks instead of using/depending on the system-wide installation.
 
+## Protontricks
+The "Install Windows components" row in the Fix problems tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu) opens the [Protontricks](https://github.com/Matoking/protontricks) GUI for the game's prefix, using the Proton version selected for the game. Without Protontricks installed, the TinkerGame Winetricks GUI below opens instead.
+From the command line: `tinkergame wine components <appid>`.
+
 For dotnet installation problems see [DotNet](https://github.com/360900/tinkergame/wiki/DotNet)
 
 ## Category and Proton selection

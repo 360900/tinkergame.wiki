@@ -89,7 +89,7 @@ The nxm-protocol mime type is automatically configured and updated for directly 
 - [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line): start Vortex directly _(see the MODS section of `tinkergame help`)_
 
 ### Vortex Configuration Options
-Most of the Vortex options can either be configured via the Vortex [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) from the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
+Most of the Vortex options can either be configured via the "Launch Vortex mod manager" row in the Mods tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
 or from the Vortex [Category Menu](https://github.com/360900/tinkergame/wiki/Category-Menus).
 This category menu supports [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)!
 
@@ -122,7 +122,7 @@ from the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) 
 It is not possible from here to disable Vortex for Games which have it enabled via [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections).
 In that case simply remove it regularly from the Steam Collection using the Steam Client.
 
-##### Vortex [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button)
+##### Vortex in the Mods tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
 
 ##### Vortex [Tray-Icon](https://github.com/360900/tinkergame/wiki/Tray-Icon)
 

@@ -46,7 +46,7 @@ When manually adding other repos, make sure to take care of the correct syntax:
 </details>
 
 A Shader-Repositories Dialog can be opened via
-- [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button)
+- "ReShade shader sources" row in the Look tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
 - [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line)
 
 Here all available shader repositories are listed with

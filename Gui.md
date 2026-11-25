@@ -23,7 +23,7 @@ This category menu supports [GUI-Columns](https://github.com/360900/tinkergame/w
 For additional information on the options above or further GUI options, see also:
 
 # [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
-* [Multiple Extra Buttons](https://github.com/360900/tinkergame/wiki/Extra-Button) are available from the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
+* Quick settings and tools grouped in tabs: Fix problems, Look, Mods and Extras
 * [Category Menus](https://github.com/360900/tinkergame/wiki/Category-Menus)
 * [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu)
 * [Default Menu](https://github.com/360900/tinkergame/wiki/Default-Menu)

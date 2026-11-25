@@ -62,7 +62,7 @@ If you want to install a custom ModOrganizer 2 executable version that you have 
 If you have already selected a custom ModOrganizer 2 installer executable on the Global Menu, assuming it is enabled, the install command will automatically pick up that executable. The order of priority is: `Installer path given to install command -> Installer path on Global Menu -> Installer will be downloaded from GitHub if neither are found`.
 
 ### Main Menu
-You can install ModOrganizer 2 from the Main Menu by pressing the "ModOrganizer 2" button. This will download, install and start ModOrganizer 2.
+You can install ModOrganizer 2 from the Main Menu with the "Launch Mod Organizer 2" row in the Mods tab. This will download, install and start ModOrganizer 2.
 
 ### Global Menu
 You can tweak how TinkerGame will set up the Wine environment for ModOrganizer 2 from the Global Menu, such as changing the ModOrganizer 2 Proton version (`USEMO2PROTON`), the prefix location (`MO2COMPDATA`), or if you have one, you can select a custom ModOrganizer 2 executable to use (`MO2CUSTOMINSTALLER`). Make sure to enable the checkbox to use the custom MO2 executable (`USEMO2CUSTOMINSTALLER`). This will take priority over the default behaviour to download ModOrganizer 2 from GitHub, and the install command will use this executable by default if the option is enabled and a valid executable is given (though passing a custom executable to the install command will still take priority over this Global Menu option).
@@ -118,7 +118,7 @@ This option will turn ModOrganizer 2 off, allowing you to start your game as tho
 ### Standalone Mode
 In Standalone Mode, ModOrganizer 2 is launched in its own [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix)/[Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata), which can optionally use its own [Proton version](https://github.com/360900/tinkergame/wiki/Proton-Versions). It can be used to configure mods for multiple games. However, it is **not** meant to be used to launch games. If you wish to run your games, you should use [Game Mode](#Game-Mode).
 
-To use Standalone Mode, you can launch ModOrganizer 2 via the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) *(see the MODS section of `tinkergame help`)*. You can also use the "ModOrganizer 2" [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) on the Main Menu, or use the [Tray Icon](https://github.com/360900/tinkergame/wiki/Tray-Icon).
+To use Standalone Mode, you can launch ModOrganizer 2 via the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) *(see the MODS section of `tinkergame help`)*. You can also use the "Launch Mod Organizer 2" row in the Mods tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu), or use the [Tray Icon](https://github.com/360900/tinkergame/wiki/Tray-Icon).
 
 No matter which mode is used, all ModOrganizer 2 data _(configs, downloads and so on)_ are stored in the MO2 [Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) and are just symlinked into the Steam game's [Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) when using [Game Mode](#Game-Mode).
 
@@ -174,7 +174,7 @@ There can be instances where the ModOrganizer 2 prefix gets corrupted, and by de
 1. Change your ModOrganizer 2 version in the Global Menu to a version that you know will work - A commonly reported broken version is **`GE-Proton7-43`**, so a version newer or older than this may be best
 2. Go to `~/.config/tinkergame/mo2`, this is where the ModOrganizer 2 prefix is created - Note that this path may be different on Flatpak
 3. Rename the existing prefix so that a new prefix can be generated
-4. Start ModOrganizer 2 from the command line *(see the MODS section of `tinkergame help`)*. Alternatively, using the Extra Button on the Main Menu should work as well.
+4. Start ModOrganizer 2 from the command line *(see the MODS section of `tinkergame help`)*. Alternatively, using the "Launch Mod Organizer 2" row in the Mods tab of the Main Menu should work as well.
 5. ModOrganizer 2 should open, follow the steps and select an empty instance and then close MO2
 6. At `~/.config/tinkergame/mo2` you should now have a fresh `compatdata` folder.
 7. Open two file explorer windows at `~/.config/tinkergame/mo2`, and in each of your `compatdata` folders (the fresh one and the one that was renamed), navigate to `pfx/drive_c/users/steamuser/AppData/Local`

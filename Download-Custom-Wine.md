@@ -3,7 +3,7 @@
 ## Overview
 TinkerGame provides basic functionality to download custom Wine builds. These are downloaded and extracted into the TinkerGame configuration folder. You can find the paths on the [Paths wiki page](https://github.com/360900/tinkergame/wiki/Paths), and they can be updated by modifying the `WINEDLDIR`.
 
-The Custom Wine download option can be found on the Main Menu, or accessed via the command line. Refer to `tinkergame help` for command line usage details.
+The Custom Wine download option can be found as "Download custom Wine" row in the Extras tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu), or accessed via the command line. Refer to `tinkergame help` for command line usage details.
 
 These Wine builds are used internally by TinkerGame, so are stored in its internal folder structure, much like [custom Proton downloads](https://github.com/360900/tinkergame/wiki/Download-Custom-Proton).
 

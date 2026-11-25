@@ -77,7 +77,7 @@ The `CUSTOM` variant is basically identical to the `REGULAR` one; the decision o
 # Re-Create Compatdata and Wineprefix
 **WARNING: Please be careful, as this includes save data for the game, and deleting the compatdata folder will cause Steam to sync an empty game save to Steam cloud; however, by default, tinkergame will create a backup in ```~/.config/tinkergame/backup/```** See [Backup-Support](https://github.com/360900/tinkergame/wiki/Backup-Support) for more info
 
-A [Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) and the [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix) inside can be simply recreated for a game, either by clicking the [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) from the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
+A [Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) and the [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix) inside can be simply recreated for a game, either with the "Reset Wine prefix" row in the Fix problems tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
 or via the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line).
 
 ![Ask_Recreate_Compatdata](https://github.com/frostworx/repo-assets/blob/master/pics/Ask_Recreate_Compatdata.jpg)
@@ -97,7 +97,7 @@ either as [Regular First-Time-Setup](https://github.com/360900/tinkergame/wiki/S
 The priority between `REGULAR` and `CUSTOM` depends on the launch constellation as follows:
  - [First-Time-Setup started manually](https://github.com/360900/tinkergame/wiki/Steam-First-Time-Setup#Manual-First-Time-Setup) 
    - if neither a `REGULAR` nor a `CUSTOM` file exists, the [Create Custom GUI](https://github.com/360900/tinkergame/wiki/Steam-First-Time-Setup#Create-Custom-First-Time-Setup)
-     opens *(automatically when started with [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button), and via 2nd GUI parameter when started from the command line)* where a `CUSTOM` *(or `ADDON`)* file can be created
+     opens *(automatically when started from the Main Menu, and via 2nd GUI parameter when started from the command line)* where a `CUSTOM` *(or `ADDON`)* file can be created
    - if one of both exists, all required variables are autodetected *(if possible)* and the [Regular First-Time-Setup](https://github.com/360900/tinkergame/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) is started
  - [First-Time-Setup started automatically](https://github.com/360900/tinkergame/wiki/Steam-First-Time-Setup#Automatical-First-Time-Setup) 
    - if neither the `REGULAR` nor a `CUSTOM` file exists, the regular `First-Time-Setup` is started, which also catches the `REGULAR` file for later use
@@ -108,7 +108,7 @@ The priority between `REGULAR` and `CUSTOM` depends on the launch constellation 
 
 
 # Create Custom-First-Time-Setup
-**tinkergame** offers the option to also create a First-Time-Setup Evaluator Script via GUI, either started via [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) from the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
+**tinkergame** offers the option to also create a First-Time-Setup Evaluator Script via GUI, either started via the "Steam first run setup" row in the Extras tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
 or via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) *(see the GAME section of `tinkergame help`)*.
 Optionally, one of the existing files can be used as a template to pre-enable the available packages:
 - the `ADDON` file
@@ -145,7 +145,7 @@ Depending on the availability of the `EVALSC` files, the Setup is either a [Regu
 **WARNING: Please be careful, as this includes save data for the game, and deleting the compatdata folder will cause Steam to sync an empty game save to Steam cloud; however, by default, tinkergame will create a backup in ```~/.config/tinkergame/backup/```** See [Backup-Support](https://github.com/360900/tinkergame/wiki/Backup-Support) for more info
 **
 
-This can be done either by simply clicking the `RE-CREATE WINEPREFIX` [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) from the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
+This can be done either by simply using the "Reset Wine prefix" row in the Fix problems tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
 or by using the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) to (re-)create the [Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) for a game *(see the GAME section of `tinkergame help`)*
 *(optionally opening the [Create Custom GUI](https://github.com/360900/tinkergame/wiki/Steam-First-Time-Setup#Create-Custom-First-Time-Setup) to configure custom setup)*
 When started manually, the Steam-internal requester showing the installation status doesn't open; that's why the [Notifier](https://github.com/360900/tinkergame/wiki/Notifier) is used here instead.

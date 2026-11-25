@@ -2,12 +2,12 @@
 
 All settings which are directly related to Steam can be found here.
 
-As most chapters are either informational, or their function is behind an [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button),
+As most chapters are either informational, or their function is in the Extras tab of the Main Menu,
  [SteamGridDB Support] is a separate [Category Menu](https://github.com/360900/tinkergame/wiki/Category-Menus)
 
 * [SteamGridDB Support](https://github.com/360900/tinkergame/wiki/SteamGridDB): Add custom grids from SteamGridDB manually or automatically for one or all installed games
 
-Also category related but available as [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) in the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu):
+Also category related but available in the Extras tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu):
 * [Add Non Steam Game](https://github.com/360900/tinkergame/wiki/Add-Non-Steam-Game): Add Non-Steam games either via command line or via GUI
 * [One Time Run](https://github.com/360900/tinkergame/wiki/One-Time-Run): quickly start a custom exe inside the games [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix)
 * [Steam First Time Setup](https://github.com/360900/tinkergame/wiki/Steam-First-Time-Setup): advanced support for 'Steam First Time Setup'

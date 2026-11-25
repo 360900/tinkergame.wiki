@@ -16,7 +16,7 @@ If you modify the "Start In" path (or `StartDir` field in `shortcuts.vdf`), plea
 ## Add Non-Steam Game GUI
 The GUI can be started via commandline, either without any further arguments or with a prefilled executable path *(see the STEAM section of `tinkergame help`)*.
 
-There is also an option on the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu) as an [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) to launch the Add Non-Steam Game GUI.
+There is also an "Add non-Steam game" row in the Extras tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu) to launch the Add Non-Steam Game GUI.
 
 ![image](https://github.com/360900/tinkergame/assets/7917345/f3f22c5b-54c0-4e85-9e30-469ad2ac703c)
 

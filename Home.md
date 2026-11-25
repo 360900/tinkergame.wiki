@@ -41,7 +41,7 @@ Corrections and additions to the wiki are welcome, either by opening an issue or
 * [Yad](https://github.com/360900/tinkergame/wiki/Yad)
 
 ### [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
-* [Multiple Extra Buttons](https://github.com/360900/tinkergame/wiki/Extra-Button) are available from the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
+* Quick settings and tools grouped in tabs: Fix problems, Look, Mods and Extras
 * [Category Menus](https://github.com/360900/tinkergame/wiki/Category-Menus)
 * [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu)
 * [Default Menu](https://github.com/360900/tinkergame/wiki/Default-Menu)

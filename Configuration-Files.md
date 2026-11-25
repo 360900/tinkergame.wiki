@@ -21,7 +21,7 @@ which can be found in the [Main Menu](https://github.com/360900/tinkergame/wiki/
 `STLDEFGAMECFG` *(`$STLCFGDIR/default_template.conf`)*
 Contains the default configurations options used as template for every new [Game Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#Game-Config).
 Most options are disabled by default. To deploy appropriate global options early, this file should be adjusted.
-All available options can be configured in the [Default Menu](https://github.com/360900/tinkergame/wiki/Default-Menu) available in the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu) 
+All available options can be configured in the [Default Menu](https://github.com/360900/tinkergame/wiki/Default-Menu) available as "Default settings" row in the Extras tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
 
 See [Configuration Difference](https://github.com/360900/tinkergame/wiki/Configuration-Difference) for finding differences between default and game config easily.
 

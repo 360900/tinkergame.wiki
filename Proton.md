@@ -1,7 +1,7 @@
 # [Proton](https://github.com/360900/tinkergame/wiki/Proton)
 
 **tinkergame** offers a broad range of Proton customization options.
-Most options can be found in the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
+The Proton version can be picked in the Quick settings tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu). Most other options can be found in the [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu)
 or directly in the [Proton Category Menu](https://github.com/360900/tinkergame/wiki/Category-Menus) *(see picture)*.
 The category menu also supports [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)!
 
@@ -25,7 +25,7 @@ The category menu also supports [GUI-Columns](https://github.com/360900/tinkerga
 * [DLSS](https://github.com/360900/tinkergame/wiki/DLSS): easily enable all options required for DLSS at once or separately
 * [Raytracing](https://github.com/360900/tinkergame/wiki/Raytracing): easily enable all options required for Raytracing at once or separately
 
-Also category related but available as [Extra Button](https://github.com/360900/tinkergame/wiki/Extra-Button) in the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu):
+Also category related but available in the Extras tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu):
 
 * [One Time Run](https://github.com/360900/tinkergame/wiki/One-Time-Run): quickly start a custom exe inside the games [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix)
 

@@ -74,7 +74,7 @@ TinkerGame v12.12 and older will copy the ReShade DLL that corresponds with the 
 It should be noted that by default, OpenGL games do not work with ReShade in TinkerGame v12.12.
 
 ## ReShade Auto Update
-With `RESHADEUPDATE` being enabled *(per game)* in the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu), new ReShade setups are downloaded/extracted automatically. Each ReShade version is also stored in a versioned folder from now on in the local TinkerGame downloads directory.
+With `RESHADEUPDATE` being enabled *(per game)* in the [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu), new ReShade setups are downloaded/extracted automatically. Each ReShade version is also stored in a versioned folder from now on in the local TinkerGame downloads directory.
 
 ReShade is updated based on the global ReShade version in the [Global Menu](https://github.com/360900/tinkergame/wiki/Global-Menu), which can also be auto-updated to the latest release version with the Auto-update ReShade checkbox in the [Global Menu](https://github.com/360900/tinkergame/wiki/Global-Menu). On each boot of a game using ReShade, the ReShade DLLs with their respective selected names are automatically updated in every game directory.
 
