@@ -29,6 +29,7 @@
   - [Command Line Arguments](https://github.com/360900/tinkergame/wiki/Game-Command-Line-Arguments)
 - Utilities
   - [Boxtron](https://github.com/360900/tinkergame/wiki/Boxtron)
+  - [Frame Generation](https://github.com/360900/tinkergame/wiki/Frame-Generation)
   - [GameScope](https://github.com/360900/tinkergame/wiki/GameScope)
   - [GameMode](https://github.com/360900/tinkergame/wiki/GameMode)
   - [MangoHud](https://github.com/360900/tinkergame/wiki/MangoHud)

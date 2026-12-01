@@ -16,7 +16,7 @@ The settings most games need, saved for the current game:
 - **FPS counter** - Shows the frame rate and system load in game with [MangoHud](https://github.com/360900/tinkergame/wiki/MangoHud).
 - **GameMode** - Lets Feral [GameMode](https://github.com/360900/tinkergame/wiki/GameMode) tune your system while the game runs.
 - **Use dedicated GPU** - Runs the game on the dedicated GPU (see [Dedicated GPU](https://github.com/360900/tinkergame/wiki/Dedicated-GPU)). Only shown on systems with a dedicated GPU.
-- **Frame generation (MAKO)** - Adds generated frames with MAKO. Only shown when MAKO is installed.
+- **Frame generation (MAKO)** - Adds generated frames for smoother motion and can upscale the game (see [Frame Generation](https://github.com/360900/tinkergame/wiki/Frame-Generation)).
 - **ReShade** - Adds [ReShade](https://github.com/360900/tinkergame/wiki/ReShade) effects to the game. Press Home in game to open ReShade.
 - **Gamescope** - Runs the game inside [GameScope](https://github.com/360900/tinkergame/wiki/GameScope).
 
@@ -34,6 +34,7 @@ The settings are saved when you press **Play**, **Settings** or **Exit**, or ope
 - **DXVK performance overlay** - Pick what the DXVK overlay shows in game (see [Dxvk Hud Options](https://github.com/360900/tinkergame/wiki/Dxvk-Hud-Options)).
 - **ReShade shaders for this game** - Pick which downloaded ReShade shaders this game uses (see [Shader Management](https://github.com/360900/tinkergame/wiki/Shader-Management)).
 - **ReShade shader sources** - Choose which online collections shaders are downloaded from (see [Shader Repositories](https://github.com/360900/tinkergame/wiki/Shader-Repositories)).
+- **Frame generation and upscaling** - Multiplier, target FPS, model and upscaler for this game (see [Frame Generation](https://github.com/360900/tinkergame/wiki/Frame-Generation)).
 - **Gamescope settings** - Set the Gamescope resolution, upscaling and frame limit for this game (see [GameScope](https://github.com/360900/tinkergame/wiki/GameScope)).
 
 ## Mods
