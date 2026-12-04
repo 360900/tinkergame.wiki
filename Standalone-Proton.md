@@ -5,14 +5,14 @@
 This feature is available via the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) *(see the PROTON section of `tinkergame help`)*
 and offers both a "direct start" and a GUI mode:
 
-- Without a game title, the [GUI](#Standalone-GUI) is opened directly.
+- Without a game title, the [GUI](#standalone-gui) is opened directly.
 - With a game title, if the **tinkergame** config file for that title already exists, the game in this config is started directly and silently using the Proton version, [Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) and command line arguments from the same config.
-  If it doesn't exist yet, the [GUI](#Standalone-GUI) is opened using the given title as game title.
-- With an additional argument after the game title, the [GUI](#Standalone-GUI) opens in any case.
-  If the **tinkergame** config file for that title already exists, the values are autofilled in the [GUI](#Standalone-GUI) with the stored values.
+  If it doesn't exist yet, the [GUI](#standalone-gui) is opened using the given title as game title.
+- With an additional argument after the game title, the [GUI](#standalone-gui) opens in any case.
+  If the **tinkergame** config file for that title already exists, the values are autofilled in the [GUI](#standalone-gui) with the stored values.
 - All found game titles can also be listed.
 
-#Standalone-GUI
+## Standalone GUI
 
 Using the GUI a new game can be configured, an existing one can be changed or loaded
 and the game can be directly started.

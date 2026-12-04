@@ -62,7 +62,7 @@ If autodetection failed for whatever reason, it is still possible to pick the ga
 
 The vr-video-player author was so kind to accept a small patch, to work better with **tinkergame**.
 It is possible to zoom in and out live, and the zoom state is written into a temporary file, which **tinkergame** picks up.
-The value is stored in the internal [SBS Tweak](https://github.com/360900/tinkergame/wiki/Tweaks#sbs-tweaks) config (also when changed) and read from there from now on.
+The value is stored in the internal SBS Tweak config (also when changed) and read from there from now on.
 
 To make switching between the game and vr-video-player windows easier (with HMD), there is also the option [Toggle Open Windows](https://github.com/360900/tinkergame/wiki/Toggle-Open-Windows).
 So switching between the windows is easily possible with *Alt+Tab*.

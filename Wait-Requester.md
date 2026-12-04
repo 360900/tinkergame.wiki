@@ -15,7 +15,7 @@ It also
 The [Wait requester](#Wait-requester) will wait `WAITEDITOR` seconds for user input *(either Space or the `OK` button)*
 
 When `WAITEDITOR` is set to 0 *(in the [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu))*, **tinkergame** starts the game directly with the current configuration.
-If `MAXASK` in the [Global Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#Global-Config) *(f.e. via [Global Menu](https://github.com/360900/tinkergame/wiki/Global Menu))* is defined, the requester can be cancelled a maximum of `MAXASK` times
+If `MAXASK` in the [Global Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#Global-Config) *(f.e. via [Global Menu](https://github.com/360900/tinkergame/wiki/Global-Menu))* is defined, the requester can be cancelled a maximum of `MAXASK` times
 before `WAITEDITOR` is automatically set to 0 for the selected game.
 Letting the requester timeout does not count as cancelled.
 The "Cancelled counter" is stored directly in the [Game Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#Game-Config) as `ASKCNT`

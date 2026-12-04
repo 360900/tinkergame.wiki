@@ -13,5 +13,5 @@ ROBERTAARGS=--wait-before-run
 **
 which is valid at least if you installed roberta manually.
 
-To start a game with roberta either set `USEROBERTA` in the [Game Config](#Menu-Config) *(f.e. via [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu))* or put the game into the [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections) "ScummVM".
+To start a game with roberta either set `USEROBERTA` in the [Game Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#game-config) *(f.e. via [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu))* or put the game into the [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections) "ScummVM".
 Alternatively duplicate the file to a different name which you want to use as collection name, ideally into `STLCOLLECTIONDIR` *(see [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections))*.

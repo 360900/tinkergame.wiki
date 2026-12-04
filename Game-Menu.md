@@ -6,7 +6,7 @@ All options in here are stored in the [Game Config](https://github.com/360900/ti
 There are too many options to list them here.
 
 If the [Game Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#game-config) does not exist yet,
-it will be created with the [Game Default Config Template](https://github.com/360900/tinkergame/wiki/Configuration-Files#game-default-config-template),
+it will be created with the [Game Default Config Template](https://github.com/360900/tinkergame/wiki/Configuration-Files#default-config),
 which in turn can be configured in the [Default Menu](https://github.com/360900/tinkergame/wiki/Default-Menu).
 
 This menu supports [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)!
