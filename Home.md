@@ -68,6 +68,7 @@ Corrections and additions to the wiki are welcome, by opening an issue.
 * [Command-Line](https://github.com/360900/tinkergame/wiki/Command-Line): multiple command line options
 * [Tweaks](https://github.com/360900/tinkergame/wiki/Tweaks): short Tweaks description
 * [Configuration-Files](https://github.com/360900/tinkergame/wiki/Configuration-Files): small overview over most config files
+* [Configuration Options](https://github.com/360900/tinkergame/wiki/Configuration-Options): every config option with its default and description
 * [Configuration Difference](https://github.com/360900/tinkergame/wiki/Configuration-Difference): menu showing differences between current game and default config
 * [Appinfo](https://github.com/360900/tinkergame/wiki/Appinfo): extract information from appinfo.vdf
 * [Game-Command-Line-Arguments](https://github.com/360900/tinkergame/wiki/Game-Command-Line-Arguments): fully customizable game command line options

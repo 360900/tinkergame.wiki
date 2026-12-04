@@ -37,6 +37,7 @@
   - [Winetricks](https://github.com/360900/tinkergame/wiki/Winetricks)
 - Advanced
   - [Configuration Files](https://github.com/360900/tinkergame/wiki/Configuration-Files)
+  - [Configuration Options](https://github.com/360900/tinkergame/wiki/Configuration-Options)
   - [HiDPI Scaling](https://github.com/360900/tinkergame/wiki/HiDPI-Scaling)
   - [Paths](https://github.com/360900/tinkergame/wiki/Paths)
   - [Steam Collections](https://github.com/360900/tinkergame/wiki/Steam-Collections)

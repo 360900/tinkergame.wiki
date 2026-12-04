@@ -1,7 +1,7 @@
 # [Configuration Files](https://github.com/360900/tinkergame/wiki/Configuration-Files) 
 
 **tinkergame** uses both systemwide and user configuration files.
-This text is just some basic info and not all configs are covered, as nobody uses the config files directly anyway and it wouldn't make sense to always update this text when a new config is added.
+This page covers the config files. Every option in them is listed on [Configuration Options](https://github.com/360900/tinkergame/wiki/Configuration-Options).
 If you're interested, just take a look into your `STLCFGDIR` *(see below)* for user configs and `SYSTEMSTLCFGDIR` *(/usr/share/tinkergame/)* for system-wide configs.
 
 # User Configuration
