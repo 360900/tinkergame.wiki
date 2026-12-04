@@ -1,11 +1,10 @@
 **Quick Links**
 - [Changelog](https://github.com/360900/tinkergame/wiki/Changelog)
 - [Installation](https://github.com/360900/tinkergame/wiki/Installation)
-  - [Dependencies](https://github.com/360900/tinkergame/wiki/Installation#dependencies-1)
-  - [Package Manager](https://github.com/360900/tinkergame/wiki/Installation#package-manager)
-  - [ProtonUp-Qt](https://github.com/360900/tinkergame/wiki/Installation#protonup-qt)
+  - [Dependencies](https://github.com/360900/tinkergame/wiki/Installation#dependencies)
+  - [Installer](https://github.com/360900/tinkergame/wiki/Installation#installer)
+  - [ProtonPlus](https://github.com/360900/tinkergame/wiki/Installation#protonplus)
   - [Steam Deck](https://github.com/360900/tinkergame/wiki/Installation#steam-deck)
-  - [Steam Flatpak](https://github.com/360900/tinkergame/wiki/Installation#steam-flatpak)
   - [Ubuntu & Derivatives](https://github.com/360900/tinkergame/wiki/Ubuntu-&-Derivatives)
 - Usage
   - [FAQ](https://github.com/360900/tinkergame/wiki/FAQ)
@@ -20,7 +19,6 @@
   - [ModOrganizer 2](https://github.com/360900/tinkergame/wiki/Mod-Organizer-2)
   - [Vortex Mod Manager](https://github.com/360900/tinkergame/wiki/Vortex)
 - Platform-Specific Documentation
-  - [ProtonUp-Qt](https://github.com/360900/tinkergame/wiki/ProtonUp-Qt)
   - [Steam Deck](https://github.com/360900/tinkergame/wiki/Steam-Deck)
   - [Steam Flatpak](https://github.com/360900/tinkergame/wiki/Steam-Flatpak)
 - Tweaks

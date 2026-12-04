@@ -1,6 +1,6 @@
 # [Downloads](https://github.com/360900/tinkergame/wiki/Downloads)
 
-The `$STLDLDIR` directory stores all downloads started through TinkerGame. Typically this path is `~/.config/tinkergame/downloads`, but may be different for [Flatpak TinkerGame](https://github.com/360900/tinkergame/wiki/Steam-Flatpak).
+The `$STLDLDIR` directory stores all downloads started through TinkerGame. Typically this path is `~/.config/tinkergame/downloads`.
 
 A short list of programs that TinkerGame may store in this downloads folder includes:
 * [Custom Proton](https://github.com/360900/tinkergame/wiki/Download-Custom-Proton)

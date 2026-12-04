@@ -14,7 +14,7 @@ TinkerGame can be configured as a Steam Compatibility Tool with the built-in [Co
 - check whether TinkerGame is installed as a Compatibility Tool and where its symlink points
 
 Adding it creates a TinkerGame directory inside Steam's `compatibilitytools.d` folder and:
-- symlinks the `tinkergame` script into it (from wherever it was installed, such as `/usr/bin/tinkergame` or `~/tg/prefix/tinkergame`)
+- symlinks the `tinkergame` script into it (from wherever it was installed, such as `/usr/bin/tinkergame`, `~/.local/bin/tinkergame` or `~/tg/prefix/tinkergame`)
 - writes a `toolmanifest.vdf` containing the commandline Steam needs to launch TinkerGame
 - writes a `compatibilitytool.vdf` describing the tool to Steam, including the internal name `Proton-tg` (used for Non-Steam shortcut assignments too)
 

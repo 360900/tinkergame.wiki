@@ -12,11 +12,9 @@ TinkerGame can be set as a launch option, meaning you do not have to force Tinke
 
 To use TinkerGame as a launch option, simply add `tinkergame %command%` to your native Linux game's launch options.
 
-![TinkerGame launch option](https://user-images.githubusercontent.com/7917345/197295796-0d62b5d3-b1ec-4891-8a57-6c9a379910f3.png)
-
 If you are using multiple launch options, you can instead set these within TinkerGame by setting [Game Command Line Arguments](https://github.com/360900/tinkergame/wiki/Game-Command-Line-Arguments) from the [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu).
 
-If you installed via **[ProtonUp-Qt](https://github.com/360900/tinkergame/wiki/ProtonUp-Qt)**, you may have to add the launch option with the path to its installation. The following should work: `$HOME/tg/prefix/tinkergame %command%`.
+If `tinkergame` is not in your `PATH`, use the full path to it, such as `~/.local/bin/tinkergame %command%` for a user install or `/home/deck/tg/prefix/tinkergame %command%` on [Steam Deck](https://github.com/360900/tinkergame/wiki/Steam-Deck).
 
 On [Steam Deck](https://github.com/360900/tinkergame/wiki/Steam-Deck) in Game Mode there may be issues using TinkerGame as a launch option ([#630](https://github.com/sonic2kk/steamtinkerlaunch/issues/630)). It should work fine in Desktop Mode however.
 

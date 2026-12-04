@@ -28,16 +28,16 @@ After each major SteamOS update, if you plan to install tools like [ModOrganizer
   - [Contributing](#contributing)
 
 ## Installation
-See the [Installation wiki](https://github.com/360900/tinkergame/wiki/Installation#steam-deck) for detailed installation instructions. You can also install TinkerGame via [ProtonUp-Qt](https://github.com/360900/tinkergame/wiki/Installation#protonup-qt) v2.7.3 or higher. Once again, make sure you are using the very latest TinkerGame-git release and NOT a stable release.
+See the [Installation wiki](https://github.com/360900/tinkergame/wiki/Installation#steam-deck) for detailed installation instructions.
 
-In some rare instances, some networks may prevent TinkerGame from correctly downloading Yad, the UI toolkit used by TinkerGame (see [#707](https://github.com/sonic2kk/steamtinkerlaunch/issues/707)). In such an instance, you may need to manually download the Yad AppImage from [the TinkerGame-Tweaks releases page](https://github.com/sonic2kk/steamtinkerlaunch-tweaks/releases/tag/Yad-8418e37-x86_64.AppImage), and save it to `~/tg/deps/usr/bin` (you are also free to provide your own AppImage if you'd like). Once downloaded, you'll want to create a symlink in that folder to the Yad AppImage file and name that symlink `yad`. You can do this from the command line **or** from the Dolphin file manager by dragging the downloaded AppImage to an empty part of the same folder it is downloaded in and choosing the "Link Here" option.
+In some rare instances, some networks may prevent TinkerGame from downloading Yad, the UI toolkit used by TinkerGame (see [#707](https://github.com/sonic2kk/steamtinkerlaunch/issues/707)). Then download the Yad AppImage from the [SteamTinkerLaunch-Tweaks releases page](https://github.com/sonic2kk/steamtinkerlaunch-tweaks/releases/tag/Yad-8418e37-x86_64.AppImage) yourself and save it to `~/tg/deps`. TinkerGame picks up any file there whose name starts with `yad` and ends with `.AppImage`.
 
-**Note**: The upstream SteamTinkerLaunch Flatpak may be offered for download in KDE Discover. That release is **only for [Steam Flatpak](https://github.com/360900/tinkergame/wiki/Steam-Flatpak)**, which the Steam Deck does **not** use, and it installs SteamTinkerLaunch rather than TinkerGame. Do not report issues with using it on Steam Deck unless you are for some reason explicitly using Steam Flatpak on Steam Deck.
+**Note**: The Flatpak offered in KDE Discover is the upstream SteamTinkerLaunch extension for [Flatpak Steam](https://github.com/360900/tinkergame/wiki/Steam-Flatpak), not TinkerGame.
 
 ## Usage
 TinkerGame will automatically add itself as a [Steam Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool) after installation. Make sure to restart Steam for TinkerGame to show up.
 
-[General TinkerGame usage](https://github.com/360900/tinkergame#general-usage) still applies on Steam Deck, meaning you should still use the [Steam Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool) for Proton games, and use the [Steam Launch Option](https://github.com/360900/tinkergame/wiki/Steam-Launch-Option) **only** for Native Linux games. Note that for the launch option, you may have to specify the full path to TinkerGame as `/home/deck/tg/prefix/tinkergame`.
+[General TinkerGame usage](https://github.com/360900/tinkergame#use-with-steam) still applies on Steam Deck, meaning you should still use the [Steam Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool) for Proton games, and use the [Steam Launch Option](https://github.com/360900/tinkergame/wiki/Steam-Launch-Option) **only** for Native Linux games. Note that for the launch option, you may have to specify the full path to TinkerGame as `/home/deck/tg/prefix/tinkergame`.
 
 TinkerGame should work fine in both Game Mode and Desktop Mode, with the exception of native games in Game Mode. There is a known issue with TinkerGame and native Linux games in Steam Deck Game Mode with no known workarounds or fixes yet, but it is being tracked at [#630](https://github.com/sonic2kk/steamtinkerlaunch/issues/630).
 
@@ -45,7 +45,7 @@ TinkerGame should work fine in both Game Mode and Desktop Mode, with the excepti
 ### Setup
 The installation process of TinkerGame on Steam Deck is a little different from a regular Linux desktop. The Steam Deck's root filesystem is read-only, which means any extra programs installed here will be wiped. This means it is not recommended to install TinkerGame and its dependencies into the root filesystem. On Steam Deck, TinkerGame will install itself and any extra dependencies missing from SteamOS locally to your home folder at `/home/deck/tg`.
 
-If you have installed TinkerGame **manually**, as Steam Deck support is currently in early stages, each time TinkerGame is run on Steam Deck it will automatically update to the latest git release of TinkerGame, meaning you will automatically get any fixes for your Steam Deck - provided you have an Internet connection! If you installed via ProtonUp-Qt, TinkerGame **will not** automatically update on Steam Deck. 
+If you have installed TinkerGame **manually**, as Steam Deck support is currently in early stages, each time TinkerGame is run on Steam Deck it will automatically update to the latest git release of TinkerGame, meaning you will automatically get any fixes for your Steam Deck - provided you have an Internet connection! 
 
 TinkerGame knows when it is running on Steam Deck by testing `[ -f "/etc/os-release" ] && grep -q "steamdeck" "/etc/os-release"`, and will log that it is running on Steam Deck in its `tinkergame.log` file. It also knows when it is running in Game Mode, by checking whether GameScope is running when launched, and making some Game Mode-specific tweaks.  
 

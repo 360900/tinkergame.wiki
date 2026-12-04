@@ -49,10 +49,8 @@ This is commonly caused by an unresolved Proton version mismatch. Go to the Quic
 
 This can also be caused by trying to run Proton games using TinkerGame as a Launch Option, which is incorrect. To resolve this, you should use TinkerGame as a [Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool) for Proton games.
 
-## Flatpak TinkerGame / TinkerGame from Discover is not working
-Many users, particularly those on Steam Deck, will incorrectly attempt to install the SteamTinkerLaunch Flatpak (i.e. installing through Discover). That Flatpak installs upstream SteamTinkerLaunch and, as noted on the [Steam Deck wiki page](https://github.com/360900/tinkergame/wiki/Steam-Deck#installation), is only for use with Flatpak Steam. There is currently no TinkerGame Flatpak. If you want TinkerGame, install it following one of the steps on the [Installation wiki page](https://github.com/360900/tinkergame/wiki/Installation).
-
-If you *are* using Flatpak Steam, and Flatpak TinkerGame is still not working for you, please [open an issue](https://github.com/360900/tinkergame/issues/choose).
+## TinkerGame from Discover is not working
+The Flatpak offered in Discover is the upstream SteamTinkerLaunch extension for Flatpak Steam, not TinkerGame. TinkerGame has no Flatpak and does not support Flatpak Steam. Install it as described on [Installation](https://github.com/360900/tinkergame/wiki/Installation).
 
 ## [Insert Program Here] isn't working
 Make sure you have the program installed and that it is available on your PATH. You can check if a tool is on your path from terminal by running `which <progam_name>`. If you installed a tool as an AppImage or Flatpak, TinkerGame may be unable to find it. TinkerGame does not download tools for you, it only integrates with existing tools on your system.

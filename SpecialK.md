@@ -13,7 +13,7 @@ When SpecialK is enabled for a game, TinkerGame will perform the following:
     - **NOTE**: This requires a package that provides 7zip to be installed on your system 
     - You can also download Special K from the [TinkerGame Command Line options](https://github.com/360900/tinkergame/wiki/Command-Line).
     - SpecialK Nightly option will download directly from GitHub Actions and may have improvements over the stable channel releases.
-- Use `custom` SpecialK version which can pick up custom `SpecialK32.dll` and `SpecialK64.dll` files, or extract them from a given SpecialK installer executable, from the `~/.config/tinkergame/downloads/specialk/custom` folder (or Flatpak equivalent).
+- Use `custom` SpecialK version which can pick up custom `SpecialK32.dll` and `SpecialK64.dll` files, or extract them from a given SpecialK installer executable, from the `~/.config/tinkergame/downloads/specialk/custom` folder.
 - Checkbox option to automatically download and use the latest SpecialK
 - Determine the architecture of the game executable to know what SpecialK DLL to use
 - Download/update the [SpecialK Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) to know which rendering API to use

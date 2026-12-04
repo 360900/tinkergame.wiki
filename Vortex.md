@@ -15,8 +15,6 @@ Notes for Steam Deck users:
 - **Do not** attempt to install Vortex from Steam Deck Game Mode, ever.
 - Use TinkerGame-git for the most up-to-date Vortex fixes.
 
-Note for Flatpak users: If you're using Steam Flatpak, you may need to use the `S` drive when choosing the staging folder path. See [#821 (comment)](https://github.com/sonic2kk/steamtinkerlaunch/issues/821#issuecomment-1581352783) for more details.
-
 **Aside**: The information on this wiki page is probably mostly up to date, but it is due for a complete rewrite and reformat.
 
 ## Support

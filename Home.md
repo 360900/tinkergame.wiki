@@ -76,7 +76,7 @@ Corrections and additions to the wiki are welcome, by opening an issue.
 * [SpecialK](https://github.com/360900/tinkergame/wiki/SpecialK): _(partial)_ SpecialK support
 * [FlawlessWidescreen](https://github.com/360900/tinkergame/wiki/FlawlessWidescreen): FlawlessWidescreen support
 * [Standalone-Launcher](https://github.com/360900/tinkergame/wiki/Standalone-Launcher): easily start any linux or windows exe with its own **TinkerGame** configs automatically 
-* [Steam Flatpak](https://github.com/360900/tinkergame/wiki/Steam-Flatpak): Flatpak support
+* [Steam Flatpak](https://github.com/360900/tinkergame/wiki/Steam-Flatpak): not supported
 
 
 ### [Paths](https://github.com/360900/tinkergame/wiki/Paths)

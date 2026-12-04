@@ -13,11 +13,7 @@ If you are not comfortable installing Yad from any of these methods, it should a
 For more information on TinkerGame and Yad, see the [Yad wiki page](https://github.com/360900/tinkergame/wiki/Yad).
 
 ## TinkerGame from Discover isn't working
-If you installed TinkerGame from Discover (i.e., on Steam Deck) you are using the [Flatpak TinkerGame](https://github.com/360900/tinkergame/wiki/Steam-Flatpak), which is for users of Flatpak Steam only. The Discover page also explicitly mentions that it is only for use with Flatpak Steam.
-
-If you are not using Flatpak Steam, you'll want to install TinkerGame in the appropriate way for your system. For most users, you'll want to install with [ProtonUp-Qt](https://github.com/360900/tinkergame/wiki/ProtonUp-Qt).
-
-If you **are** using Flatpak Steam and you run into an issue, please [open an issue](https://github.com/360900/tinkergame/issues/new/choose). Please note that Flatpak TinkerGame is **not** supported on Steam Deck.
+The Flatpak offered in Discover is the upstream SteamTinkerLaunch extension for Flatpak Steam, not TinkerGame. TinkerGame has no Flatpak and does not support Flatpak Steam. Install it as described on [Installation](https://github.com/360900/tinkergame/wiki/Installation).
 
 ## Will you add 'X' feature?
 Maybe! Feel free to [open an issue](https://github.com/360900/tinkergame/issues/new/choose) for your feature request, giving as much background and justification as possible. Any technical notes would also be appreciated!
