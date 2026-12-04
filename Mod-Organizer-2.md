@@ -99,7 +99,7 @@ However, executable names can be changed. So if TinkerGame tries to use `moshort
 
 If you need to, you can choose to override the default select executable that ModOrganizer 2 uses in Silent Mode. This can be configured on the Game Menu, where there is a dropdown that contains the executable profiles for that game's instance. However, you can also enter your own custom value, if you know what you're doing.
 
-![image](https://github.com/360900/tinkergame/assets/7917345/1cc0392a-36b6-4ce6-9ec9-77f14a93a0d5)
+![image](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/1cc0392a-36b6-4ce6-9ec9-77f14a93a0d5)
 
 If you enter a custom value that does not exist, ModOrganizer 2 will show an error dialog and the game will close. It will not open its UI to prompt you to make any changes. If in doubt, use the values listed in the dropdown, and only select one of these values if you absolutely need to!
 

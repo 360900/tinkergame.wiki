@@ -33,7 +33,7 @@ I won't be able to support and/or maintain custom AppImages, so you're welcome t
 ## AppImage
 The AppImage option optionally accepts either a local path or a download URL:
 
-- nothing given → **current default AppImage is downloaded/used from [here](https://github.com/360900/tinkergame-tweaks/tags)** (built using GitHub CI)
+- nothing given → **current default AppImage is downloaded/used from [here](https://github.com/sonic2kk/steamtinkerlaunch-tweaks/tags)** (built using GitHub CI)
 - absolute path to a local yad AppImage → **sets the absolute path as `yad` command**
 - http/s URL → **multiple options:**
   - valid URL

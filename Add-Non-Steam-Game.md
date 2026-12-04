@@ -18,7 +18,7 @@ The GUI can be started via commandline, either without any further arguments or 
 
 There is also an "Add non-Steam game" row in the Extras tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu) to launch the Add Non-Steam Game GUI.
 
-![image](https://github.com/360900/tinkergame/assets/7917345/f3f22c5b-54c0-4e85-9e30-469ad2ac703c)
+![image](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/f3f22c5b-54c0-4e85-9e30-469ad2ac703c)
 
 ### Paths
 The only field you have to specify here is the EXE. You can also drag the executable into the window and drop it on top of the file picker box. The game name will be inferred from the EXE name, and the Start Directory will be set as the executable's directory. For example, if the executable is in `/home/gaben/Games/GOG/Cat Quest/CatQuest.exe`, the StartDir will be `/home/gaben/Games/GOG/Cat Quest`.

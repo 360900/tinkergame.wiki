@@ -6,7 +6,7 @@ A good use-case for One-Time Run would be game patch installers such as [Residen
 
 One-Time Run supports running Windows executables with Proton, which is the primary use-case as it allows running executables in a game's prefix, but you can also equally run Linux binaries/scripts here as well.
 
-![One-Time Run Example](https://github.com/360900/tinkergame/assets/7917345/60051ad0-7701-4aff-8112-99c7f2af5046)
+![One-Time Run Example](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/60051ad0-7701-4aff-8112-99c7f2af5046)
 
 Note: If you would like to permanently set a custom command to run as opposed to a one-off command, please see the [Custom Command](https://github.com/360900/tinkergame/wiki/Custom-Command) option and the [Custom User Start/Stop scripts](https://github.com/360900/tinkergame/wiki/Start-Stop-Scripts) to start custom scripts when game starts/ends.
 

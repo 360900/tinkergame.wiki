@@ -45,7 +45,7 @@ Please note that this option **only applies to GUI applications**, such as game 
 ### Winecfg
 This option can be configured from Winecfg, under the "Graphics" tab, and in the "Screen Resolution" section. You can access Winecfg for a game prefix in TinkerGame from the [One-Time Run menu](https://github.com/360900/tinkergame/wiki/One-Time-Run). Below is a screenshot of my Winecfg setup, where I have chosen a DPI value of `150`, as this is what looks best to me on my displays, including my 150% scaled display. Play around with the values and find one that suits you.
 
-![image](https://github.com/360900/tinkergame/assets/7917345/9896641c-7b89-458d-b167-277a048df7e9)
+![image](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/9896641c-7b89-458d-b167-277a048df7e9)
 
 ### Registry
 Like with the vast majority of options in Winecfg, the DPI scaling factor is written out to the prefix's registry. It is written out to `HKEY_CURRENT_USER\Control Panel\Desktop\LogPixels`, stored as hexadecimal. To update this value without the use of Winecfg, you can manually edit the registry. Be careful with which Proton/Wine version you use, as you could update the prefix if you use a version that does not match the last used version in the prefix!

@@ -41,7 +41,7 @@ You can also tell TinkerGame how to manage games which already have grids in the
 ### Per-Game GUI
 There is a command to open a GUI to download SteamGridDB artwork for a given game *(see the ARTWORK section of `tinkergame help`)*.
 
-![image](https://github.com/360900/tinkergame/assets/7917345/f8eb4b62-6c38-4e99-b0f2-aef7fa09c3b6)
+![image](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/f8eb4b62-6c38-4e99-b0f2-aef7fa09c3b6)
 
 This GUI is a frontend for the command line usage below; the information entered here is automatically passed to the command. It functions identically to the command line usage.
 
@@ -85,7 +85,7 @@ The SteamGridDB API which TinkerGame uses takes a number of options in order to 
 
 In order to set the filters for how to search SteamGridDB, you must update the values either on the Global Menu or in the Global Config file. From the Global Menu, you can also enable and disable various grids, so if you only want to download boxart for example, you can disable the other grid types.
 
-![image](https://github.com/360900/tinkergame/assets/7917345/13262bf6-e748-46b4-86ef-2850b9f6931e)
+![image](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/13262bf6-e748-46b4-86ef-2850b9f6931e)
 
 Make sure you review the defaults before continuing, in case you want different settings. For example, animated artwork will not be returned by default as the APNG file sizes can be very large, but if you want animated artwork you can enable it in the Global Menu.
 

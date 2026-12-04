@@ -18,7 +18,7 @@ GameScope can be easily configured *(and enabled)* with the built-in GameScope G
 
 There is a "Default" button available on the GameScope menu which allows you to easily reset all of your GameScope command options to default.
 
-![GameScope GUI](https://github.com/360900/tinkergame/assets/7917345/a0463059-6762-41cf-a994-13f86bce3aca)
+![GameScope GUI](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/a0463059-6762-41cf-a994-13f86bce3aca)
 
 ## Features
 GameScope has various useful features:

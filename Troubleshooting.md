@@ -62,7 +62,7 @@ If issues still persist, please [open an issue](https://github.com/360900/tinker
 ## My Mods Aren't Working
 There is a chance that the modding issues you're facing have already been documented on the [Modding wiki page](https://github.com/360900/tinkergame/wiki/Modding). Take a look at that page and see if you can resolve the issue.
 
-TinkerGame offers the ability to install and use [ModOrganizer 2](https://github.com/360900/tinkergame/Mod-Organizer-2) and [Vortex Mod Manager](https://github.com/360900/tinkergame/wiki/Vortex). However, it does **not** guarantee mod compatibility on Linux. It doesn't do any extra magic to get mods working, so if they don't work on Linux normally *without* TinkerGame, it is very unlikely that they will work *with* TinkerGame.
+TinkerGame offers the ability to install and use [ModOrganizer 2](https://github.com/360900/tinkergame/wiki/Mod-Organizer-2) and [Vortex Mod Manager](https://github.com/360900/tinkergame/wiki/Vortex). However, it does **not** guarantee mod compatibility on Linux. It doesn't do any extra magic to get mods working, so if they don't work on Linux normally *without* TinkerGame, it is very unlikely that they will work *with* TinkerGame.
 
 If you have a mod that does work on Linux with your mod tool and *only* does not work when you use TinkerGame, feel free to [open an issue](https://github.com/360900/tinkergame/issues/choose). If you have resolved it, please document how and we can add it to the [Modding wiki page](https://github.com/360900/tinkergame/wiki/Modding).
 
