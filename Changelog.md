@@ -10,10 +10,10 @@
 There are some significant changes that users should be aware of for this release.
 
 #### [GameScope](https://github.com/360900/tinkergame/wiki/GameScope)
-Previous GameScope versions controlled filtering/upscaling options with switches (`-n`, `-i`, `-U`, `-Y`) but now they use two flags instead (`-F`/`-S`) which take arguments. The UI for GameScope was overhauled to accommodate this, changing from checkboxes that enable switches to dropdowns ([#845](https://github.com/360900/tinkergame/pull/845)). As a result, some existing GameScope configurations may break. If you experience issues, you can use the new "Default" button on the GameScope GUI to reset your GameScope configuration.
+Previous GameScope versions controlled filtering/upscaling options with switches (`-n`, `-i`, `-U`, `-Y`) but now they use two flags instead (`-F`/`-S`) which take arguments. The UI for GameScope was overhauled to accommodate this, changing from checkboxes that enable switches to dropdowns ([#845](https://github.com/sonic2kk/steamtinkerlaunch/pull/845)). As a result, some existing GameScope configurations may break. If you experience issues, you can use the new "Default" button on the GameScope GUI to reset your GameScope configuration.
 
 #### [ReShade](https://github.com/360900/tinkergame/wiki/ReShade)
-In TinkerGame v12.12 and below, ReShade was installed by copying either the `ReShade32.dll` or `ReShade64.dll` (for 32bit/64bit games) into the game folder, and naming these `d3d9.dll` and `dxgi.dll` in an attempt to maximise compatibility across rendering APIs (covering Direct3D 9/10/11/12). However it was noted that this can cause issues with some games ([#873](https://github.com/360900/tinkergame/issues/873)), so this behaviour was changed.
+In TinkerGame v12.12 and below, ReShade was installed by copying either the `ReShade32.dll` or `ReShade64.dll` (for 32bit/64bit games) into the game folder, and naming these `d3d9.dll` and `dxgi.dll` in an attempt to maximise compatibility across rendering APIs (covering Direct3D 9/10/11/12). However it was noted that this can cause issues with some games ([#873](https://github.com/sonic2kk/steamtinkerlaunch/issues/873)), so this behaviour was changed.
 
 TinkerGame will now copy one DLL named `dxgi.dll` by default. You can choose a different name from a dropdown on the Game Menu, or enter a custom name, or even a list of comma-separated names (i.e. `d3d9.dl,dxgi.dll`) to return to legacy behaviour. **If you are using a Direct3D 9 game, you will need to choose the `d3d9.dll` name.** For more information, see the ReShade Wiki page, and also the PCGamingWiki page on ReShade compatibility.
 
@@ -28,233 +28,233 @@ Please read the wiki to learn about the usage of this integration, including dep
 
 ### Features
 - **Significant SteamGridDB Integration Overhaul:**
-    - Expand SteamGridDB functionality to download hero, logo, and tenfoot artwork, instead of just boxart ([#934](https://github.com/360900/tinkergame/pull/934))
-    - Expand SteamGridDB configuration options to include hero, logo, and tenfoot artwork ([#934](https://github.com/360900/tinkergame/pull/934))
-    - Add `steamgriddb` (or `sgdb` shorthand) command to fetch artwork for a single game from SteamGridDB ([#934](https://github.com/360900/tinkergame/pull/934), [#938](https://github.com/360900/tinkergame/pull/938))
-    - Add `steamgriddb <appid>` command to open a GUI for downloading Per-Game SteamGridDB Artwork ([#1007](https://github.com/360900/tinkergame/pull/1007))
-    - SteamGridDB grid commands for `owned` and `installed` are now also able to download hero, logo, and tenfoot artwork ([#934](https://github.com/360900/tinkergame/pull/934))
-    - Add SteamGridDB integration for Non-Steam Games ([#934](https://github.com/360900/tinkergame/pull/934))
-    - Add `sgdbid` command to fetch the SteamGridDB Game ID by Game Name ([#937](https://github.com/360900/tinkergame/pull/937))
-    - Add `cleargamegrids` command to clear downloaded artwork for a specific game or for all Steam grids ([#957](https://github.com/360900/tinkergame/pull/957))
-    - Add new argument to `update grid` command to artwork for all Non-Steam Games: `update grid nonsteam` ([#963](https://github.com/360900/tinkergame/pull/963)) 
+    - Expand SteamGridDB functionality to download hero, logo, and tenfoot artwork, instead of just boxart ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+    - Expand SteamGridDB configuration options to include hero, logo, and tenfoot artwork ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+    - Add `steamgriddb` (or `sgdb` shorthand) command to fetch artwork for a single game from SteamGridDB ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934), [#938](https://github.com/sonic2kk/steamtinkerlaunch/pull/938))
+    - Add `steamgriddb <appid>` command to open a GUI for downloading Per-Game SteamGridDB Artwork ([#1007](https://github.com/sonic2kk/steamtinkerlaunch/pull/1007))
+    - SteamGridDB grid commands for `owned` and `installed` are now also able to download hero, logo, and tenfoot artwork ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+    - Add SteamGridDB integration for Non-Steam Games ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+    - Add `sgdbid` command to fetch the SteamGridDB Game ID by Game Name ([#937](https://github.com/sonic2kk/steamtinkerlaunch/pull/937))
+    - Add `cleargamegrids` command to clear downloaded artwork for a specific game or for all Steam grids ([#957](https://github.com/sonic2kk/steamtinkerlaunch/pull/957))
+    - Add new argument to `update grid` command to artwork for all Non-Steam Games: `update grid nonsteam` ([#963](https://github.com/sonic2kk/steamtinkerlaunch/pull/963)) 
 - **Various command-line usage improvements:**
     - Add `listproton` command to list known Proton version names and paths in the format `Proton Name -> /path/to/proton` - Can optionally take `name` or `path` arguments as well to only print the name or path
-    - Add `winetricks` command for ModOrganizer 2 and Vortex to run Winetricks in their prefixes ([#811](https://github.com/360900/tinkergame/pull/811))
-    - Add `getprefix` command for ModOrganizer 2 and Vortex to get their prefix paths ([#811](https://github.com/360900/tinkergame/pull/811))
-    - Add `cleardeckdeps` command which will remove installed dependencies, allowing them to be updated on next launch ([#854](https://github.com/360900/tinkergame/pull/854))
-    - Add `getslr` command to fetch the required Steam Linux Runtime for a given game's Proton version ([#861](https://github.com/360900/tinkergame/pull/861))
+    - Add `winetricks` command for ModOrganizer 2 and Vortex to run Winetricks in their prefixes ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
+    - Add `getprefix` command for ModOrganizer 2 and Vortex to get their prefix paths ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
+    - Add `cleardeckdeps` command which will remove installed dependencies, allowing them to be updated on next launch ([#854](https://github.com/sonic2kk/steamtinkerlaunch/pull/854))
+    - Add `getslr` command to fetch the required Steam Linux Runtime for a given game's Proton version ([#861](https://github.com/sonic2kk/steamtinkerlaunch/pull/861))
     - Add note that all paths on commandline should be absolute
-    - Allow the `set` command to take a `global` option to set values in the global config ([#840](https://github.com/360900/tinkergame/pull/840))
+    - Allow the `set` command to take a `global` option to set values in the global config ([#840](https://github.com/sonic2kk/steamtinkerlaunch/pull/840))
     - `getcompatdata` now works for games never launched with TinkerGame
-    - `getcompatdata` now works for Non-Steam Games ([#970](https://github.com/360900/tinkergame/pull/970))
+    - `getcompatdata` now works for Non-Steam Games ([#970](https://github.com/sonic2kk/steamtinkerlaunch/pull/970))
     - `getexe` now returns the full exe path, and returns in the format `Game Name (AppID) -> /path/to/exe`
     - `getexe` can now search with game name as well as AppID
-    - `getexe` now works for Non-Steam Games ([#969](https://github.com/360900/tinkergame/pull/969))
-    - `getgamedir` now works for Non-Steam Games ([#971](https://github.com/360900/tinkergame/pull/971))
+    - `getexe` now works for Non-Steam Games ([#969](https://github.com/sonic2kk/steamtinkerlaunch/pull/969))
+    - `getgamedir` now works for Non-Steam Games ([#971](https://github.com/sonic2kk/steamtinkerlaunch/pull/971))
     - `getid` now has a new alias: `gid`
     - `getid` is no longer case-sensitive
     - `getid` now works for games never launched with TinkerGame
-    - `getid` now works for Non-Steam Games ([#963](https://github.com/360900/tinkergame/pull/963))
-    - `gettitle` now works for Non-Steam Games ([#963](https://github.com/360900/tinkergame/pull/963), [#1011](https://github.com/360900/tinkergame/pull/1011))
-    - `list` now allows you to pass `non-steam` (or `nsg`) to list all Non-Steam Games ([#1121](https://github.com/360900/tinkergame/pull/1121))
-- **Various One-Time Run improvements:** (see also [#788](https://github.com/360900/tinkergame/issues/788))
-    - Implement command-line usage for One-Time Run ([#786](https://github.com/360900/tinkergame/pull/786))
-    - Add support for native Linux games and running native Linux executables ([#801](https://github.com/360900/tinkergame/pull/801))
-    - Add option to force an executable to run with Proton ([#801](https://github.com/360900/tinkergame/pull/801))
-    - Show notification when launching One-Time Run ([#812](https://github.com/360900/tinkergame/pull/812))
-    - Add option to use Steam Linux Runtime ([#826](https://github.com/360900/tinkergame/pull/826))
-    - Add option to reset stored One-Time Run variables to default ([#833](https://github.com/360900/tinkergame/pull/833))
-    - Use notifier for One-Time Run failures such as invalid executable, missing Proton version, or invalid run directory ([#834](https://github.com/360900/tinkergame/pull/834))
+    - `getid` now works for Non-Steam Games ([#963](https://github.com/sonic2kk/steamtinkerlaunch/pull/963))
+    - `gettitle` now works for Non-Steam Games ([#963](https://github.com/sonic2kk/steamtinkerlaunch/pull/963), [#1011](https://github.com/sonic2kk/steamtinkerlaunch/pull/1011))
+    - `list` now allows you to pass `non-steam` (or `nsg`) to list all Non-Steam Games ([#1121](https://github.com/sonic2kk/steamtinkerlaunch/pull/1121))
+- **Various One-Time Run improvements:** (see also [#788](https://github.com/sonic2kk/steamtinkerlaunch/issues/788))
+    - Implement command-line usage for One-Time Run ([#786](https://github.com/sonic2kk/steamtinkerlaunch/pull/786))
+    - Add support for native Linux games and running native Linux executables ([#801](https://github.com/sonic2kk/steamtinkerlaunch/pull/801))
+    - Add option to force an executable to run with Proton ([#801](https://github.com/sonic2kk/steamtinkerlaunch/pull/801))
+    - Show notification when launching One-Time Run ([#812](https://github.com/sonic2kk/steamtinkerlaunch/pull/812))
+    - Add option to use Steam Linux Runtime ([#826](https://github.com/sonic2kk/steamtinkerlaunch/pull/826))
+    - Add option to reset stored One-Time Run variables to default ([#833](https://github.com/sonic2kk/steamtinkerlaunch/pull/833))
+    - Use notifier for One-Time Run failures such as invalid executable, missing Proton version, or invalid run directory ([#834](https://github.com/sonic2kk/steamtinkerlaunch/pull/834))
 - **Various Vortex improvements:**
-    - Install latest stable release by default, pre-releases are now toggled behind a checkbox on the Global Menu ([#802](https://github.com/360900/tinkergame/pull/802))
-    - Remove dotnet48 and automated dotnet6 installation, Vortex will prompt on opening to download and install .NET 6 ([#803](https://github.com/360900/tinkergame/pull/803)) - This should speed up installation time and reduce installation footprint by about 1GB
-    - Add checkbox to disable Vortex automatic updates ([#804](https://github.com/360900/tinkergame/pull/804))
-    - Add option to specify custom Vortex version on Global Menu and Command Line ([#810](https://github.com/360900/tinkergame/pull/810))
-    - Use Steam Linux Runtime to install Vortex by default ([#807](https://github.com/360900/tinkergame/pull/807), [#816](https://github.com/360900/tinkergame/pull/816), [#829](https://github.com/360900/tinkergame/pull/829)) - This can be disabled from the Global Menu
-        - This specific issue was discussed at length in [#806](https://github.com/360900/tinkergame/issues/806), [#823](https://github.com/360900/tinkergame/issues/823), and [#828](https://github.com/360900/tinkergame/issues/828).
-        - There is also an option to force Vortex to run with the Steam Linux Runtime, but this may break mod deployment ([#828](https://github.com/360900/tinkergame/issues/828))
-    - Add textbox to set the Vortex GUI Scale Factor (passed to Vortex with `--device-scale-factor`), which can be useful for setting Vortex to match your scale factor on Wayland (for example for `150%` scaling you can set this value to `1.5`) ([#1113](https://github.com/360900/tinkergame/pull/1113)) 
-    - Add various games to `vortexgames.txt` to improve auto-detection ([#1114](https://github.com/360900/tinkergame/pull/1114), [#1246](https://github.com/360900/tinkergame/pull/1246))
-    - Add logging for Vortex start command ([#1123](https://github.com/360900/tinkergame/pull/1123))
+    - Install latest stable release by default, pre-releases are now toggled behind a checkbox on the Global Menu ([#802](https://github.com/sonic2kk/steamtinkerlaunch/pull/802))
+    - Remove dotnet48 and automated dotnet6 installation, Vortex will prompt on opening to download and install .NET 6 ([#803](https://github.com/sonic2kk/steamtinkerlaunch/pull/803)) - This should speed up installation time and reduce installation footprint by about 1GB
+    - Add checkbox to disable Vortex automatic updates ([#804](https://github.com/sonic2kk/steamtinkerlaunch/pull/804))
+    - Add option to specify custom Vortex version on Global Menu and Command Line ([#810](https://github.com/sonic2kk/steamtinkerlaunch/pull/810))
+    - Use Steam Linux Runtime to install Vortex by default ([#807](https://github.com/sonic2kk/steamtinkerlaunch/pull/807), [#816](https://github.com/sonic2kk/steamtinkerlaunch/pull/816), [#829](https://github.com/sonic2kk/steamtinkerlaunch/pull/829)) - This can be disabled from the Global Menu
+        - This specific issue was discussed at length in [#806](https://github.com/sonic2kk/steamtinkerlaunch/issues/806), [#823](https://github.com/sonic2kk/steamtinkerlaunch/issues/823), and [#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828).
+        - There is also an option to force Vortex to run with the Steam Linux Runtime, but this may break mod deployment ([#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828))
+    - Add textbox to set the Vortex GUI Scale Factor (passed to Vortex with `--device-scale-factor`), which can be useful for setting Vortex to match your scale factor on Wayland (for example for `150%` scaling you can set this value to `1.5`) ([#1113](https://github.com/sonic2kk/steamtinkerlaunch/pull/1113)) 
+    - Add various games to `vortexgames.txt` to improve auto-detection ([#1114](https://github.com/sonic2kk/steamtinkerlaunch/pull/1114), [#1246](https://github.com/sonic2kk/steamtinkerlaunch/pull/1246))
+    - Add logging for Vortex start command ([#1123](https://github.com/sonic2kk/steamtinkerlaunch/pull/1123))
 - **Various GameScope improvements:**
-    - Add Defaults button ([#844](https://github.com/360900/tinkergame/pull/844))
-    - Add `--headless` option ([#843](https://github.com/360900/tinkergame/pull/843))
-    - Add Force Grab Keyboard (`-g`) option ([#853](https://github.com/360900/tinkergame/pull/853))
-    - Add support for new Filtering & Scaling options ([#845](https://github.com/360900/tinkergame/pull/845/))
-    - Add support for new VR flags ([#847](https://github.com/360900/tinkergame/pull/847))
-    - Update `--hdr-sdr-content-nits` default value from 203 to 400, matching a recent GameScope update ([#855](https://github.com/360900/tinkergame/pull/855))
-    - Add support for `ENABLE_GAMESCOPE_WSI` environment variable under the Advanced options ([#895](https://github.com/360900/tinkergame/pull/895))
-    - Add support for selecting ReShade Effects file for GameScope to load ([#918](https://github.com/360900/tinkergame/pull/918))
+    - Add Defaults button ([#844](https://github.com/sonic2kk/steamtinkerlaunch/pull/844))
+    - Add `--headless` option ([#843](https://github.com/sonic2kk/steamtinkerlaunch/pull/843))
+    - Add Force Grab Keyboard (`-g`) option ([#853](https://github.com/sonic2kk/steamtinkerlaunch/pull/853))
+    - Add support for new Filtering & Scaling options ([#845](https://github.com/sonic2kk/steamtinkerlaunch/pull/845/))
+    - Add support for new VR flags ([#847](https://github.com/sonic2kk/steamtinkerlaunch/pull/847))
+    - Update `--hdr-sdr-content-nits` default value from 203 to 400, matching a recent GameScope update ([#855](https://github.com/sonic2kk/steamtinkerlaunch/pull/855))
+    - Add support for `ENABLE_GAMESCOPE_WSI` environment variable under the Advanced options ([#895](https://github.com/sonic2kk/steamtinkerlaunch/pull/895))
+    - Add support for selecting ReShade Effects file for GameScope to load ([#918](https://github.com/sonic2kk/steamtinkerlaunch/pull/918))
     - Add support for new "Pixel" Filtering option in new Filtering dropdown
-    - Add support for the new Mouse Sensitivity multiplier option ([#1026](https://github.com/360900/tinkergame/pull/1026))
-    - Add support for the new `--backend` option ([#1162](https://github.com/360900/tinkergame/pull/1162))
-    - Refactor to make it easier to add/reposition GUI elements ([#1028](https://github.com/360900/tinkergame/pull/1028)) 
+    - Add support for the new Mouse Sensitivity multiplier option ([#1026](https://github.com/sonic2kk/steamtinkerlaunch/pull/1026))
+    - Add support for the new `--backend` option ([#1162](https://github.com/sonic2kk/steamtinkerlaunch/pull/1162))
+    - Refactor to make it easier to add/reposition GUI elements ([#1028](https://github.com/sonic2kk/steamtinkerlaunch/pull/1028)) 
 - **Various ReShade support improvements:** (special thanks to @zany130 and @CartoonFan for suggestions and testing)
-    - Add support for using ReShade with OpenGL games ([#881](https://github.com/360900/tinkergame/pull/881))
-    - Add support for choosing the ReShade DLL name, including entering a custom name or a comma-separated list of names ([#881](https://github.com/360900/tinkergame/pull/881))
-    - Rename any existing DLLs in the game folder to include `.bak` when there is a naming conflict between an existing DLL and a ReShade DLL ([#881](https://github.com/360900/tinkergame/pull/881))
-    - Combine ReShade Enable and ReShade Install into one option ([#888](https://github.com/360900/tinkergame/pull/888))
-    - Add Toggle for Creating INI ([#1000](https://github.com/360900/tinkergame/pull/1000))
+    - Add support for using ReShade with OpenGL games ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
+    - Add support for choosing the ReShade DLL name, including entering a custom name or a comma-separated list of names ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
+    - Rename any existing DLLs in the game folder to include `.bak` when there is a naming conflict between an existing DLL and a ReShade DLL ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
+    - Combine ReShade Enable and ReShade Install into one option ([#888](https://github.com/sonic2kk/steamtinkerlaunch/pull/888))
+    - Add Toggle for Creating INI ([#1000](https://github.com/sonic2kk/steamtinkerlaunch/pull/1000))
     - Bump default ReShade version to 5.9.1
-- **Various Special K support improvements:** (see also [#894](https://github.com/360900/tinkergame/issues/894), special thanks to @CartoonFan and @zany130 for investigation work and testing)
-    - Add support for using Special K and ReShade together (**defaults to ReShade 5.4.2**, can be adjusted with Global Menu option) ([#897](https://github.com/360900/tinkergame/pull/897))
-    - Add support for using Special K with Direct3D 12 games ([#897](https://github.com/360900/tinkergame/pull/897))
-    - Refactor how Special K DLL names are mapped, primarily using `d3d11.dll` by default for Direct3D 11 games and for unknown games (known games with unknown rendering APIs will default to `dxgi.dll`) ([#897](https://github.com/360900/tinkergame/pull/897))
-    - Add option to select SpecialK DLL name ([#912](https://github.com/360900/tinkergame/pull/912))
-    - Improve logic to detect and resolve SpecialK DLL name conflicts, avoiding overwriting existing ReShade installation with SpecialK, and renaming other conflicting DLLs to `.bak` ([#912](https://github.com/360900/tinkergame/pull/912))
-    - Show notifier when Special K is being installed ([#898](https://github.com/360900/tinkergame/pull/898))
-    - Move SpecialK settings under Proton options ([#899](https://github.com/360900/tinkergame/pull/899))
-    - Add Global Menu option to specify Global SpecialK ReShade Version Override, enabled by default and currently set to 5.4.2 for compatibility ([#917](https://github.com/360900/tinkergame/pull/917))
-    - Add option to toggle whether ReShade is loaded by SpecialK or by the game ([#919](https://github.com/360900/tinkergame/pull/919))
-    - Replace `default` and `latest` SpecialK versions with `stable`, which points to the latest website release ([#979](https://github.com/360900/tinkergame/pull/979))
-    - Add option to download SpecialK Nightly releases ([#977](https://github.com/360900/tinkergame/pull/977))
-    - Add option to use `custom` SpecialK version which can use manually placed SpecialK DLLs ([#979](https://github.com/360900/tinkergame/pull/979)) ([Wiki Link](https://github.com/360900/tinkergame/wiki/SpecialK#versions))
+- **Various Special K support improvements:** (see also [#894](https://github.com/sonic2kk/steamtinkerlaunch/issues/894), special thanks to @CartoonFan and @zany130 for investigation work and testing)
+    - Add support for using Special K and ReShade together (**defaults to ReShade 5.4.2**, can be adjusted with Global Menu option) ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
+    - Add support for using Special K with Direct3D 12 games ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
+    - Refactor how Special K DLL names are mapped, primarily using `d3d11.dll` by default for Direct3D 11 games and for unknown games (known games with unknown rendering APIs will default to `dxgi.dll`) ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
+    - Add option to select SpecialK DLL name ([#912](https://github.com/sonic2kk/steamtinkerlaunch/pull/912))
+    - Improve logic to detect and resolve SpecialK DLL name conflicts, avoiding overwriting existing ReShade installation with SpecialK, and renaming other conflicting DLLs to `.bak` ([#912](https://github.com/sonic2kk/steamtinkerlaunch/pull/912))
+    - Show notifier when Special K is being installed ([#898](https://github.com/sonic2kk/steamtinkerlaunch/pull/898))
+    - Move SpecialK settings under Proton options ([#899](https://github.com/sonic2kk/steamtinkerlaunch/pull/899))
+    - Add Global Menu option to specify Global SpecialK ReShade Version Override, enabled by default and currently set to 5.4.2 for compatibility ([#917](https://github.com/sonic2kk/steamtinkerlaunch/pull/917))
+    - Add option to toggle whether ReShade is loaded by SpecialK or by the game ([#919](https://github.com/sonic2kk/steamtinkerlaunch/pull/919))
+    - Replace `default` and `latest` SpecialK versions with `stable`, which points to the latest website release ([#979](https://github.com/sonic2kk/steamtinkerlaunch/pull/979))
+    - Add option to download SpecialK Nightly releases ([#977](https://github.com/sonic2kk/steamtinkerlaunch/pull/977))
+    - Add option to use `custom` SpecialK version which can use manually placed SpecialK DLLs ([#979](https://github.com/sonic2kk/steamtinkerlaunch/pull/979)) ([Wiki Link](https://github.com/360900/tinkergame/wiki/SpecialK#versions))
 - **Various Add Non-Steam Game improvements:** (thanks to @CartoonFan and @trentondyck for review and testing)
-    - Implement options to select game artwork files ([#903](https://github.com/360900/tinkergame/pull/903))
-    - Implement option to select compatibility tool ([#908](https://github.com/360900/tinkergame/pull/908))
-    - Implement option to search game EXE directory for game artwork based on their name ([#926](https://github.com/360900/tinkergame/pull/926))
-    - Allow searching for game artwork on SteamGridDB by either App Name, a Custom Search Name, the Steam AppID, or the SteamGridDB Game ID ([#927](https://github.com/360900/tinkergame/pull/927), [#944](https://github.com/360900/tinkergame/pull/944))
-    - Add logging, terminal output, and notifier when EXE is not provided or when it does not exist ([#959](https://github.com/360900/tinkergame/pull/959/))
-    - Minor tweaks to more closely match how Steam formats entries in `shortcuts.vdf` ([#951](https://github.com/360900/tinkergame/pull/951))   
-    - Clean up shortcut entry creation code ([#965](https://github.com/360900/tinkergame/pull/965))
-    - Update warnings on Add Non-Steam Game GUI ([#908](https://github.com/360900/tinkergame/pull/908))
+    - Implement options to select game artwork files ([#903](https://github.com/sonic2kk/steamtinkerlaunch/pull/903))
+    - Implement option to select compatibility tool ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
+    - Implement option to search game EXE directory for game artwork based on their name ([#926](https://github.com/sonic2kk/steamtinkerlaunch/pull/926))
+    - Allow searching for game artwork on SteamGridDB by either App Name, a Custom Search Name, the Steam AppID, or the SteamGridDB Game ID ([#927](https://github.com/sonic2kk/steamtinkerlaunch/pull/927), [#944](https://github.com/sonic2kk/steamtinkerlaunch/pull/944))
+    - Add logging, terminal output, and notifier when EXE is not provided or when it does not exist ([#959](https://github.com/sonic2kk/steamtinkerlaunch/pull/959/))
+    - Minor tweaks to more closely match how Steam formats entries in `shortcuts.vdf` ([#951](https://github.com/sonic2kk/steamtinkerlaunch/pull/951))   
+    - Clean up shortcut entry creation code ([#965](https://github.com/sonic2kk/steamtinkerlaunch/pull/965))
+    - Update warnings on Add Non-Steam Game GUI ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
 - **Various ModOrganizer 2 support improvements:**
-    - Implemented MO2 silent mode by @zerodogg ([#1097](https://github.com/360900/tinkergame/pull/1097), [#1100](https://github.com/360900/tinkergame/pull/1100))
+    - Implemented MO2 silent mode by @zerodogg ([#1097](https://github.com/sonic2kk/steamtinkerlaunch/pull/1097), [#1100](https://github.com/sonic2kk/steamtinkerlaunch/pull/1100))
     - Add "Starfield" to `mo2games.txt`
-    - Add experimental `tinkergame mo2 repairpfx` command, which may help resolve `kernel32.dll` related errors ([#945](https://github.com/360900/tinkergame/pull/945))
-    - Update to `innoextract-1.9-8` to allow installation on SteamOS 3.5 ([#931](https://github.com/360900/tinkergame/pull/931))
-    - Update to `innoextract-1.9-9` to allow installation on SteamOS 3.6 ([#1136](https://github.com/360900/tinkergame/pull/1136))
-    - Update to `innoextract-1.9-11` to allow installation on SteamOS 3.7 ([#1241](https://github.com/360900/tinkergame/pull/1241))
-    - Add option to Select Custom Installer Executable ([#935](https://github.com/360900/tinkergame/pull/935))
+    - Add experimental `tinkergame mo2 repairpfx` command, which may help resolve `kernel32.dll` related errors ([#945](https://github.com/sonic2kk/steamtinkerlaunch/pull/945))
+    - Update to `innoextract-1.9-8` to allow installation on SteamOS 3.5 ([#931](https://github.com/sonic2kk/steamtinkerlaunch/pull/931))
+    - Update to `innoextract-1.9-9` to allow installation on SteamOS 3.6 ([#1136](https://github.com/sonic2kk/steamtinkerlaunch/pull/1136))
+    - Update to `innoextract-1.9-11` to allow installation on SteamOS 3.7 ([#1241](https://github.com/sonic2kk/steamtinkerlaunch/pull/1241))
+    - Add option to Select Custom Installer Executable ([#935](https://github.com/sonic2kk/steamtinkerlaunch/pull/935))
 - **Various New Menu Options:**
-    - Global Menu: Add toggle for fetching Steam Deck compatibility information ([#782](https://github.com/360900/tinkergame/pull/782))
-    - Global Menu: Add option to force XWayland for Yad ([#869](https://github.com/360900/tinkergame/pull/869))
-    - Global Menu: Add option to set Wine DPI scale factor Per-Game or Globally for every game ([#915](https://github.com/360900/tinkergame/pull/915)) ([wiki page](https://github.com/360900/tinkergame/wiki/HiDPI-Scaling))
-    - Game Menu: Add option to only create redirect compatdata folders for major Proton versions ([#867](https://github.com/360900/tinkergame/pull/867))
-    - Game Menu: Add option to pass `--dlsym` flag for MangoHud ([#771](https://github.com/360900/tinkergame/pull/771))
+    - Global Menu: Add toggle for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
+    - Global Menu: Add option to force XWayland for Yad ([#869](https://github.com/sonic2kk/steamtinkerlaunch/pull/869))
+    - Global Menu: Add option to set Wine DPI scale factor Per-Game or Globally for every game ([#915](https://github.com/sonic2kk/steamtinkerlaunch/pull/915)) ([wiki page](https://github.com/360900/tinkergame/wiki/HiDPI-Scaling))
+    - Game Menu: Add option to only create redirect compatdata folders for major Proton versions ([#867](https://github.com/sonic2kk/steamtinkerlaunch/pull/867))
+    - Game Menu: Add option to pass `--dlsym` flag for MangoHud ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
     - Game Menu: Move Discord Rich Presence checkbox to be with the Luxtorpeda tool options
-    - Game Menu: Replace vkBasalt checkbox with generic Vulkan Post Processing dropdown ([#910](https://github.com/360900/tinkergame/pull/910))    
-    - Game Menu: Add option to disable Native Linux Steam Linux Runtime coming from Compatibility Tool ([#1090](https://github.com/360900/tinkergame/pull/1090))
-    - Main Menu: Replace Wiki button with Button to install Steam Linux Runtime required by currently selected Proton version (or the native Linux Steam Linux Runtime) ([#870](https://github.com/360900/tinkergame/pull/870))
+    - Game Menu: Replace vkBasalt checkbox with generic Vulkan Post Processing dropdown ([#910](https://github.com/sonic2kk/steamtinkerlaunch/pull/910))    
+    - Game Menu: Add option to disable Native Linux Steam Linux Runtime coming from Compatibility Tool ([#1090](https://github.com/sonic2kk/steamtinkerlaunch/pull/1090))
+    - Main Menu: Replace Wiki button with Button to install Steam Linux Runtime required by currently selected Proton version (or the native Linux Steam Linux Runtime) ([#870](https://github.com/sonic2kk/steamtinkerlaunch/pull/870))
     - Main Menu: Add more tooltips to buttons
-    - Editor Menu: Move `GLOBCUSTVARS` in to `EDITORCFGLIST` section to show in EDITOR menu by @HanPrower ([#1159](https://github.com/360900/tinkergame/pull/1159))
-- Steam Deck: Automatically check for dependency updates when TinkerGame version changes by [@AtomHare](https://github.com/AtomHare) ([#1111](https://github.com/360900/tinkergame/pull/1111))
-- Folder Symlinking: Automatically symlink the Public user folder global/per game by @diegoortizmatajira ([#883](https://github.com/360900/tinkergame/pull/883))
-- x64dbg: Add toggle for starting with/without game process attached ([#950](https://github.com/360900/tinkergame/pull/950))
-- Download Custom Wine: Add Lutris Wine and Wine-GE ([#783](https://github.com/360900/tinkergame/pull/783))
-- Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/360900/tinkergame/pull/773))
-- Enable Steam Linux Runtime option for Custom Commands by default ([#1124](https://github.com/360900/tinkergame/pull/1124))
-- Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/360900/tinkergame/pull/832))
-- Exit early if a valid Steam installation is not found by @Mte90 ([#1059](https://github.com/360900/tinkergame/pull/1059))
-- Improve logging for missing Yad by @Mte90 ([#1059](https://github.com/360900/tinkergame/pull/1059))
-- GameScope: Force `DXVK_HDR=1` if GameScope HDR (`GSHDR`) is also enabled ([#1104](https://github.com/360900/tinkergame/pull/1104))
-- GameScope: Fix blank `GSSHWRES` and `GSINTRES` displaying '`x`' on GameScope ([#1154](https://github.com/360900/tinkergame/pull/1154))
-- Steam Deck: Force enable `DXVK_HDR=1` in Steam Deck Game Mode ([#983](https://github.com/360900/tinkergame/pull/983))
-- Steam Deck: Check Integrity of Steam Deck Dependencies by @Mte90 ([#1054](https://github.com/360900/tinkergame/pull/1054))
-- Add various log paths to Game Files menu ([#1123](https://github.com/360900/tinkergame/pull/1123))
-- Add logging for Native Linux Custom Commands ([#1128](https://github.com/360900/tinkergame/pull/1128))
-- HedgeModManager: Rudimentary support for Shadow Generations by @MaddieMewmews ([#1189](https://github.com/360900/tinkergame/pull/1189))
-- Misc: Bump Yad AppImage to use new release ([#1077](https://github.com/360900/tinkergame/pull/1077)) = Thanks @AtomHare for testing and providing GitHub Actions CI to build Yad AppImage ([360900/tinkergame-tweaks#2](https://github.com/360900/tinkergame-tweaks/pull/2))
-- Update Chinese translation by @Juijote ([#856](https://github.com/360900/tinkergame/pull/856))
-- Update language files to include new Steam Deck Compatibility strings ([#886](https://github.com/360900/tinkergame/pull/886))
-- Update language files to include localised Steam Deck Compatibility strings where they were missing  ([#887](https://github.com/360900/tinkergame/pull/887))  
+    - Editor Menu: Move `GLOBCUSTVARS` in to `EDITORCFGLIST` section to show in EDITOR menu by @HanPrower ([#1159](https://github.com/sonic2kk/steamtinkerlaunch/pull/1159))
+- Steam Deck: Automatically check for dependency updates when TinkerGame version changes by [@AtomHare](https://github.com/AtomHare) ([#1111](https://github.com/sonic2kk/steamtinkerlaunch/pull/1111))
+- Folder Symlinking: Automatically symlink the Public user folder global/per game by @diegoortizmatajira ([#883](https://github.com/sonic2kk/steamtinkerlaunch/pull/883))
+- x64dbg: Add toggle for starting with/without game process attached ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
+- Download Custom Wine: Add Lutris Wine and Wine-GE ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
+- Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
+- Enable Steam Linux Runtime option for Custom Commands by default ([#1124](https://github.com/sonic2kk/steamtinkerlaunch/pull/1124))
+- Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
+- Exit early if a valid Steam installation is not found by @Mte90 ([#1059](https://github.com/sonic2kk/steamtinkerlaunch/pull/1059))
+- Improve logging for missing Yad by @Mte90 ([#1059](https://github.com/sonic2kk/steamtinkerlaunch/pull/1059))
+- GameScope: Force `DXVK_HDR=1` if GameScope HDR (`GSHDR`) is also enabled ([#1104](https://github.com/sonic2kk/steamtinkerlaunch/pull/1104))
+- GameScope: Fix blank `GSSHWRES` and `GSINTRES` displaying '`x`' on GameScope ([#1154](https://github.com/sonic2kk/steamtinkerlaunch/pull/1154))
+- Steam Deck: Force enable `DXVK_HDR=1` in Steam Deck Game Mode ([#983](https://github.com/sonic2kk/steamtinkerlaunch/pull/983))
+- Steam Deck: Check Integrity of Steam Deck Dependencies by @Mte90 ([#1054](https://github.com/sonic2kk/steamtinkerlaunch/pull/1054))
+- Add various log paths to Game Files menu ([#1123](https://github.com/sonic2kk/steamtinkerlaunch/pull/1123))
+- Add logging for Native Linux Custom Commands ([#1128](https://github.com/sonic2kk/steamtinkerlaunch/pull/1128))
+- HedgeModManager: Rudimentary support for Shadow Generations by @MaddieMewmews ([#1189](https://github.com/sonic2kk/steamtinkerlaunch/pull/1189))
+- Misc: Bump Yad AppImage to use new release ([#1077](https://github.com/sonic2kk/steamtinkerlaunch/pull/1077)) = Thanks @AtomHare for testing and providing GitHub Actions CI to build Yad AppImage ([360900/tinkergame-tweaks#2](https://github.com/360900/tinkergame-tweaks/pull/2))
+- Update Chinese translation by @Juijote ([#856](https://github.com/sonic2kk/steamtinkerlaunch/pull/856))
+- Update language files to include new Steam Deck Compatibility strings ([#886](https://github.com/sonic2kk/steamtinkerlaunch/pull/886))
+- Update language files to include localised Steam Deck Compatibility strings where they were missing  ([#887](https://github.com/sonic2kk/steamtinkerlaunch/pull/887))  
 - Update [CONTRIBUTING.md](https://github.com/360900/tinkergame/blob/master/CONTRIBUTING.md) to mention @tetoNidan's [STLFind.py](https://gist.github.com/tetoNidan/27223269c35cb922988b6b05858d0f37) script
-- Various internal function changes and additions, primarily around VDF parsing ([#963](https://github.com/360900/tinkergame/pull/963), [#967](https://github.com/360900/tinkergame/pull/967), [#1034](https://github.com/360900/tinkergame/pull/1034))
-- Various cleanup and refactors of commandline and intenral functions ([#1031](https://github.com/360900/tinkergame/pull/1031), [#1032](https://github.com/360900/tinkergame/pull/1032), [#1033](https://github.com/360900/tinkergame/pull/1033), [#1035](https://github.com/360900/tinkergame/pull/1035), [#1036](https://github.com/360900/tinkergame/pull/1036), [#1122](https://github.com/360900/tinkergame/pull/1122))
-- URLs: Update initial tinkergame-tweaks URL ([#1063](https://github.com/360900/tinkergame/pull/1063))
-- Add GitHub Action Workflow for ShellCheck by @Mte90 ([#1056](https://github.com/360900/tinkergame/pull/1056))
+- Various internal function changes and additions, primarily around VDF parsing ([#963](https://github.com/sonic2kk/steamtinkerlaunch/pull/963), [#967](https://github.com/sonic2kk/steamtinkerlaunch/pull/967), [#1034](https://github.com/sonic2kk/steamtinkerlaunch/pull/1034))
+- Various cleanup and refactors of commandline and intenral functions ([#1031](https://github.com/sonic2kk/steamtinkerlaunch/pull/1031), [#1032](https://github.com/sonic2kk/steamtinkerlaunch/pull/1032), [#1033](https://github.com/sonic2kk/steamtinkerlaunch/pull/1033), [#1035](https://github.com/sonic2kk/steamtinkerlaunch/pull/1035), [#1036](https://github.com/sonic2kk/steamtinkerlaunch/pull/1036), [#1122](https://github.com/sonic2kk/steamtinkerlaunch/pull/1122))
+- URLs: Update initial tinkergame-tweaks URL ([#1063](https://github.com/sonic2kk/steamtinkerlaunch/pull/1063))
+- Add GitHub Action Workflow for ShellCheck by @Mte90 ([#1056](https://github.com/sonic2kk/steamtinkerlaunch/pull/1056))
 - Various wiki updates
 
 ### Fixes
 - **Various Vortex fixes:**
     - Don't attempt to parse Vortex data if no compatible games are found/installed
     - Add "Derail Valley", "Octopath Traveler II", "Vampire Survivors", "Starfield" to `vortexgames.txt`
-    - Remove `LC_ALL="C"` from Vortex start command, which can fix issues with Vortex and files containing special characters ([#784](https://github.com/360900/tinkergame/pull/784))
-    - Fix spelling mistake in "hollowknight" in `vortexgames.txt` by @CharlesGameDev ([#800](https://github.com/360900/tinkergame/pull/800))
+    - Remove `LC_ALL="C"` from Vortex start command, which can fix issues with Vortex and files containing special characters ([#784](https://github.com/sonic2kk/steamtinkerlaunch/pull/784))
+    - Fix spelling mistake in "hollowknight" in `vortexgames.txt` by @CharlesGameDev ([#800](https://github.com/sonic2kk/steamtinkerlaunch/pull/800))
     - Fix staging folders not being set properly if the mount point name has a space 
     - Fix `vortex winecfg` commands failing if Winecfg is not on PATH and if `RUNPROTON` was not defined
 - **Various ModOrganizer 2 fixes**:
-    - Fix handling of `nxm://` URLs by @zerodogg ([#1082](https://github.com/360900/tinkergame/pull/1082), [#1096](https://github.com/360900/tinkergame/pull/1096))
-    - Workaround SteamOS bug setting by forcing `MO2MODE` to `disabled` if it is `none` -- Should fix cases of ModOrganizer 2 always trying to install on SteamOS ([#1017](https://github.com/360900/tinkergame/pull/1017))
-    - Only run `checkMO2` if `MO2MODE` is `GUI` to prevent cases of invalid `MO2MODE` values attempting to use ModOrganizer 2 ([#1017](https://github.com/360900/tinkergame/pull/11017))
+    - Fix handling of `nxm://` URLs by @zerodogg ([#1082](https://github.com/sonic2kk/steamtinkerlaunch/pull/1082), [#1096](https://github.com/sonic2kk/steamtinkerlaunch/pull/1096))
+    - Workaround SteamOS bug setting by forcing `MO2MODE` to `disabled` if it is `none` -- Should fix cases of ModOrganizer 2 always trying to install on SteamOS ([#1017](https://github.com/sonic2kk/steamtinkerlaunch/pull/1017))
+    - Only run `checkMO2` if `MO2MODE` is `GUI` to prevent cases of invalid `MO2MODE` values attempting to use ModOrganizer 2 ([#1017](https://github.com/sonic2kk/steamtinkerlaunch/pull/11017))
     - Fix downloading pre-release versions, resolves an incompatibility with 2.5.0rc1 failing to run under Wine due to a missing Wine feature. **ModOrganizer 2 is currently pinned at 2.4.4 until 2.5.0 is broadly compatible with Valve Wine**. 
     - Fix `mo2 winecfg` command failing if Winecfg is not on PATH and if `RUNPROTON` was not defined
 - **Various command-line usage fixes:**
     - Fix `getcompatdata` not working if a game had a semicolon in the name, i.e. `ROBOTICS;NOTES ELITE`
-    - Fix incorrect logging for ModOrganizer 2 prefix with `tinkergame mo2 winecfg`; other related logging improvements ([#811](https://github.com/360900/tinkergame/pull/811))
+    - Fix incorrect logging for ModOrganizer 2 prefix with `tinkergame mo2 winecfg`; other related logging improvements ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
     - Fix no exename on Main Menu when launched from the command line
 - **Various Special K fixes:** (thanks to @CartoonFan for investigation work and testing)
-    - Remove `api-ms-win-crt-string-11-1-0.dll` check, which could prevent SpecialK from installing ([#896](https://github.com/360900/tinkergame/pull/896))
-    - Remove `vcrun2022` and `dxsetup` package installation, as this could cause SpecialK to crash with some games (i.e. NieR:Automata) ([#898](https://github.com/360900/tinkergame/pull/898))
-    - Add toggle to disable d3dcompiler_47, which can help resolve crashes with some driver/SpecialK/ReShade versions ([#932](https://github.com/360900/tinkergame/pull/932))
-    - Fix DLLs sometimes not being exported correctly for SpecialK when used in combination with other tools ([#932](https://github.com/360900/tinkergame/pull/932))
+    - Remove `api-ms-win-crt-string-11-1-0.dll` check, which could prevent SpecialK from installing ([#896](https://github.com/sonic2kk/steamtinkerlaunch/pull/896))
+    - Remove `vcrun2022` and `dxsetup` package installation, as this could cause SpecialK to crash with some games (i.e. NieR:Automata) ([#898](https://github.com/sonic2kk/steamtinkerlaunch/pull/898))
+    - Add toggle to disable d3dcompiler_47, which can help resolve crashes with some driver/SpecialK/ReShade versions ([#932](https://github.com/sonic2kk/steamtinkerlaunch/pull/932))
+    - Fix DLLs sometimes not being exported correctly for SpecialK when used in combination with other tools ([#932](https://github.com/sonic2kk/steamtinkerlaunch/pull/932))
 - **Various x64dbg fixes:**
-    - Fix x64dbg download broken after GitHub release asset loading changes ([#952](https://github.com/360900/tinkergame/pull/952)) 
-    - Fix x64dbg not receiving game process path correctly ([#950](https://github.com/360900/tinkergame/pull/950))
-    - Fix allowing game launch after x64dbg was closed ([#950](https://github.com/360900/tinkergame/pull/950))
+    - Fix x64dbg download broken after GitHub release asset loading changes ([#952](https://github.com/sonic2kk/steamtinkerlaunch/pull/952)) 
+    - Fix x64dbg not receiving game process path correctly ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
+    - Fix allowing game launch after x64dbg was closed ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
 - **Various menu fixes:**
     - Fix formatting for ProtonDB Trend Rating on Main Menu
     - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
     - Fix "=Auto Update Special K" typo on Game Menu
     - Fix infinite "Metacritic" score text duplication on Help URL button when navigating between menus
     - Fix Non-Steam EXE name not displaying on Main Menu when launched from Steam
-    - Fix paths with backslashes being escaped on save, mangling the string ([#1074](https://github.com/360900/tinkergame/pull/107)) 
-    - Fix games with incoming Steam Arguments containing backslashes not displaying properly on the Main Menu ([#1074](https://github.com/360900/tinkergame/pull/107))
-- Fix `setFullGameExePath` logging typo by @Welld1s ([#769](https://github.com/360900/tinkergame/pull/769))
-- Fix language files in config folder missing write permissions by @garaiza-93 ([#824](https://github.com/360900/tinkergame/pull/824))
-- Fix regression which caused `IGCSInjector` download to fail ([#795](https://github.com/360900/tinkergame/issues/795))
-- Fix GameScope incorrectly parsing values for flag names that contained other flag names (i.e. `--rt` matching as `-r`) ([#1027](https://github.com/360900/tinkergame/pull/1027))
-- Fix GameScope args not working if they were blank or `none` by forcing blank args to be `--` ([#1049](https://github.com/360900/tinkergame/pull/1049))
-- Fix GameScope args not working if they did not end in `--` by forcing `--` onto the end of the GameScope args string if it is missing ([#1050](https://github.com/360900/tinkergame/pull/1050))
-- Fix Reaper toggle not working for Proton games ([#820](https://github.com/360900/tinkergame/pull/820))
+    - Fix paths with backslashes being escaped on save, mangling the string ([#1074](https://github.com/sonic2kk/steamtinkerlaunch/pull/107)) 
+    - Fix games with incoming Steam Arguments containing backslashes not displaying properly on the Main Menu ([#1074](https://github.com/sonic2kk/steamtinkerlaunch/pull/107))
+- Fix `setFullGameExePath` logging typo by @Welld1s ([#769](https://github.com/sonic2kk/steamtinkerlaunch/pull/769))
+- Fix language files in config folder missing write permissions by @garaiza-93 ([#824](https://github.com/sonic2kk/steamtinkerlaunch/pull/824))
+- Fix regression which caused `IGCSInjector` download to fail ([#795](https://github.com/sonic2kk/steamtinkerlaunch/issues/795))
+- Fix GameScope incorrectly parsing values for flag names that contained other flag names (i.e. `--rt` matching as `-r`) ([#1027](https://github.com/sonic2kk/steamtinkerlaunch/pull/1027))
+- Fix GameScope args not working if they were blank or `none` by forcing blank args to be `--` ([#1049](https://github.com/sonic2kk/steamtinkerlaunch/pull/1049))
+- Fix GameScope args not working if they did not end in `--` by forcing `--` onto the end of the GameScope args string if it is missing ([#1050](https://github.com/sonic2kk/steamtinkerlaunch/pull/1050))
+- Fix Reaper toggle not working for Proton games ([#820](https://github.com/sonic2kk/steamtinkerlaunch/pull/820))
 - Fix Yad sometimes not being defined in the Global Config even if it is on PATH
-- Fix Non-Steam Game generating incorrect AppID which would get overwritten by Steam ([#902](https://github.com/360900/tinkergame/pull/902))
-- Fix Add Non-Steam Game GUI defaulting "Start In" to `""` instead of the Game EXE directory ([#942](https://github.com/360900/tinkergame/pull/942))
-- Fix Add Non-Steam Game "Allow Overlay" and "OpenVR" options by writing them to `localconfig.vdf` ([#1119](https://github.com/360900/tinkergame/pull/1119))
-- Fix TinkerGame game picture always using the Steam Grid folder artwork even when Steam artwork was available ([#934](https://github.com/360900/tinkergame/pull/934))
-- Fix TinkerGame game picture converting Steam Grid folder artwork to PNG instead of JPEG ([#934](https://github.com/360900/tinkergame/pull/934))
-- Fix TinkerGame game picture not replacing zero bytes artwork with grid artwork if replacement artwork was not JPEG ([#948](https://github.com/360900/tinkergame/pull/948))
-- Fix rare bug where GameScope arguments with blank dropdown values would incorrectly pass the flag with a blank argument instead of ignoring it ([#844](https://github.com/360900/tinkergame/pull/844))
+- Fix Non-Steam Game generating incorrect AppID which would get overwritten by Steam ([#902](https://github.com/sonic2kk/steamtinkerlaunch/pull/902))
+- Fix Add Non-Steam Game GUI defaulting "Start In" to `""` instead of the Game EXE directory ([#942](https://github.com/sonic2kk/steamtinkerlaunch/pull/942))
+- Fix Add Non-Steam Game "Allow Overlay" and "OpenVR" options by writing them to `localconfig.vdf` ([#1119](https://github.com/sonic2kk/steamtinkerlaunch/pull/1119))
+- Fix TinkerGame game picture always using the Steam Grid folder artwork even when Steam artwork was available ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+- Fix TinkerGame game picture converting Steam Grid folder artwork to PNG instead of JPEG ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+- Fix TinkerGame game picture not replacing zero bytes artwork with grid artwork if replacement artwork was not JPEG ([#948](https://github.com/sonic2kk/steamtinkerlaunch/pull/948))
+- Fix rare bug where GameScope arguments with blank dropdown values would incorrectly pass the flag with a blank argument instead of ignoring it ([#844](https://github.com/sonic2kk/steamtinkerlaunch/pull/844))
 - Fix fetching Steam Deck Compatibility Information for Placeholder AppID
 - Fix ReShade version check when using ReShade Addon
-- Fix ReShade with Custom Command not installing DLLs to Alternative EXE Path (`ALTEXEPATH`) ([#1092](https://github.com/360900/tinkergame/pull/1092))
+- Fix ReShade with Custom Command not installing DLLs to Alternative EXE Path (`ALTEXEPATH`) ([#1092](https://github.com/sonic2kk/steamtinkerlaunch/pull/1092))
 - Fix TinkerGame closing before `EADesktop.exe` PID could be found
-- Fix parsing custom command arguments (`CUSTOMCMD_ARGS`) containing Windows paths with spaces when sending them to the launch command ([#1073](https://github.com/360900/tinkergame/pull/1073))
-- Fix `.lnk` Custom Commands not launching with Proton by default ([#1107](https://github.com/360900/tinkergame/pull/1107))
-- Fix `updateConfigEntry` expanding escape sequences in config values instead of saving them as string literals ([#1076](https://github.com/360900/tinkergame/pull/1076))
-- Fix overriding `LD_PRELOAD`, `LD_LIBRARY_PATH`, `LC_ALL`, and `PATH` with their original values even if they were defined in the Per-Game or Global custom variables file by  @HanPrower ([#1161](https://github.com/360900/tinkergame/pull/1161))
-- Fix Flatpak installation trying to add compatibility tool by @HanPrower ([#1152](https://github.com/360900/tinkergame/pull/1152))
-- Fix `compat del` command failing if ProtonUp-Qt `VERSION.txt` or other text files were present in the compatibility tool directory ([#1151](https://github.com/360900/tinkergame/pull/1151))
+- Fix parsing custom command arguments (`CUSTOMCMD_ARGS`) containing Windows paths with spaces when sending them to the launch command ([#1073](https://github.com/sonic2kk/steamtinkerlaunch/pull/1073))
+- Fix `.lnk` Custom Commands not launching with Proton by default ([#1107](https://github.com/sonic2kk/steamtinkerlaunch/pull/1107))
+- Fix `updateConfigEntry` expanding escape sequences in config values instead of saving them as string literals ([#1076](https://github.com/sonic2kk/steamtinkerlaunch/pull/1076))
+- Fix overriding `LD_PRELOAD`, `LD_LIBRARY_PATH`, `LC_ALL`, and `PATH` with their original values even if they were defined in the Per-Game or Global custom variables file by  @HanPrower ([#1161](https://github.com/sonic2kk/steamtinkerlaunch/pull/1161))
+- Fix Flatpak installation trying to add compatibility tool by @HanPrower ([#1152](https://github.com/sonic2kk/steamtinkerlaunch/pull/1152))
+- Fix `compat del` command failing if ProtonUp-Qt `VERSION.txt` or other text files were present in the compatibility tool directory ([#1151](https://github.com/sonic2kk/steamtinkerlaunch/pull/1151))
 - Fix PulseAudio latency export order when using custom commands with "Only custom command"
 - Fix incorrect Discord IPC Bridge (`WDIB`) launch order when using custom commands with "Only custom command"
 - Fix incorrect Network Monitor (`netrun`) launching order when using custom commands with "Only custom command"
 - Fix incorrect Strace (`stracerun`) launching order when using custom commands with "Only custom command"
-- Fix Native Game Crash When Steam Linux Runtime 1.0 is Missing ([#999](https://github.com/360900/tinkergame/pull/999))
-- Fix Native Games not using Steam Linux Runtime specified incoming start command, such as when games are selected by the user or Valve Testing to use a specific Steam Linux Runtime version (notably fixes Counter-Strike 2) ([#1086](https://github.com/360900/tinkergame/pull/1086))
-- Fix wrong userdata folder being selected if there are multiple Steam Users logged into the Steam Client ([#1141](https://github.com/360900/tinkergame/pull/1141))
+- Fix Native Game Crash When Steam Linux Runtime 1.0 is Missing ([#999](https://github.com/sonic2kk/steamtinkerlaunch/pull/999))
+- Fix Native Games not using Steam Linux Runtime specified incoming start command, such as when games are selected by the user or Valve Testing to use a specific Steam Linux Runtime version (notably fixes Counter-Strike 2) ([#1086](https://github.com/sonic2kk/steamtinkerlaunch/pull/1086))
+- Fix wrong userdata folder being selected if there are multiple Steam Users logged into the Steam Client ([#1141](https://github.com/sonic2kk/steamtinkerlaunch/pull/1141))
 - Fix `setGameArt` GUI not displaying title for Non-Steam Games
-- Fix Zink not enabling when Primerun is enabled ([#1041](https://github.com/360900/tinkergame/pull/1041))
-- Fix incorrect uninstall paths for icon and `.desktop` in Makefile by @koppchen ([#1095](https://github.com/360900/tinkergame/pull/1095))
-- Fix ShellCheck errors appearing with ShellCheck v0.10.0 ([#1064](https://github.com/360900/tinkergame/pull/1064))
-- Fix Major Proton Redirect compatdata names including `-rc` and `-beta` versioning by @VoodooHillbilly ([#1101](https://github.com/360900/tinkergame/pull/1101))
-- Fix commands being interpreted as a game launch if the command included `steamapps/common` (#1125). Fix commands being interpreted as a game launch if the command included `steamapps/common` ([#1125](https://github.com/360900/tinkergame/pull/1125))
-- Fix `LUXTORPEDACMD` path missing Steam compatibility tools path prefix ([#1178](https://github.com/360900/tinkergame/pull/1178))
-- Update default `LUXTORPEDACMD` path to use `luxtorpeda.sh` ([#1179](https://github.com/360900/tinkergame/pull/1179))
-- Set ShellCheck directive 'extended-analysis=false' to allow ShellCheck v0.10.0 ([#1061](https://github.com/360900/tinkergame/pull/1061))
-- Ensure `VK_ICD_FILENAMES` always has Nvidia ICD loader when Primerun is enabled ([#956](https://github.com/360900/tinkergame/pull/956))
-- Disable `STEAMAPPIDFILE` option for Non-Steam Games, is not relevant for them and causes crashes if it creates `steam_appid.txt` ([#946](https://github.com/360900/tinkergame/pull/946))
-- Refactor some logic for Set Game Artwork ([#904](https://github.com/360900/tinkergame/pull/904))
-- Correctly set `STEAM_COMPAT_CLIENT_INSTALL_PATH` when using One-Time Run, which was required after a recent Steam update ([#833](https://github.com/360900/tinkergame/pull/833))
+- Fix Zink not enabling when Primerun is enabled ([#1041](https://github.com/sonic2kk/steamtinkerlaunch/pull/1041))
+- Fix incorrect uninstall paths for icon and `.desktop` in Makefile by @koppchen ([#1095](https://github.com/sonic2kk/steamtinkerlaunch/pull/1095))
+- Fix ShellCheck errors appearing with ShellCheck v0.10.0 ([#1064](https://github.com/sonic2kk/steamtinkerlaunch/pull/1064))
+- Fix Major Proton Redirect compatdata names including `-rc` and `-beta` versioning by @VoodooHillbilly ([#1101](https://github.com/sonic2kk/steamtinkerlaunch/pull/1101))
+- Fix commands being interpreted as a game launch if the command included `steamapps/common` (#1125). Fix commands being interpreted as a game launch if the command included `steamapps/common` ([#1125](https://github.com/sonic2kk/steamtinkerlaunch/pull/1125))
+- Fix `LUXTORPEDACMD` path missing Steam compatibility tools path prefix ([#1178](https://github.com/sonic2kk/steamtinkerlaunch/pull/1178))
+- Update default `LUXTORPEDACMD` path to use `luxtorpeda.sh` ([#1179](https://github.com/sonic2kk/steamtinkerlaunch/pull/1179))
+- Set ShellCheck directive 'extended-analysis=false' to allow ShellCheck v0.10.0 ([#1061](https://github.com/sonic2kk/steamtinkerlaunch/pull/1061))
+- Ensure `VK_ICD_FILENAMES` always has Nvidia ICD loader when Primerun is enabled ([#956](https://github.com/sonic2kk/steamtinkerlaunch/pull/956))
+- Disable `STEAMAPPIDFILE` option for Non-Steam Games, is not relevant for them and causes crashes if it creates `steam_appid.txt` ([#946](https://github.com/sonic2kk/steamtinkerlaunch/pull/946))
+- Refactor some logic for Set Game Artwork ([#904](https://github.com/sonic2kk/steamtinkerlaunch/pull/904))
+- Correctly set `STEAM_COMPAT_CLIENT_INSTALL_PATH` when using One-Time Run, which was required after a recent Steam update ([#833](https://github.com/sonic2kk/steamtinkerlaunch/pull/833))
 - Avoid error when CUPROTOCOMPAT is empty by @sparr (#1204)
 - FlawlessWidescreen: Increase startup delay from `2` seconds to `5` seconds, giving more time to detect game process
 - FlawlessWidescreen: Remove unnecessary `vcrun2010` installation
 - HMM: Fix `.desktop` files not being correctly removed
-- Update Flatpak .desktop generation for mod tools by @outphase ([#880](https://github.com/360900/tinkergame/pull/880))
-- Langfiles: Remove remaining mentions of Cheat Engine ([#1008](https://github.com/360900/tinkergame/pull/1008))
-- Readme: Fix typo in ProtonUp-Qt Installation Section by @stiliajohny ([#1003](https://github.com/360900/tinkergame/pull/1003))
+- Update Flatpak .desktop generation for mod tools by @outphase ([#880](https://github.com/sonic2kk/steamtinkerlaunch/pull/880))
+- Langfiles: Remove remaining mentions of Cheat Engine ([#1008](https://github.com/sonic2kk/steamtinkerlaunch/pull/1008))
+- Readme: Fix typo in ProtonUp-Qt Installation Section by @stiliajohny ([#1003](https://github.com/sonic2kk/steamtinkerlaunch/pull/1003))
 - Readme: Mention ProtonPlus as installation method (#1221)
 - Update issue templates to use new repository link
-- Contributing: Update CONTRIBUTING.md with More Up-To-Date Contributing Information ([#1062](https://github.com/360900/tinkergame/pull/1062))
+- Contributing: Update CONTRIBUTING.md with More Up-To-Date Contributing Information ([#1062](https://github.com/sonic2kk/steamtinkerlaunch/pull/1062))
 
 ## Changes in "12.12 - Gate of Steiner"
 
@@ -264,7 +264,7 @@ Please read the wiki to learn about the usage of this integration, including dep
   - Add debug option to use `--force` when installing either `stable` or `nightly` (likely not of much use to regular users)
   - Add "Sonic Colors: Ultimate" to `hmmgames.txt` (**Steam only**)
   - Write HMM Wine execution output to `/dev/shm/startHMM.log`
-- Major GameScope Refactor and Additions ([#722](https://github.com/360900/tinkergame/pull/722), [#744](https://github.com/360900/tinkergame/pull/744)):
+- Major GameScope Refactor and Additions ([#722](https://github.com/sonic2kk/steamtinkerlaunch/pull/722), [#744](https://github.com/sonic2kk/steamtinkerlaunch/pull/744)):
   - Major code refactor of GameScope logic and argument passing
   - Refactor GameScope Menu to group interface elements under subheadings
   - Add several new options
@@ -274,22 +274,22 @@ Please read the wiki to learn about the usage of this integration, including dep
     - Add Advanced options
   - **NOTE**: Some of these options will only be available in GameScope-git. Ensure the GameScope features you are trying to use are available in your version of GameScope with `gamescope --help` (i.e. HDR support). Also make sure the features work with your game without TinkerGame before reporting issues.
 - Several command line usage improvements:
-  - Add command line option to run Winecfg for ModOrganizer 2 and Vortex ([#725](https://github.com/360900/tinkergame/pull/725))
+  - Add command line option to run Winecfg for ModOrganizer 2 and Vortex ([#725](https://github.com/sonic2kk/steamtinkerlaunch/pull/725))
   - Search AppManifest for Game Name as fallback for getTitleFromID
-  - Refactor `list` command so that it can now return the name, ID, path, total, or all four for all owned or installed games - By default it now returns in the format `Game Name (AppID) -> /path/to/game` if no option is specified for which to return ([#728](https://github.com/360900/tinkergame/pull/728))
+  - Refactor `list` command so that it can now return the name, ID, path, total, or all four for all owned or installed games - By default it now returns in the format `Game Name (AppID) -> /path/to/game` if no option is specified for which to return ([#728](https://github.com/sonic2kk/steamtinkerlaunch/pull/728))
   - Add `only` option to `getgamedir` to only return the game path instead of `Game Name (AppID) -> /path/to/game`
   - Add `configdir` command to open the TinkerGame config directory using `xdg-open`
   - Add `opengridfolder` command to open the internal Steam grid folder using `xdg-open`
 - Added several Game Menu configuration options:
-  - Add checkbox for `DXVK_HDR` environment variable available in [DXVK v2.1](https://github.com/doitsujin/dxvk/releases/tag/v2.1) - Requires compatible hardware, drivers and DXVK version ([#727](https://github.com/360900/tinkergame/pull/727))
-  - Add checkbox to pass external programs like GameScope/GameMode/MangoHUD to custom commands ([#732](https://github.com/360900/tinkergame/pull/732))
+  - Add checkbox for `DXVK_HDR` environment variable available in [DXVK v2.1](https://github.com/doitsujin/dxvk/releases/tag/v2.1) - Requires compatible hardware, drivers and DXVK version ([#727](https://github.com/sonic2kk/steamtinkerlaunch/pull/727))
+  - Add checkbox to pass external programs like GameScope/GameMode/MangoHUD to custom commands ([#732](https://github.com/sonic2kk/steamtinkerlaunch/pull/732))
   - Add option to force Proton with custom commands even if TinkerGame does not detect it as a compatible Windows executable
   - Add checkbox for setting `SDL_VIDEODRIVER=wayland` environment variable for SDL games to run natively with Wayland (e.g., Factorio, Terraria)
-  - Add combobox-entry field for the `RADV_PERFTEST` environment variable for the RADV Vulkan driver, see [Mesa documentation](https://docs.mesa3d.org/envvars.html#envvar-RADV_PERFTEST) for a list of available values ([#759](https://github.com/360900/tinkergame/pull/759))
+  - Add combobox-entry field for the `RADV_PERFTEST` environment variable for the RADV Vulkan driver, see [Mesa documentation](https://docs.mesa3d.org/envvars.html#envvar-RADV_PERFTEST) for a list of available values ([#759](https://github.com/sonic2kk/steamtinkerlaunch/pull/759))
 - Show notifier when launching custom commands
-- Add some redundancy for Steam Deck Internet connection check by @trentondyck ([#743](https://github.com/360900/tinkergame/pull/743))
+- Add some redundancy for Steam Deck Internet connection check by @trentondyck ([#743](https://github.com/sonic2kk/steamtinkerlaunch/pull/743))
 - Update `vortexgames.txt` to include: "Card Survival: Tropical Island", "Chained Echoes", "Hogwarts Legacy", "ONE PIECE ODYSSEY"
-- Implement GUI and Command Line option to set custom game grids from local files ([#757](https://github.com/360900/tinkergame/pull/757)) - See the [wiki page](https://github.com/360900/tinkergame/wiki/Custom-Game-Artwork) and `tinkergame help` for usage
+- Implement GUI and Command Line option to set custom game grids from local files ([#757](https://github.com/sonic2kk/steamtinkerlaunch/pull/757)) - See the [wiki page](https://github.com/360900/tinkergame/wiki/Custom-Game-Artwork) and `tinkergame help` for usage
 - Add the Steam Grid directory as a possible location to find TinkerGame banner artwork
 - Use File Picker for One-Time Run Custom Working Directory instead of a textbox
 - Add `vcrun2022` to list of Steam First Run packages by @frostworx
@@ -299,14 +299,14 @@ Please read the wiki to learn about the usage of this integration, including dep
 ### Fixes
 - Various Steam Deck support tweaks:
   - Attempt to download Yad even if the `ping` check fails - Should fix the Yad AppImage failing for a small group of users with ISP issues
-  - Remove unused wget dependency check on Steam Deck ([#758](https://github.com/360900/tinkergame/pull/758))
+  - Remove unused wget dependency check on Steam Deck ([#758](https://github.com/sonic2kk/steamtinkerlaunch/pull/758))
 - Various command line fixes:
   - Fix `getgamedir` not finding installed soundtracks
   - Fix `getgamedir` sometimes returning path for wrong game
   - Fix `xargs` error when getting game information from App Manifest if the game name had unmatched quotes
-- Fix games not using the Steam Linux Runtime even when the option was enabled ([#737](https://github.com/360900/tinkergame/pull/737))
+- Fix games not using the Steam Linux Runtime even when the option was enabled ([#737](https://github.com/sonic2kk/steamtinkerlaunch/pull/737))
 - Fix instance where games with incorrect Proton version 'none' could not be resolved to have a real Proton version
-- Attempt to improve reliability of NXM link handler for ModOrganizer 2 and Vortex Mod Manager ([#756](https://github.com/360900/tinkergame/pull/756)) - Special thanks to @BrandonKingM, @cplr, and @har-nick for discussion and testing
+- Attempt to improve reliability of NXM link handler for ModOrganizer 2 and Vortex Mod Manager ([#756](https://github.com/sonic2kk/steamtinkerlaunch/pull/756)) - Special thanks to @BrandonKingM, @cplr, and @har-nick for discussion and testing
 - Remove no longer needed `d3dcompiler_47` winetrick installation for Sonic Generations D3D11 mod
 - Minor background maintenance fixes:
   - Replace `xdg-open` with call to `$XDGO`
@@ -341,7 +341,7 @@ A special mention this release goes to @frostworx, the creator and previous main
   - Clean up dependency files after successful Steam Deck install
   - Use `xdg-open` for Wiki Page F1 shortcut and Wiki button
   - Bump `innoextract` version to `1.9-7` for SteamOS 3.4 support
-- Major overhaul to Steam Deck installation experience ([#629](https://github.com/360900/tinkergame/pull/629)) by @sonic2kk:
+- Major overhaul to Steam Deck installation experience ([#629](https://github.com/sonic2kk/steamtinkerlaunch/pull/629)) by @sonic2kk:
   - **Visual Feedback**
     - Add notifiers during Steam Deck installation process
     - Add echo statements to further clarify installation progress from the command line
@@ -385,7 +385,7 @@ A special mention this release goes to @frostworx, the creator and previous main
   - Add option to use the custom executable's directory as the working directory - This allows tools like [Committee of Zero's STEINS;GATE Steam Patch](https://github.com/CommitteeOfZero/sghd-patch) to run
   - Add option to use a custom working directory to run an executable  
 - Various MO2 improvements by @sonic2kk and @frostworx
-  - Major overhaul of ModOrganizer 2 implementation by @frostworx ([#674](https://github.com/360900/tinkergame/pull/674))
+  - Major overhaul of ModOrganizer 2 implementation by @frostworx ([#674](https://github.com/sonic2kk/steamtinkerlaunch/pull/674))
   - Add 'Valheim' to MO2 games list
   - Make output of `mo2 list-installed` prettier
   - Make output of `mo2 list-supported` prettier
@@ -441,7 +441,7 @@ A special mention this release goes to @frostworx, the creator and previous main
 
 ### Removed
 - **Removed CheatEngine and GameConqueror support** by @sonic2kk.
-  - Having these tools has the possibility of flagging TinkerGame as a cheating program by various anti-cheat programs, which could result in players getting banned. No such case has been reported as of yet. See [#618](https://github.com/360900/tinkergame/issues/618) for explanation and discussion around the feature removal. If you really want these programs back, you can add them as [custom programs](https://github.com/360900/tinkergame/wiki/Custom-Program) on a per-game basis.
+  - Having these tools has the possibility of flagging TinkerGame as a cheating program by various anti-cheat programs, which could result in players getting banned. No such case has been reported as of yet. See [#618](https://github.com/sonic2kk/steamtinkerlaunch/issues/618) for explanation and discussion around the feature removal. If you really want these programs back, you can add them as [custom programs](https://github.com/360900/tinkergame/wiki/Custom-Program) on a per-game basis.
 
 ## Upstream Improvements
 ### ProtonUp-Qt Support
@@ -481,7 +481,7 @@ Note that when installed via ProtonUp-Qt, TinkerGame will not automatically upda
 - added option to automatically bump the used official Proton version per game _([wiki](https://github.com/360900/tinkergame/wiki/Proton-Autoupdate))_
 - added Gamescope option for NVIDIA Image Scaling v1.0.2 by @sonic2kk again :)
 - added option to manually refresh the Proton list via tray icon and command line
-- added multiple flatpak improvements thanks to all contributing to [flatpak support](https://github.com/360900/tinkergame/issues/27) especially @HanPrower and @TheEvilSkeleton 
+- added multiple flatpak improvements thanks to all contributing to [flatpak support](https://github.com/sonic2kk/steamtinkerlaunch/issues/27) especially @HanPrower and @TheEvilSkeleton 
 - updated and fixed automatic game detection and activation in Vortex
 - added temporary (un)skip options for the [Wait Requester](https://github.com/360900/tinkergame/wiki/Wait-Requester)
 - add DXVK Framerate Limiter option to Game Menu by @sonic2kk
@@ -624,7 +624,7 @@ Note that when installed via ProtonUp-Qt, TinkerGame will not automatically upda
   - [FlawlessWidescreen](https://github.com/360900/tinkergame/wiki/FlawlessWidescreen)
   - [Vortex](https://github.com/360900/tinkergame/wiki/Vortex)
   - [Conty](https://github.com/360900/tinkergame/wiki/Conty)
-- **migrated the main executable stl to tinkergame (see [here](https://github.com/360900/tinkergame/issues/350))**
+- **migrated the main executable stl to tinkergame (see [here](https://github.com/sonic2kk/steamtinkerlaunch/issues/350))**
 - better logging
 - removed the One-Time-Proton function
 

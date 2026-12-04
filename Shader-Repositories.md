@@ -62,7 +62,7 @@ Repos can also be (un)blocked via [Command Line](https://github.com/360900/tinke
 
 ![Shader-Repositories dialog](https://github.com/frostworx/repo-assets/blob/master/pics/Shader-Repositories.jpg)
 
-@Bananaman [wrote](https://github.com/360900/tinkergame/issues/383#issuecomment-1012466312):
+@Bananaman [wrote](https://github.com/sonic2kk/steamtinkerlaunch/issues/383#issuecomment-1012466312):
 
 the most "essential" shader collections are:
 

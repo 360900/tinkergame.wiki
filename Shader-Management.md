@@ -18,7 +18,7 @@
 
 ![shader dialog](https://github.com/frostworx/repo-assets/blob/master/pics/shader-dialog.jpg)
 
-The following _(slightly modified)_ test by @Bananaman _([via](https://github.com/360900/tinkergame/issues/383#issuecomment-1012444942))_ might help to understand better how **tinkergame** integrates ReShade and the Shaders: 
+The following _(slightly modified)_ test by @Bananaman _([via](https://github.com/sonic2kk/steamtinkerlaunch/issues/383#issuecomment-1012444942))_ might help to understand better how **tinkergame** integrates ReShade and the Shaders: 
 
 ## Enable "ReShade install":
 

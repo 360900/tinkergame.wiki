@@ -27,4 +27,4 @@ The Tray Icon may not function correctly on Wayland, particularly on the Plasma 
 The TinkerGame Tray Icon availability may vary based on your desktop environment, as with all application tray icons. If there is no tray or panel for the icon to appear in, you will not have access to the Tray Icon. If you do not see the tray icon for other applications (e.g. Steam), then you won't see it for TinkerGame either.
 
 ### GNOME Tray Icons Reloaded Extension
-As of 21/03/2023 there appears to be an issue with the GNOME Tray Icons Reloaded extension that causes the TinkerGame tray icon to conflict with other tray icons. This was reported specifically with Steam's tray icon from [this comment on #765](https://github.com/360900/tinkergame/issues/765#issuecomment-1477090186).
+As of 21/03/2023 there appears to be an issue with the GNOME Tray Icons Reloaded extension that causes the TinkerGame tray icon to conflict with other tray icons. This was reported specifically with Steam's tray icon from [this comment on #765](https://github.com/sonic2kk/steamtinkerlaunch/issues/765#issuecomment-1477090186).

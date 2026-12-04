@@ -9,7 +9,7 @@ In that case, the [Steam Linux Runtime](https://github.com/360900/tinkergame/wik
 When starting **tinkergame** as a [Steam Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool) there are no Steam Linux Runtime parameters in the Steam Game launch command, so they cannot be disabled.
 *(this is comparable to the [Proton](https://github.com/360900/tinkergame/wiki/Proton) version, which likewise doesn't show up as a command line parameter and is used 'under the hood')*.
 
-See also [here](https://github.com/360900/tinkergame/issues/324) for the following chapter:
+See also [here](https://github.com/sonic2kk/steamtinkerlaunch/issues/324) for the following chapter:
 
 `tinkergame` uses an old "v1" `toolmanifest.vdf` when used as a Steam Compatibility Tool.
 With this old `toolmanifest.vdf`, the Steam Linux Runtime is not started at all, and `tinkergame` works as long as game requirements/dependencies are covered by globally installed packages _(I'm looking at you, gstreamer)_.

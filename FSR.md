@@ -4,4 +4,4 @@
 
 - [Wine FSR](https://github.com/360900/tinkergame/wiki/Wine-FSR) and
 - [OpenVR-FSR](https://github.com/360900/tinkergame/wiki/OpenVR-FSR) for [VR](https://github.com/360900/tinkergame/wiki/VR)
-- [Gamescope FSR](https://github.com/360900/tinkergame/wiki/GameScope/)
+- [Gamescope FSR](https://github.com/360900/tinkergame/wiki/GameScope)

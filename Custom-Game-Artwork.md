@@ -1,4 +1,4 @@
-# [Custom Game Artwork](https://github.com/360900/tinkergame/wiki/_new)
+# [Custom Game Artwork](https://github.com/360900/tinkergame/wiki/Custom-Game-Artwork)
 
 TinkerGame `v12.12` and above allow you to set custom locally-stored artwork for games from a GUI and from the command line. It allows you to set custom artwork for a game by specifying absolute file paths, and TinkerGame will manage moving these into the Steam Grid directory with the appropriate name. You can specify if you want TinkerGame to copy, symlink or move these files.
 

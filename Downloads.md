@@ -11,7 +11,7 @@ A short list of programs that TinkerGame may store in this downloads folder incl
 * [Hedge Mod Manager](https://github.com/360900/tinkergame/wiki/Hedge-Mod-Manager)
 * [Proton packages](https://github.com/360900/tinkergame/wiki/Proton)
 * [ReShade](https://github.com/360900/tinkergame/wiki/ReShade) ReShade itself and required d3dcompiler DLLs
-* [Shaders](https://github.com/360900/tinkergame/wiki/Shaders) all Shader repositories
+* [Shaders](https://github.com/360900/tinkergame/wiki/Shader-Repositories) all Shader repositories
 * [Vortex](https://github.com/360900/tinkergame/wiki/Vortex) the installation setup exe
 * [Winetricks](https://github.com/360900/tinkergame/wiki/Winetricks) in cases where Winetricks is not installed by the system (e.g. on Steam Deck)
 * [X64dbg](https://github.com/360900/tinkergame/wiki/X64dbg-Support) debugger

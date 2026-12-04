@@ -1,6 +1,6 @@
 # [GameScope](https://github.com/360900/tinkergame/wiki/GameScope)
 ____
-**NOTE: There are reported issues with enabling GameScope alongside any third-party tools that need to open in their own window such as ModOrganizer 2. See [this issue](https://github.com/360900/tinkergame/issues/490#) for details. If you have anything to add to the issue feel free to also post there. The issue was closed as we believe it to be an upstream issue.**
+**NOTE: There are reported issues with enabling GameScope alongside any third-party tools that need to open in their own window such as ModOrganizer 2. See [this issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/490#) for details. If you have anything to add to the issue feel free to also post there. The issue was closed as we believe it to be an upstream issue.**
 ______ 
 *(Project Page: [GameScope](https://github.com/Plagman/gamescope))*
 
@@ -92,7 +92,7 @@ GameScope is looking for contributors to extend the ReShade functionality, so co
 On a Wayland session, GameScope allows you to play games via Proton with HDR support. Newer releases of GameScope will also set the `DXVK_HDR` environment variable to `1`.
 
 #### `DXVK_HDR`, GameScope HDR, and TinkerGame
-*(See also: [#1103](https://github.com/360900/tinkergame/issues/1103))*
+*(See also: [#1103](https://github.com/sonic2kk/steamtinkerlaunch/issues/1103))*
 
 Note that TinkerGame allows you to set `DXVK_HDR=1` from the Game Menu, **but this will be ignored and force-enabled when using GameScope HDR**. This means if you enable the GameScope HDR option from TinkerGame, you will **always** have `DXVK_HDR=1`. Without this, GameScope itself would broadcast support for HDR and enable the relevant layers, but DXVK/vkd3d-proton would not, meaning you would be unable to use HDR. So for convenience we always ensure this environment variable is forced on when using GameScope HDR.
 
@@ -119,7 +119,7 @@ Steam integration is currently used to workaround a GameScope+Proton 7.0 bug ([V
 With versions of Proton older than 7.0 or with Native Linux games, the bug should not be present. This issue may be fixed with Proton 8.0.
 
 ### No Window Switching
-There is currently no way to allow for setting/switching the active window with GameScope nested sessions (see [#490](https://github.com/360900/tinkergame/issues/490)). Some GameScope sessions such as the one used by the Steam Deck's Game Mode may allow for this though.
+There is currently no way to allow for setting/switching the active window with GameScope nested sessions (see [#490](https://github.com/sonic2kk/steamtinkerlaunch/issues/490)). Some GameScope sessions such as the one used by the Steam Deck's Game Mode may allow for this though.
 
 ### Wayland-native Applications
 Newer releases of GameScope are beginning to implement support for Wayland clients, gated behind a flag. TinkerGame exposes this setting using an "Expose Wayland" checkbox. Not all Wayland applications will work with GameScope (Firefox and `glxgears` have issues) and several tested games do not work correctly (Factorio, Terraria).

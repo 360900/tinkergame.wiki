@@ -10,7 +10,7 @@ For info on how to install obs-vkcapture, check out the link above. For incredib
 
 _(in [Game Menu](https://github.com/360900/tinkergame/wiki/Main-Menu) and [Game Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#Game-Config), under **Tool Options**)_
 
-You can enable obs-vkcapture with `USEOBSVKC`, called ‘Enable obs-gamecapture’ in the menu. This is the equivalent of running `obs-gamecapture ‘game-that-is-being-launched’`.
+You can enable obs-vkcapture with `USEOBSCAP`, called ‘Enable obs-gamecapture’ in the menu. This is the equivalent of running `obs-gamecapture ‘game-that-is-being-launched’`.
 
 ## Usage
 After enabling obs-vkcapture, start OBS. If you’re on X11 you need to start OBS with `OBS_USE_EGL=1 obs`. If you’re on Wayland, just start OBS normally. To add the obs-vkcapture source, choose “Game Capture” in the sources list. For help setting up other aspects of OBS, check out the [OBS README](https://github.com/obsproject/obs-studio/wiki).

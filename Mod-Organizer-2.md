@@ -156,7 +156,7 @@ You may encounter some issues when using ModOrganizer 2. Below are some common i
 If you encounter an issue with modding a specific game or using a specific mod, check the [Modding wiki](https://github.com/360900/tinkergame/wiki/Modding) to see if there is a documented fix or workaround. If not, and you are able to fix the game yourself, please [open an issue](https://github.com/360900/tinkergame/issues) describing the fix in as much detail as possible, so that we can add it to the wiki and help other users!
 
 ### ModOrganizer 2 crashes/hangs when opening some dialogs.
-It was reported that in Game Mode, ModOrganizer 2 can sometimes have problems opening or displaying windows. Sometimes they cause a direct crash, or a process hang ([#813](https://github.com/360900/tinkergame/issues/813), [#805](https://github.com/360900/tinkergame/issues/805)). For Game Mode, you can try disabling the Steam Linux Runtime in the TinkerGame "Proton options" on the Game Menu.
+It was reported that in Game Mode, ModOrganizer 2 can sometimes have problems opening or displaying windows. Sometimes they cause a direct crash, or a process hang ([#813](https://github.com/sonic2kk/steamtinkerlaunch/issues/813), [#805](https://github.com/sonic2kk/steamtinkerlaunch/issues/805)). For Game Mode, you can try disabling the Steam Linux Runtime in the TinkerGame "Proton options" on the Game Menu.
 
 If this issue is happening for you in Standalone Mode but **not** in Game Mode, feel free to open an issue, as TinkerGame may need to introduce the option of running MO2 Standalone with the Steam Linux Runtime.
 

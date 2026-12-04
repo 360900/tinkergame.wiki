@@ -1,8 +1,8 @@
 # [Steam Deck](https://github.com/360900/tinkergame/wiki/Steam-Deck)
 
-## Official Steam Deck support for TinkerGame may be dropped if no one comes forward to help maintain it. If you would like to help, check [#859](https://github.com/360900/tinkergame/issues/859) for a starting point, and please open PRs for anything you can help with maintaining.
+## Official Steam Deck support for TinkerGame may be dropped if no one comes forward to help maintain it. If you would like to help, check [#859](https://github.com/sonic2kk/steamtinkerlaunch/issues/859) for a starting point, and please open PRs for anything you can help with maintaining.
 
-TinkerGame support for Steam Deck is still in early stages. User testing and feedback is therefore vital for improvements. Feel free to report issues and suggest ideas in the [Steam Deck issue](https://github.com/360900/tinkergame/issues/272). **As a result, it is best to use the latest git release of TinkerGame!** It is discouraged to use the latest release from the Releases section, as this typically will not include the latest features and fixes, which may hurt functionality on Steam Deck.
+TinkerGame support for Steam Deck is still in early stages. User testing and feedback is therefore vital for improvements. Feel free to report issues and suggest ideas in the [Steam Deck issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/272). **As a result, it is best to use the latest git release of TinkerGame!** It is discouraged to use the latest release from the Releases section, as this typically will not include the latest features and fixes, which may hurt functionality on Steam Deck.
 
 I give very little time to my Steam Deck in general these days, and I have no use-case for TinkerGame on SteamOS. As a result, virtually no testing is performed by me on SteamOS these days. The vast majority of improvements will have to come from community contributions to the project.
 
@@ -30,7 +30,7 @@ After each major SteamOS update, if you plan to install tools like [ModOrganizer
 ## Installation
 See the [Installation wiki](https://github.com/360900/tinkergame/wiki/Installation#steam-deck) for detailed installation instructions. You can also install TinkerGame via [ProtonUp-Qt](https://github.com/360900/tinkergame/wiki/Installation#protonup-qt) v2.7.3 or higher. Once again, make sure you are using the very latest TinkerGame-git release and NOT a stable release.
 
-In some rare instances, some networks may prevent TinkerGame from correctly downloading Yad, the UI toolkit used by TinkerGame (see [#707](https://github.com/360900/tinkergame/issues/707)). In such an instance, you may need to manually download the Yad AppImage from [the TinkerGame-Tweaks releases page](https://github.com/sonic2kk/steamtinkerlaunch-tweaks/releases/tag/Yad-8418e37-x86_64.AppImage), and save it to `~/tg/deps/usr/bin` (you are also free to provide your own AppImage if you'd like). Once downloaded, you'll want to create a symlink in that folder to the Yad AppImage file and name that symlink `yad`. You can do this from the command line **or** from the Dolphin file manager by dragging the downloaded AppImage to an empty part of the same folder it is downloaded in and choosing the "Link Here" option.
+In some rare instances, some networks may prevent TinkerGame from correctly downloading Yad, the UI toolkit used by TinkerGame (see [#707](https://github.com/sonic2kk/steamtinkerlaunch/issues/707)). In such an instance, you may need to manually download the Yad AppImage from [the TinkerGame-Tweaks releases page](https://github.com/sonic2kk/steamtinkerlaunch-tweaks/releases/tag/Yad-8418e37-x86_64.AppImage), and save it to `~/tg/deps/usr/bin` (you are also free to provide your own AppImage if you'd like). Once downloaded, you'll want to create a symlink in that folder to the Yad AppImage file and name that symlink `yad`. You can do this from the command line **or** from the Dolphin file manager by dragging the downloaded AppImage to an empty part of the same folder it is downloaded in and choosing the "Link Here" option.
 
 **Note**: The upstream SteamTinkerLaunch Flatpak may be offered for download in KDE Discover. That release is **only for [Steam Flatpak](https://github.com/360900/tinkergame/wiki/Steam-Flatpak)**, which the Steam Deck does **not** use, and it installs SteamTinkerLaunch rather than TinkerGame. Do not report issues with using it on Steam Deck unless you are for some reason explicitly using Steam Flatpak on Steam Deck.
 
@@ -39,7 +39,7 @@ TinkerGame will automatically add itself as a [Steam Compatibility Tool](https:/
 
 [General TinkerGame usage](https://github.com/360900/tinkergame#general-usage) still applies on Steam Deck, meaning you should still use the [Steam Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool) for Proton games, and use the [Steam Launch Option](https://github.com/360900/tinkergame/wiki/Steam-Launch-Option) **only** for Native Linux games. Note that for the launch option, you may have to specify the full path to TinkerGame as `/home/deck/tg/prefix/tinkergame`.
 
-TinkerGame should work fine in both Game Mode and Desktop Mode, with the exception of native games in Game Mode. There is a known issue with TinkerGame and native Linux games in Steam Deck Game Mode with no known workarounds or fixes yet, but it is being tracked at [#630](https://github.com/360900/tinkergame/issues/630).
+TinkerGame should work fine in both Game Mode and Desktop Mode, with the exception of native games in Game Mode. There is a known issue with TinkerGame and native Linux games in Steam Deck Game Mode with no known workarounds or fixes yet, but it is being tracked at [#630](https://github.com/sonic2kk/steamtinkerlaunch/issues/630).
 
 ## Technical Notes
 ### Setup
@@ -61,7 +61,7 @@ You can also manually download these dependencies and place them in `/home/deck/
 
 Yad, the toolkit that TinkerGame's UI is written with, uses the latest Yad AppImage, but at the time of writing this does **not** include support for rendering webpages. This means you will not be able to access the Steam Deck wiki with the [F1 hotkey](https://github.com/360900/tinkergame/wiki/F1-Hotkey) like you might be used to on desktop.
 
-If there are any dependencies missing that you feel should be included, suggest them on the [Steam Deck issue](https://github.com/360900/tinkergame/issues/272), noting the specific use-case for this dependency.
+If there are any dependencies missing that you feel should be included, suggest them on the [Steam Deck issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/272), noting the specific use-case for this dependency.
 
 ### Game Mode vs. Desktop Mode
 TinkerGame attempts to differentiate between running in Game Mode and Desktop Mode, as certain tweaks and workarounds are used when running in Game Mode that may not be applicable in Desktop Mode. It attempts to detect which mode you are in based on whether or not GameScope is currently running when TinkerGame is started - Steam Deck Game Mode runs inside a GameScope session, but it does not run in Desktop Mode.
@@ -114,19 +114,19 @@ Controls for `tinkergame` are currently like this:
 | `D-Pad Left` | Left Arrow Key |
 | `D-Pad Right` | Right Arrow Key |
 
-This initial controller mapping is still in early stages, so feedback and suggestions on how best to implement a controller mapping that takes advantage of the Steam Deck's controls are more than welcome. Feel free to offer suggestions over on the [Steam Deck issue](https://github.com/360900/tinkergame/issues/272) or [open a pull request](https://github.com/360900/tinkergame/pulls).
+This initial controller mapping is still in early stages, so feedback and suggestions on how best to implement a controller mapping that takes advantage of the Steam Deck's controls are more than welcome. Feel free to offer suggestions over on the [Steam Deck issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/272) or [open a pull request](https://github.com/360900/tinkergame/pulls).
 
 ## Caveats
 As TinkerGame is a large program that was initially created with standard Linux desktops in mind, there may be some features currently not working fully or correctly on Steam Deck - primarily those relating to third-party programs that are expected to be installed in the root filesystem. If these programs cannot be found with `which <ProgramName>`, TinkerGame may be unable to automatically detect it. If you're using an AppImage for a program, chances are you can configure TinkerGame to run the AppImage by changing the path to the program in the menus. This will vary from program to program, so feel free to [search the wiki](https://github.com/360900/tinkergame/wiki) to learn how to configure the various tools that TinkerGame supports.
 
-There is a chance that some tools may not be working fully or correctly because of a missing dependency. Feel free to discuss any problems you are facing regarding missing functionality on the [Steam Deck issue](https://github.com/360900/tinkergame/issues/272).
+There is a chance that some tools may not be working fully or correctly because of a missing dependency. Feel free to discuss any problems you are facing regarding missing functionality on the [Steam Deck issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/272).
 
 Some actions on Steam Deck, such as setting up ReShade repositories and installing some Winetricks, can take quite a while. Please keep this in mind and exercise patience when waiting for actions to complete on Steam Deck.
 
 ### Modding
 Modding games through ModOrganizer 2 or Vortex Mod Manager should be possible on Steam Deck. However, due to how Steam Deck Game Mode handles application windows, **it is strongly recommended to do your modding from Desktop Mode**. It may also be a good idea to connect a keyboard and mouse to aid in working with the filesystem, as well as connecting to an external monitor. This is just good general advice for modding games on a handheld.
 
-If you run into any issues modding your game on Steam Deck, report it on the [Steam Deck issue](https://github.com/360900/tinkergame/issues/272).
+If you run into any issues modding your game on Steam Deck, report it on the [Steam Deck issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/272).
 
 ### Known Issues
 Given its previously mentioned early development stages, there are a handful of known issues with TinkerGame on Steam Deck. Aside from the possibility of some missing functionality, some known issues include:

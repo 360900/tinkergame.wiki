@@ -8,7 +8,7 @@ One-Time Run supports running Windows executables with Proton, which is the prim
 
 ![One-Time Run Example](https://github.com/360900/tinkergame/assets/7917345/60051ad0-7701-4aff-8112-99c7f2af5046)
 
-Note: If you would like to permanently set a custom command to run as opposed to a one-off command, please see the [Custom Command](https://github.com/360900/tinkergame/wiki/Custom-Program) option and the [Custom User Start/Stop scripts](https://github.com/360900/tinkergame/wiki/Start-Stop-Scripts) to start custom scripts when game starts/ends.
+Note: If you would like to permanently set a custom command to run as opposed to a one-off command, please see the [Custom Command](https://github.com/360900/tinkergame/wiki/Custom-Command) option and the [Custom User Start/Stop scripts](https://github.com/360900/tinkergame/wiki/Start-Stop-Scripts) to start custom scripts when game starts/ends.
 
 ## Features
 ### Menu Options

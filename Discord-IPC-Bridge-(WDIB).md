@@ -41,7 +41,7 @@ Flatpak Steam may or may not need [permission](https://flathub.org/apps/details/
 
 ## Caveats to WDIB
 
-The project has noted itself to be a proof-of-concept and is still undergoing some development process, with a goal to eventually support Snap as well. As such, it has a few [caveats](https://github.com/360900/tinkergame/issues/511) and [issues](https://github.com/0e4ef622/wine-discord-ipc-bridge/issues?q=is%3Aissue).
+The project has noted itself to be a proof-of-concept and is still undergoing some development process, with a goal to eventually support Snap as well. As such, it has a few [caveats](https://github.com/sonic2kk/steamtinkerlaunch/issues/511) and [issues](https://github.com/0e4ef622/wine-discord-ipc-bridge/issues?q=is%3Aissue).
 
 First of all, it only works with games that officially support Rich Presence Data through the `\\.\pipe\discord-ipc-0` pipe. It does nothing for games that do not support it.
 

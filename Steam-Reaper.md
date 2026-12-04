@@ -1,6 +1,6 @@
 # [Steam Reaper](https://github.com/360900/tinkergame/wiki/Steam-Reaper)
 
-*The way TinkerGame handles the Reaper command is changing. When it was first noticed in [#269](https://github.com/360900/tinkergame/issues/269), the Steam launch process was different. For further information on Reaper and how it works now, see [#814](https://github.com/360900/tinkergame/issues/814).*
+*The way TinkerGame handles the Reaper command is changing. When it was first noticed in [#269](https://github.com/sonic2kk/steamtinkerlaunch/issues/269), the Steam launch process was different. For further information on Reaper and how it works now, see [#814](https://github.com/sonic2kk/steamtinkerlaunch/issues/814).*
 
 ## Overview
 Reaper is a seemingly proprietary tool from Valve that comes as part of the Steam client, which is used to track and clean up child processes of games when they are quit.

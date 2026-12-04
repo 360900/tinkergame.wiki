@@ -8,7 +8,7 @@ which is usually triggered by Steam "magically" without any obvious traces.
 Being able to control `iscriptevaluator` programmatically not only opens the door to many new useful features,
 but also offers the possibility to enhance the Steam-default install-mechanism of [Steamworks-Shared](https://github.com/360900/tinkergame/wiki/Steamworks-Shared) dependencies.
 
-Some Origin games may not run the First Time Setup automatically from Steam if the evaluator script denotes `"mode" "2"`. In such an instance the evaluator script may only run if a compatibility tool using Manifest v2 for its `toolmanifest.vdf` file is used. TinkerGame does not do this as Manifest v2 tools run inside of the Steam Linux Runtime, and TinkerGame does not work in this instance. Therefore it stays on the default Manifest v1, and so Steam does not trigger the First Time Setup for apps which denote `"mode" "2"`. See [#767](https://github.com/360900/tinkergame/issues/767) for some discussion around this.
+Some Origin games may not run the First Time Setup automatically from Steam if the evaluator script denotes `"mode" "2"`. In such an instance the evaluator script may only run if a compatibility tool using Manifest v2 for its `toolmanifest.vdf` file is used. TinkerGame does not do this as Manifest v2 tools run inside of the Steam Linux Runtime, and TinkerGame does not work in this instance. Therefore it stays on the default Manifest v1, and so Steam does not trigger the First Time Setup for apps which denote `"mode" "2"`. See [#767](https://github.com/sonic2kk/steamtinkerlaunch/issues/767) for some discussion around this.
 
 # Regular First Time Setup without **tinkergame**:
 

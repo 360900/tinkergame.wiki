@@ -1,4 +1,4 @@
-# [Steam Flatpak](https://github.com/360900/tinkergame/wiki/Flatpak) 
+# [Steam Flatpak](https://github.com/360900/tinkergame/wiki/Steam-Flatpak) 
 
 > **Fork note:** TinkerGame does **not** publish its own Flatpak at this time.
 > Flathub only hosts
@@ -25,7 +25,7 @@ The nature of Flatpak is to run applications in a sandbox - meaning they are iso
 * Certain applications, such as Vortex Mod Manager or other Windows software that TinkerGame can install for you, may not work exactly as expected. It may be missing things like Mime-Type support (which is used to handle the "Mod Manager" button on Nexus Mods), and by default will likely be unable to access external drives.
   - Flatpak filesystem permissions and other settings can be managed from the [command line](https://docs.flatpak.org/en/latest/flatpak-command-reference.html) or from a frontend like [Flatseal](https://flathub.org/apps/details/com.github.tchx84.Flatseal) which makes it very simple to graphically configure environment variables and filesystem permissions.
 * Tools like MangoHud and GameScope may not work if the Proton version you are using is going to use the Steam Linux Runtime, or if the native game you are playing is going to force a Steam Linux Runtime version (such as Counter-Strike 2, which requires "Steam Linux Runtime 3.0 (Sniper)"). If you run into issues, you can try disabling the Steam Linux Runtime from the TinkerGame Game Menu, or for Proton games you can try using a Flatpak version of a community Proton flavour that already ignores the Steam Linux Runtime, such as [Flatpak GE-Proton](https://github.com/flathub/com.valvesoftware.Steam.CompatibilityTool.Proton-GE).
-  * For more background, see [1148#issuecomment-2315092962](https://github.com/360900/tinkergame/issues/1148#issuecomment-2315092962).
+  * For more background, see [1148#issuecomment-2315092962](https://github.com/sonic2kk/steamtinkerlaunch/issues/1148#issuecomment-2315092962).
 
 ## Installation
 See [Flatpak installation](https://github.com/360900/tinkergame/wiki/Installation#steam-flatpak) section of the Installation wiki for guidance on how to install the SteamTinkerLaunch Flatpak.
@@ -38,7 +38,7 @@ It should also work as a [Steam launch option](https://github.com/360900/tinkerg
 ## Contributing
 Contributions for fixing or improving Flatpak support are always welcome! If you would like to contribute a fix for a Flatpak bug to TinkerGame, please [open a pull request](https://github.com/360900/tinkergame/pulls) on the regular TinkerGame repository.
 
-If there are Flatpak fixes in TinkerGame that are not available in the SteamTinkerLaunch Flatpak (which does not bundle TinkerGame), you may [open an issue](https://github.com/flathub/com.valvesoftware.Steam.Utility.steamtinkerlaunch/issues) on their issue tracker or [open a pull request](https://github.com/flathub/com.valvesoftware.Steam.Utility.steamtinkerlaunch/pulls) on the SteamTinkerLaunch Flathub repository. For some guidance on opening a good PR, see [this comment](https://github.com/360900/tinkergame/issues/27#issuecomment-1272974680) from the SteamTinkerLaunch Flatpak maintainer.
+If there are Flatpak fixes in TinkerGame that are not available in the SteamTinkerLaunch Flatpak (which does not bundle TinkerGame), you may [open an issue](https://github.com/flathub/com.valvesoftware.Steam.Utility.steamtinkerlaunch/issues) on their issue tracker or [open a pull request](https://github.com/flathub/com.valvesoftware.Steam.Utility.steamtinkerlaunch/pulls) on the SteamTinkerLaunch Flathub repository. For some guidance on opening a good PR, see [this comment](https://github.com/sonic2kk/steamtinkerlaunch/issues/27#issuecomment-1272974680) from the SteamTinkerLaunch Flatpak maintainer.
 
 ## Uninstalling
 See [Flatpak Uninstallation](https://github.com/360900/tinkergame/wiki/Installation#flatpak).
@@ -46,6 +46,6 @@ See [Flatpak Uninstallation](https://github.com/360900/tinkergame/wiki/Installat
 ## Reporting Issues
 It's up to you where it is best to report issues; use common sense and your best judgement.
 
-You can report general issues with TinkerGame in a new issue here, or if you feel it may be specific to Flatpak in the [existing Flatpak discussion issue](https://github.com/360900/tinkergame/issues/27).
+You can report general issues with TinkerGame in a new issue here, or if you feel it may be specific to Flatpak in the [existing Flatpak discussion issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/27).
 
 Issues relating directly to the Flatpak package itself (such as missing dependencies, or SteamTinkerLaunch Flatpak-specific oddities) can be reported on the [Flatpak's issue tracker](https://github.com/flathub/com.valvesoftware.Steam.Utility.steamtinkerlaunch/issues).

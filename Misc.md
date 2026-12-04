@@ -5,7 +5,7 @@ This category menu supports [GUI-Columns](https://github.com/360900/tinkergame/w
 
 The following options and components can be configured. The list is pretty incomplete, but the unlisted options should be pretty self-explanatory *(see screenshot)*
 
-* [Custom Program](https://github.com/360900/tinkergame/wiki/Custom-Program): launch custom programs before or instead of the game itself *(also windows exes)*
+* [Custom Command](https://github.com/360900/tinkergame/wiki/Custom-Command): launch custom programs before or instead of the game itself *(also windows exes)*
 * [Custom User Start/Stop scripts](https://github.com/360900/tinkergame/wiki/Start-Stop-Scripts): optional start custom scripts when game starts/ends
 * [Game Screen Resolution](https://github.com/360900/tinkergame/wiki/Game-Screen-Resolution)
 * [CrashGuess](https://github.com/360900/tinkergame/wiki/Crash-Guess): configure crash guess seconds

@@ -1,6 +1,6 @@
 
 # [GameMode](https://github.com/360900/tinkergame/wiki/GameMode)
-**There have been reports of this preventing other options such as cheat-engine and GDB debugging. See this [issue](https://github.com/360900/tinkergame/issues/378) for example**
+**There have been reports of this preventing other options such as cheat-engine and GDB debugging. See this [issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/378) for example**
 
 *(Project Page: [gamemode](https://github.com/FeralInteractive/gamemode))* 
 *(in [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu) and [Game Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#Game-Config))*

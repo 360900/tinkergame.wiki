@@ -2,7 +2,7 @@
 
 [ProtonUp-Qt](https://github.com/DavidoTek/ProtonUp-Qt), created by [DavidoTek](https://github.com/DavidoTek), is a graphical tool for managing Steam compatibility tools including TinkerGame. It allows you to easily install, update and uninstall TinkerGame on the Linux desktop and on Steam Deck. It does not install TinkerGame system-wide, so there is no need for any root access.
 
-Please report any issues you experience with TinkerGame installed via ProtonUp-Qt to either the [TinkerGame issue](https://github.com/360900/tinkergame/issues/585) or the [ProtonUp-Qt](https://github.com/DavidoTek/ProtonUp-Qt/issues/86) issue, whichever you feel is the most relevant place to post your issue.
+Please report any issues you experience with TinkerGame installed via ProtonUp-Qt to either the [TinkerGame issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/585) or the [ProtonUp-Qt](https://github.com/DavidoTek/ProtonUp-Qt/issues/86) issue, whichever you feel is the most relevant place to post your issue.
 
 ## Features
 ProtonUp-Qt does a lot of the heavy-lifting for you when installing TinkerGame, giving you almost all of the features you would get by installing TinkerGame from a package manager. Below is an overview of the key installation points.

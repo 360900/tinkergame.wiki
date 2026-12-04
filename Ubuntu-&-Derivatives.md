@@ -1,7 +1,7 @@
-# [Ubuntu](https://github.com/360900/tinkergame/wiki/Ubuntu)
+# [Ubuntu & Derivatives](https://github.com/360900/tinkergame/wiki/Ubuntu-&-Derivatives)
 
 # IMPORTANT NOTICE
-*(Big thank you to [ShneekyTheLost](https://github.com/ShneekeyTheLost) for reporting this problem in [#595](https://github.com/360900/tinkergame/issues/595))*
+*(Big thank you to [ShneekyTheLost](https://github.com/ShneekeyTheLost) for reporting this problem in [#595](https://github.com/sonic2kk/steamtinkerlaunch/issues/595))*
 
 Due to a dependency change upstream, **TinkerGame requires Ubuntu 21.04 or later**. Ensure your distribution is up to date, and if your distribution is based on Ubuntu ensure that it is based on Ubuntu 21.04 or later.
 

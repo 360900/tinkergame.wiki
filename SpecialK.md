@@ -50,7 +50,7 @@ However, there is no fundamental reason why a game from the [Compatibility List]
 - `custom` - A custom version can be placed in the `~/.config/tinkergame/downloads/specialk/custom` (or Flatpak equivalent path), either by placing BOTH the `SpecialK32.dll` and `SpecialK64.dll` files, or an executable that contains these files (such as a Discord Beta executable). You may have to create this folder if it doesn't exist.
 
 ## [ReShade](https://github.com/360900/tinkergame/wiki/ReShade) and [SpecialK](https://github.com/360900/tinkergame/wiki/SpecialK)
-*(See also [#894](https://github.com/360900/tinkergame/issues/894) and [#897](https://github.com/360900/tinkergame/pull/897))*
+*(See also [#894](https://github.com/sonic2kk/steamtinkerlaunch/issues/894) and [#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))*
 
 TinkerGame `v14.0.20230909-1` and above support using ReShade and SpecialK together. In testing, ReShade v5.4.2 was found to be the latest compatible release, newer versions seemed to not work with most games. There is a Global SpecialK ReShade version which will be used by default when SpecialK+ReShade are enabled together, right now this defaults to `5.4.2`. You can change this value, or disable it entirely. When disabled, the ReShade version will fall back to the Global ReShade version, or the ReShade Override version if enabled and set on the Game Menu.
 

@@ -1,6 +1,6 @@
 # [Depressurizer](https://github.com/360900/tinkergame/wiki/Depressurizer)
 
-## DEPRESSURIZER IS DEPRECATED AND MAY BE REMOVED IN FUTURE, SEE [#1030](https://github.com/360900/tinkergame/issues/1030) FOR DETAILS
+## DEPRESSURIZER IS DEPRECATED AND MAY BE REMOVED IN FUTURE, SEE [#1030](https://github.com/sonic2kk/steamtinkerlaunch/issues/1030) FOR DETAILS
 
 Depressurizer is a Windows "Steam library categorizing tool" *(see [Project Page](https://github.com/Depressurizer/Depressurizer) for details)*
 

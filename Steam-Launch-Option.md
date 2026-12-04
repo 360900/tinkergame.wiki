@@ -18,7 +18,7 @@ If you are using multiple launch options, you can instead set these within Tinke
 
 If you installed via **[ProtonUp-Qt](https://github.com/360900/tinkergame/wiki/ProtonUp-Qt)**, you may have to add the launch option with the path to its installation. The following should work: `$HOME/tg/prefix/tinkergame %command%`.
 
-On [Steam Deck](https://github.com/360900/tinkergame/wiki/Steam-Deck) in Game Mode there may be issues using TinkerGame as a launch option ([#630](https://github.com/360900/tinkergame/issues/630)). It should work fine in Desktop Mode however.
+On [Steam Deck](https://github.com/360900/tinkergame/wiki/Steam-Deck) in Game Mode there may be issues using TinkerGame as a launch option ([#630](https://github.com/sonic2kk/steamtinkerlaunch/issues/630)). It should work fine in Desktop Mode however.
 
 ### Note on Steam Linux Runtime
 By default, TinkerGame enables the Steam Linux Runtime if it is installed and available for all games **including** native Linux games, which is not the default behaviour when running without TinkerGame.

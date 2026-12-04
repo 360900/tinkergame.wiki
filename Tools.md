@@ -6,9 +6,7 @@ This category menu supports [GUI-Columns](https://github.com/360900/tinkergame/w
 ![Tools](https://github.com/frostworx/repo-assets/blob/master/pics/Tools.jpg)
 
 * [Boxtron](https://github.com/360900/tinkergame/wiki/Boxtron): support via `DOSBox` [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections)
-* [Cheat Engine](https://github.com/360900/tinkergame/wiki/Cheat-Engine): automatic CheatEngine download, install, autostart per game and autostop on game exit *(also via [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections))*
 * [Conty](https://github.com/360900/tinkergame/wiki/Conty): automatically start 32-bit games using the container Conty *(also via [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections))*
-* [GameConqueror](https://github.com/360900/tinkergame/wiki/GameConqueror): automatically open gameconqueror (scanmem GUI) with the game exe on game launch *(also via [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections))*
 * [GameMode](https://github.com/360900/tinkergame/wiki/GameMode): start/stop gamemode per game
 * [GameScope](https://github.com/360900/tinkergame/wiki/GameScope): start/stop gamescope per game
 * [Gdb](https://github.com/360900/tinkergame/wiki/Gdb-Support): start a game directly with the gdb debugger

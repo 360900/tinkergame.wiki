@@ -9,7 +9,7 @@ This category menu supports [GUI-Columns](https://github.com/360900/tinkergame/w
 - `~/Games/Gaben's Games/Half-Life 3.exe` (apostrophe)
 - `~/"Games"/SmileyCentralStudio/scs.exe` (double quotes)
 
-A PR would be welcome to address these, otherwise try to avoid using these kinds of characters in your paths. See [#776](https://github.com/360900/tinkergame/issues/776) for some discussion and background on the apparent first reported instance of the issue.
+A PR would be welcome to address these, otherwise try to avoid using these kinds of characters in your paths. See [#776](https://github.com/sonic2kk/steamtinkerlaunch/issues/776) for some discussion and background on the apparent first reported instance of the issue.
 
 ## Common Paths
 ### Install folder
@@ -27,7 +27,7 @@ The default path to internal config files is usually found at one of these two l
 
 This is the base configuration directory for TinkerGame, where the vast majority of its internal files are kept. Some are also stored at the TinkerGame installation directory; those found in the folders included with the source are stored in the game install directory.
 
-TinkerGame currently does not follow the XDG specification. There is currently an [open issue](https://github.com/360900/tinkergame/issues/486) about this. It would be desirable to fix this, so if you are motivated and willing please get involved!
+TinkerGame currently does not follow the XDG specification. There is currently an [open issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/486) about this. It would be desirable to fix this, so if you are motivated and willing please get involved!
 
 ### Per-Game Configs
 Per-Game config files are stored at `STLCFGDIR/gamecfgs`. From here, the "real" file per-game is stored in the `id`, where each file is named after the game AppID, i.e. `22320.conf`. A symlink for each config with the game name is created in the `STLCFGDIR/gamecfgs/title` directory, i.e. `Morrowind.conf`.

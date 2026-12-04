@@ -69,7 +69,7 @@ When you change the name of the ReShade DLL, the original DLL name will not be r
 However, when DLLs are renamed, the tracked DLLs list in `ReShade.txt` is updated. So if you originally had `d3d11.dll`, then removed it from the game files and then also chose a different ReShade DLL name, TinkerGame will stop tracking it. This means when disabling ReShade, these previously-selected DLLs which are no longer the selected names will NOT be turned off, so if `d3d11.dll` was later in use by a mod, there would be no risk of a conflict.
 
 #### Legacy Behaviour
-TinkerGame v12.12 and older will copy the ReShade DLL that corresponds with the game architecture (`ReShade32.dll` or `ReShade64.dll`) into the same folder as the game executable, and it will always name them `dxgi.dll` and `d3d9.dll` in an attempt to cover Direct 3D 9/10/11 games without any intervention from the user. This has been known to cause problems, however, if a game tries to load both of these DLLs and, likely due to a game bug, will load the incorrect DLL (noted to happen with Tales of Arise in [#873](https://github.com/360900/tinkergame/issues/873) when it tries to load `d3d9.dll`).
+TinkerGame v12.12 and older will copy the ReShade DLL that corresponds with the game architecture (`ReShade32.dll` or `ReShade64.dll`) into the same folder as the game executable, and it will always name them `dxgi.dll` and `d3d9.dll` in an attempt to cover Direct 3D 9/10/11 games without any intervention from the user. This has been known to cause problems, however, if a game tries to load both of these DLLs and, likely due to a game bug, will load the incorrect DLL (noted to happen with Tales of Arise in [#873](https://github.com/sonic2kk/steamtinkerlaunch/issues/873) when it tries to load `d3d9.dll`).
 
 It should be noted that by default, OpenGL games do not work with ReShade in TinkerGame v12.12.
 
@@ -101,7 +101,7 @@ To manually install the ReShade DLLs into a game folder yourself, such as withou
 When manually installing ReShade, take care to ensure the `ReShade.ini` file uses the correct line endings. If you experience crashes with your `ReShade.ini`, try converting the file to use Unix line endings with a command line `dos2unix /path/to/ReShade.ini`.
 
 ### Using [ReShade](https://github.com/360900/tinkergame/wiki/ReShade) and [SpecialK](https://github.com/360900/tinkergame/wiki/SpecialK) together
-*(See also [#894](https://github.com/360900/tinkergame/issues/894) and [#897](https://github.com/360900/tinkergame/pull/897))*
+*(See also [#894](https://github.com/sonic2kk/steamtinkerlaunch/issues/894) and [#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))*
 
 With TinkerGame `v14.0.20230909-1` and newer, it is possible to enable ReShade and SpecialK together. However, in many cases, they will not play nicely together. This even appears to be the case on Windows with some games. The version of ReShade used and even the ReShade DLL name chosen can play a role.
 
@@ -128,12 +128,12 @@ Compatibility issues that you may encounter with ReShade and SpecialK include:
 - Some Proton versions requiring `d3dcompiler_47.dll` to be set as an override (`WINEDLLOVERRIDES="d3dcompiler_47=n,b"` as a launch option, or selected from the Wine DLL Overrides dropdown with TinkerGame under Wine options)
 
 #### ReShade SpecialK INI Tweaks
-In some games, it is required to manually edit the SpecialK INI file to get ReShade to load. Under the `[Import.ReShade64]` / `[Import.ReShade32]` sections (depending on the game architecture), you may need to tweak the `When` option. These can be `Early`, `PlugIn`, or `Lazy`. As an example, for "Monster Hunter: World", it was reported that `When=Early` was required for ReShade to load ([#894 (comment)](https://github.com/360900/tinkergame/issues/894#issuecomment-1751751357)).
+In some games, it is required to manually edit the SpecialK INI file to get ReShade to load. Under the `[Import.ReShade64]` / `[Import.ReShade32]` sections (depending on the game architecture), you may need to tweak the `When` option. These can be `Early`, `PlugIn`, or `Lazy`. As an example, for "Monster Hunter: World", it was reported that `When=Early` was required for ReShade to load ([#894 (comment)](https://github.com/sonic2kk/steamtinkerlaunch/issues/894#issuecomment-1751751357)).
 
 This is also documented on the upstream [SpecialK wiki](https://wiki.special-k.info/en/SpecialK/ReShade), see that page for further information as well.
 
 #### Disabling ReShade INI Creation
-By default, TinkerGame will create a default ReShade INI when installing ReShade for the first time. However there may be cases where you want to disable this, notably for some SpecialK features which will complain when an existing ReShade INI is present ([#894 (comment)](https://github.com/360900/tinkergame/issues/894#issuecomment-1868302949)). You can disable the "Create ReShade INI" checkbox (`CREATERESHINI`, enabled by default) to stop TinkerGame from creating the INI file. Do note however that **some SpecialK versions may create this INI anyway**, and also that **disabling this option** will **NOT** remove an existing ReShade INI file; if one already exists in your game files, you will have to manually remove it.
+By default, TinkerGame will create a default ReShade INI when installing ReShade for the first time. However there may be cases where you want to disable this, notably for some SpecialK features which will complain when an existing ReShade INI is present ([#894 (comment)](https://github.com/sonic2kk/steamtinkerlaunch/issues/894#issuecomment-1868302949)). You can disable the "Create ReShade INI" checkbox (`CREATERESHINI`, enabled by default) to stop TinkerGame from creating the INI file. Do note however that **some SpecialK versions may create this INI anyway**, and also that **disabling this option** will **NOT** remove an existing ReShade INI file; if one already exists in your game files, you will have to manually remove it.
 
 ### Custom Commands
 By default, ReShade is not selected to work with custom commands. This can be toggled with the "Use ReShade with Custom Command" checkbox (or set `CUSTOMCMDRESHADE=1` in the Game Menu). Then any chosen custom command will have ReShade installed into its game files.

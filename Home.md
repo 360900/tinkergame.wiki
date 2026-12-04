@@ -16,7 +16,7 @@ Not every option has its own wiki page, but the ones that do are linked from the
 
 All pages are available from the sidebar, and almost every TinkerGame window opens the matching wiki page when you press the [F1-Hotkey](https://github.com/360900/tinkergame/wiki/F1-Hotkey).
 
-Corrections and additions to the wiki are welcome, either by opening an issue or a pull request.
+Corrections and additions to the wiki are welcome, by opening an issue.
 
 ### [GUI](https://github.com/360900/tinkergame/wiki/Gui)
   *(all directly or indirectly GUI related settings can be found here)*
@@ -75,7 +75,7 @@ Corrections and additions to the wiki are welcome, either by opening an issue or
 * [SpecialK](https://github.com/360900/tinkergame/wiki/SpecialK): _(partial)_ SpecialK support
 * [FlawlessWidescreen](https://github.com/360900/tinkergame/wiki/FlawlessWidescreen): FlawlessWidescreen support
 * [Standalone-Launcher](https://github.com/360900/tinkergame/wiki/Standalone-Launcher): easily start any linux or windows exe with its own **TinkerGame** configs automatically 
-* [Flatpak](https://github.com/360900/tinkergame/wiki/Flatpak): Flatpak support
+* [Steam Flatpak](https://github.com/360900/tinkergame/wiki/Steam-Flatpak): Flatpak support
 
 
 ### [Paths](https://github.com/360900/tinkergame/wiki/Paths)

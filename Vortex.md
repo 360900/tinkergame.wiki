@@ -15,7 +15,7 @@ Notes for Steam Deck users:
 - **Do not** attempt to install Vortex from Steam Deck Game Mode, ever.
 - Use TinkerGame-git for the most up-to-date Vortex fixes.
 
-Note for Flatpak users: If you're using Steam Flatpak, you may need to use the `S` drive when choosing the staging folder path. See [#821 (comment)](https://github.com/360900/tinkergame/issues/821#issuecomment-1581352783) for more details.
+Note for Flatpak users: If you're using Steam Flatpak, you may need to use the `S` drive when choosing the staging folder path. See [#821 (comment)](https://github.com/sonic2kk/steamtinkerlaunch/issues/821#issuecomment-1581352783) for more details.
 
 **Aside**: The information on this wiki page is probably mostly up to date, but it is due for a complete rewrite and reformat.
 
@@ -30,7 +30,7 @@ Opening issues related to problems when using Vortex will likely only be support
 Vortex is Windows only, but **tinkergame** tries to close this gap as best as possible
 by seamlessly integrating it using [Wine](https://github.com/360900/tinkergame/wiki/Wine)/[Proton](https://github.com/360900/tinkergame/wiki/Proton) without any configuration required.
 
-Vortex 1.8.0 and above require .NET 6, but Vortex can install it itself. On first run, if missing, Vortex will prompt you to install .NET 6. This unfortunately cannot be automated by TinkerGame currently, as there is not yet a way for TinkerGame to run Winetricks inside of the Steam Linux Runtime. It is required to install various Winetricks while running inside of the Steam Linux Runtime at least on SteamOS (see [#806](https://github.com/360900/tinkergame/issues/806) for background).
+Vortex 1.8.0 and above require .NET 6, but Vortex can install it itself. On first run, if missing, Vortex will prompt you to install .NET 6. This unfortunately cannot be automated by TinkerGame currently, as there is not yet a way for TinkerGame to run Winetricks inside of the Steam Linux Runtime. It is required to install various Winetricks while running inside of the Steam Linux Runtime at least on SteamOS (see [#806](https://github.com/sonic2kk/steamtinkerlaunch/issues/806) for background).
 
 - download of the latest stable version - Can configure using latest Pre-Release (or "Beta") from the Global Menu
 - option on Global Menu to disable automatic updates by setting release channel to "No automatic updates"
@@ -55,7 +55,7 @@ Vortex 1.8.0 and above require .NET 6, but Vortex can install it itself. On firs
 Vortex can be installed *(without starting it)* via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) _(see the MODS section of `tinkergame help`)_.
 
 ### Pre-Release
-You can install the latest Vortex Pre-Release version by enabling the "Vortex Pre-Release" checkbox from the Global Menu. Be aware that, as always, **compatibility is not guaranteed**, but using Pre-Release versions may allow you to troubleshoot issues with upcoming Vortex versions under Wine. Feel free to open an issue with a warning/resolution steps if an upcoming Vortex version will not work under Wine, and document the reason why (something along the lines of [#792](https://github.com/360900/tinkergame/issues/792)).
+You can install the latest Vortex Pre-Release version by enabling the "Vortex Pre-Release" checkbox from the Global Menu. Be aware that, as always, **compatibility is not guaranteed**, but using Pre-Release versions may allow you to troubleshoot issues with upcoming Vortex versions under Wine. Feel free to open an issue with a warning/resolution steps if an upcoming Vortex version will not work under Wine, and document the reason why (something along the lines of [#792](https://github.com/sonic2kk/steamtinkerlaunch/issues/792)).
 
 ### Disabling Automatic Updates
 TinkerGame has an option on the Global Menu to stop Vortex from automatically updating, by setting the release channel to "No Automatic Updates" **on each startup**. This means it will always override whatever version you select within Vortex; the TinkerGame option will always take priority. When this option is disabled, TinkerGame will fall back to using either the Stable or Beta channel, depending on whether you have the "Vortex Pre-Release" option enabled or not.

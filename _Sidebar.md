@@ -6,6 +6,7 @@
   - [ProtonUp-Qt](https://github.com/360900/tinkergame/wiki/Installation#protonup-qt)
   - [Steam Deck](https://github.com/360900/tinkergame/wiki/Installation#steam-deck)
   - [Steam Flatpak](https://github.com/360900/tinkergame/wiki/Installation#steam-flatpak)
+  - [Ubuntu & Derivatives](https://github.com/360900/tinkergame/wiki/Ubuntu-&-Derivatives)
 - Usage
   - [FAQ](https://github.com/360900/tinkergame/wiki/FAQ)
   - [Steam Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool)

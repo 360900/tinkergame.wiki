@@ -91,7 +91,7 @@ The following packages are required to build and install TinkerGame:
 | `xrandr`   |                                                   |
 | `xxd`      | Part of `vim`.                                    |
 | `xwininfo` |                                                   |
-| `yad`      | GUI toolkit. Version 7.2 or higher required (see [#98](https://github.com/360900/tinkergame/issues/98)). <br /> As well as system-wide installs, TinkerGame also supports [Custom Yad installs](https://github.com/360900/tinkergame/wiki/Yad#custom-yad) and the [Yad AppImage](https://github.com/360900/tinkergame/wiki/Yad#appimage). |
+| `yad`      | GUI toolkit. Version 7.2 or higher required (see [#98](https://github.com/sonic2kk/steamtinkerlaunch/issues/98)). <br /> As well as system-wide installs, TinkerGame also supports [Custom Yad installs](https://github.com/360900/tinkergame/wiki/Yad#custom-yad) and the [Yad AppImage](https://github.com/360900/tinkergame/wiki/Yad#appimage). |
 
 Most distributions should have the required hard dependencies, however not all distributions package an up-to-date Yad version. Check the [Yad wiki page](https://github.com/360900/tinkergame/wiki/Yad) for information on resolving this.
 
@@ -114,7 +114,7 @@ As TinkerGame offers a lot of third-party functionality, there are a number of o
 | [Nyrna](https://github.com/Merrit/nyrna) | Utility for putting games and applications to sleep to free up resources. | [Available](https://github.com/360900/tinkergame/wiki/Nyrna). |
 | [p7zip](http://p7zip.sourceforge.net/) | Command line port of 7-Zip to Unix-like systems.<br />Required for extracting [SpecialK](https://wiki.special-k.info/) archives. | N/A |
 | [pev](https://pev.sourceforge.io/) | Extracts data from game executables. | [Available](https://github.com/360900/tinkergame/wiki/PEV-PE32-file-analysis). |
-| [ReplaySorcery](https://github.com/matanui159/ReplaySorcery) | Low-overhead instant-replay solution for Linux, similar to AMD ReLive/Nvidia ShadowPlay/OBS Replay Buffer. | [Available](https://github.com/360900/tinkergame/wiki/ReplaySorcery.) |
+| [ReplaySorcery](https://github.com/matanui159/ReplaySorcery) | Low-overhead instant-replay solution for Linux, similar to AMD ReLive/Nvidia ShadowPlay/OBS Replay Buffer. | [Available](https://github.com/360900/tinkergame/wiki/ReplaySorcery) |
 | [rsync](https://rsync.samba.org/) | Versatile file copying and backup utility.<br />Used for backing up and restoring the [`steamuser`](https://github.com/360900/tinkergame/wiki/SteamUser) folder of a Proton prefix. | [Available](https://github.com/360900/tinkergame/wiki/Backup-Support).  |
 | [ScummVM](https://www.scummvm.org/) | Runs classic graphical adventure games and RPGs.<br />Required for starting ScummVM games natively via [Roberta](https://github.com/dreamer/roberta). | [Available](https://github.com/360900/tinkergame/wiki/Roberta). |
 | [strace](https://strace.io/) | Diagnostic and debugging utility used for writing game logs.  | [Available](https://github.com/360900/tinkergame/wiki/Strace). |
@@ -152,7 +152,7 @@ This will usually install TinkerGame to `/usr/bin/tinkergame`. To find out where
 After installation, make sure to add TinkerGame as a [Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool) *(see `tinkergame help`)*, then restart steam.
 
 #### Local (Non-Root)
-It is possible to install TinkerGame locally, without having to install it system-wide (initially proposed in [#548](https://github.com/360900/tinkergame/issues/548)). One of the benefits of installing locally is simple uninstallation compared to system-wide manual installation.
+It is possible to install TinkerGame locally, without having to install it system-wide (initially proposed in [#548](https://github.com/sonic2kk/steamtinkerlaunch/issues/548)). One of the benefits of installing locally is simple uninstallation compared to system-wide manual installation.
 
 Below are the steps to install TinkerGame locally:
 
@@ -239,7 +239,7 @@ Some Software Center GUI frontends that allow you to search Flathub, such as KDE
 **Note**: [ProtonUp-Qt](https://github.com/360900/tinkergame/wiki/Installation#protonup-qt) installation should work on any distro as long as you meet the TinkerGame [Hard Dependencies](#hard-dependencies). Only follow the guidance in this section if you have a specific reason to avoid using ProtonUp-Qt.
 
 ### Ubuntu and Ubuntu-based Distributions (Pop!_OS, Linux Mint, etc)
-**Note: TinkerGame requires Ubuntu 21.04 or later. If you are using an Ubuntu-based distribution please ensure it is using Ubuntu 21.04 or later. See the [Ubuntu wiki page](https://github.com/360900/tinkergame/wiki/Ubuntu-&-Derivitives).**
+**Note: TinkerGame requires Ubuntu 21.04 or later. If you are using an Ubuntu-based distribution please ensure it is using Ubuntu 21.04 or later. See the [Ubuntu wiki page](https://github.com/360900/tinkergame/wiki/Ubuntu-&-Derivatives).**
 
 TinkerGame can be installed on Ubuntu and Ubuntu-based distros either via the [Pacstall](https://github.com/pacstall/pacstall) package manager, or it can be installed manually. You may still need to add TinkerGame as a [Steam Compatibility Tool](https://github.com/360900/tinkergame/wiki/Steam-Compatibility-Tool) after installing with either of these methods *(see `tinkergame help`)*.
 
@@ -297,7 +297,7 @@ Most of the hard dependencies should be available on OpenSUSE via the main repos
 > OpenSUSE steps for Yad below and then install TinkerGame with
 > [ProtonUp-Qt](#protonup-qt) or manually.
 
-User [SolarNyan](https://github.com/SolarNyan) has outlined the steps for installing SteamTinkerLaunch on OpenSUSE in [#726](https://github.com/360900/tinkergame/issues/726#issuecomment-1414558049). The steps are as follows: 
+User [SolarNyan](https://github.com/SolarNyan) has outlined the steps for installing SteamTinkerLaunch on OpenSUSE in [#726](https://github.com/sonic2kk/steamtinkerlaunch/issues/726#issuecomment-1414558049). The steps are as follows: 
 1. Open YaST
 2. Download all SteamTinkerLaunch hard dependencies except for Yad
 3. Yad has to be compiled from source following its [compilation steps](https://github.com/v1cont/yad#building-git-version):

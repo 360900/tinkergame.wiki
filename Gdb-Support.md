@@ -31,8 +31,8 @@ _(to find out if the problem lies in the gdb hook or in launching the game direc
 
 
 ## Special thanks
-The [initial feature request](https://github.com/360900/tinkergame/issues/378) was support for [protongdb](https://github.com/Joshua-Ashton/protongdb) by [Joshua-Ashton](https://github.com/Joshua-Ashton).
-I [decided](https://github.com/360900/tinkergame/issues/378#issuecomment-995914993) to not use it directly, but it helped a lot to get all bits and pieces together.
+The [initial feature request](https://github.com/sonic2kk/steamtinkerlaunch/issues/378) was support for [protongdb](https://github.com/Joshua-Ashton/protongdb) by [Joshua-Ashton](https://github.com/Joshua-Ashton).
+I [decided](https://github.com/sonic2kk/steamtinkerlaunch/issues/378#issuecomment-995914993) to not use it directly, but it helped a lot to get all bits and pieces together.
 The [helper function](https://gist.githubusercontent.com/rbernon/cdbdc1b0e892f91e7449fcf3dda80bb7/raw/d8cf549bf751d99ed0fe515e36f99ff5c01b7287/WineReload.py) by [rbernon](https://github.com/rbernon)
 that is used in protongdb is used in **TinkerGame** as well, so thanks to both authors here!
 

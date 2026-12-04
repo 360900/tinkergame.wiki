@@ -21,7 +21,7 @@ Adding it creates a TinkerGame directory inside Steam's `compatibilitytools.d` f
 The `Generic` menu entry `Steam-Tools`/`add as Steam Compatibility Tool` does the same thing from inside the GUI.
 
 ## Global Usage
-It is possible to use TinkerGame globally as the default compatibility tool if you want, though users in the past have reported that this may not work ([#278 (comment)](https://github.com/360900/tinkergame/issues/278#issuecomment-932826852)), likely due to a Steam client bug.
+It is possible to use TinkerGame globally as the default compatibility tool if you want, though users in the past have reported that this may not work ([#278 (comment)](https://github.com/sonic2kk/steamtinkerlaunch/issues/278#issuecomment-932826852)), likely due to a Steam client bug.
 
 If you run into this issue, you can fix it manually by opening the `/path/to/steam/config/config.vdf` file, and updating the `name` field for the `0` entry under `CompatToolMapping`. This block of the config file defines which AppIDs use which compatibility tools (determined by the `name` field). In this case, `0` refers to the default compatibility tool, and the `name` field should be updated to `Proton-tg`, which is the internal name defined in the `compatibilitytool.vdf` that TinkerGame writes when it is added as a compatibility tool:
 ```

@@ -11,7 +11,7 @@ If this applies to your distribution you have the following options to fix this:
 - use a [custom Yad](#Custom-Yad)
 - use [exodus](https://github.com/intoli/exodus) to generate a "portable" yad bundle from another distro which has yad
 
-_(for further yad related information, [this old discussion](https://github.com/360900/tinkergame/issues/98) might be interesting)_
+_(for further yad related information, [this old discussion](https://github.com/sonic2kk/steamtinkerlaunch/issues/98) might be interesting)_
 
 # Compile Yad
 Compiling yad from source is not that hard.

@@ -8,7 +8,7 @@ Currently _(2021.09)_ the official Proton Wine version is 6.3, so it is not comp
 and all custom Proton versions (Proton-GE, Proton-tkg) with a new enough Wine version aren't compatible either,
 because they all use Wine staging, which also doesn't install dotnet48 correctly.
 
-Vanilla Wine builds 6.16 and 6.17 _(6.18 had a [blocking bug](https://github.com/360900/tinkergame/issues/312)_ f.e. from [Kron4ek](https://github.com/Kron4ek/Wine-Builds)
+Vanilla Wine builds 6.16 and 6.17 _(6.18 had a [blocking bug](https://github.com/sonic2kk/steamtinkerlaunch/issues/312)_ f.e. from [Kron4ek](https://github.com/Kron4ek/Wine-Builds)
 do install dotnet48 correctly, but they don't use the [SteamUser](https://github.com/360900/tinkergame/wiki/SteamUser), instead using the regular Linux user, and are therefore not a solution for **tinkergame**.
 
 The only options I currently see are

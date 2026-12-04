@@ -12,4 +12,4 @@ Both scripts make use of the following command line arguments:
 - the absolute path to the game exe as **argument 3**
 - and the [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix) of the game as **argument 4**
 
-See also [Custom-Program](https://github.com/360900/tinkergame/wiki/Custom-Program) and [One Time Run](https://github.com/360900/tinkergame/wiki/One-Time-Run).
+See also [Custom Command](https://github.com/360900/tinkergame/wiki/Custom-Command) and [One Time Run](https://github.com/360900/tinkergame/wiki/One-Time-Run).

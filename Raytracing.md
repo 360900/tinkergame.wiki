@@ -11,7 +11,7 @@ all options required for Raytracing are enabled automatically.
 
 Also check the Nvidia-only [DLSS](https://github.com/360900/tinkergame/wiki/DLSS).
 
-To help understand what **tinkergame** does to enable Raytracing, here is what @Bananaman [wrote](https://github.com/360900/tinkergame/issues/384#issuecomment-1012315376) after testing:
+To help understand what **tinkergame** does to enable Raytracing, here is what @Bananaman [wrote](https://github.com/sonic2kk/steamtinkerlaunch/issues/384#issuecomment-1012315376) after testing:
 
 ## DXR Raytracing.
 
