@@ -2,7 +2,7 @@
 
 A small dropdown Menu available as "Settings by category" row in the Extras tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu) from which a Sub Category Menu to open can be selected.
 The menus are all auto-generated from the code.
-![Category-Menus](https://github.com/frostworx/repo-assets/blob/master/gifs/Category-Menus.gif)
+![Category-Menus](images/Category-Menus.png)
 
 Currently available Categories are:
 

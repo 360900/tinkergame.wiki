@@ -16,7 +16,7 @@ the following options and components can be configured *(list might be incomplet
 * [Game-Desktop-Files](https://github.com/360900/tinkergame/wiki/Game-Desktop-Files)
 * [Game Launcher](https://github.com/360900/tinkergame/wiki/Game-Launcher)
 
-![GUI](https://github.com/frostworx/repo-assets/blob/master/pics/Gui.jpg)
+![GUI](images/Gui.png)
 
 This category menu supports [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)!
 

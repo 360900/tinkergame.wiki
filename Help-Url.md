@@ -6,7 +6,6 @@ the editor from the [Editor Menu](https://github.com/360900/tinkergame/wiki/Edit
 or when choosing retry in the [CrashGuess](https://github.com/360900/tinkergame/wiki/Crash-Guess)
 or via the "Game help" row in the Fix problems tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
 
-
 When a Help-Url *(`HELPURL`)* is selected *(per game, so in the [Game Settings](https://github.com/360900/tinkergame/wiki/Game-Menu))*
 this URL will be automatically opened in various situations, which are _(currently)_:
 - a file is opened with a text editor from the [Editor Menu](https://github.com/360900/tinkergame/wiki/Editor-Menu)
@@ -23,14 +22,12 @@ The `KillBrowser file` is removed on exit.
 
 The default Help-Url is `none`.
 
-In the [CrashGuess](https://github.com/360900/tinkergame/wiki/Crash-Guess) the `HELPURL` can also be temporarily overridden with a dropdown menu:
-
-![crash-guess](https://github.com/frostworx/repo-assets/blob/master/pics/crash-guess.jpg)
+In the [CrashGuess](https://github.com/360900/tinkergame/wiki/Crash-Guess) the `HELPURL` can also be temporarily overridden with a dropdown menu.
 
 As opening the Help-Url may be requested multiple times from different places, but it is not possible to check whether the user closed it in between,
 opening is at least rejected if a `KillBrowser` *(`$STLSHM/KillBrowser-$AID.txt`)* already exists.
 
 It is also possible to simply choose and open one of the available help urls using the "Game help" row in the Fix problems tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
 
-![Help-Url](https://github.com/frostworx/repo-assets/blob/master/pics/Help-Url.jpg)
+![Help-Url](images/Help-Url.png)
 

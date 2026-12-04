@@ -8,4 +8,4 @@ The column number is also stored in the config files above and can be changed ma
 * [Global Menu](https://github.com/360900/tinkergame/wiki/Global-Menu)
 * [Favorites Menu](https://github.com/360900/tinkergame/wiki/Favorites-Menu)
 
-![GUI-Columns](https://github.com/frostworx/repo-assets/blob/master/pics/Gui-Columns.jpg)
+![GUI-Columns](images/Tools.png)

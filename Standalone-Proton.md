@@ -17,7 +17,7 @@ and offers both a "direct start" and a GUI mode:
 Using the GUI a new game can be configured, an existing one can be changed or loaded
 and the game can be directly started.
 
-![StandaloneProtonGame](https://github.com/frostworx/repo-assets/blob/master/pics/StandaloneProtonGame.jpg)
+![StandaloneProtonGame](images/Standalone-Proton.png)
 
 The GUI has the following options for this:
 

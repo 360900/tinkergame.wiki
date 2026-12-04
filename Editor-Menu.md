@@ -11,7 +11,7 @@ Available options are:
 - the selected files can be removed *(with confirmation requester)*
 - the directory of the first selected file can be opened with the system file manager using xdg-open
 
-![Editor Menu](https://github.com/frostworx/repo-assets/blob/master/pics/Editor-Menu.jpg)
+![Editor Menu](images/Editor-Menu.png)
 
 # texteditor
 

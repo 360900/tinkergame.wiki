@@ -15,10 +15,6 @@ If Conty is enabled either way, the `conty.sh` executable will be searched in th
 - `$CONTYDLDIR/$CONTY` (usually resolves to `~/.config/tinkergame/downloads/conty/conty.sh`) *(this is the place where tinkergame autodownloads the executable - see 'requester' below)*
 - in `$PATH` *(`conty.sh` in `$PATH` will be used)*
 
-requester:
-
-![ask-conty](https://github.com/frostworx/repo-assets/blob/master/pics/ask-conty.jpg)
-
 If all above attempts fail, a requester will open where one can choose between:
 - DOWNLOAD CONTY *(automatically downloads `conty.sh` to `$CONTYDLDIR/$CONTY` - see below)*
 - SELECT LOCAL CONTY *(opens a requester for `conty.sh` - the selected executable is saved as `CUSTCONTY` into the global config)*

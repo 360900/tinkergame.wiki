@@ -35,10 +35,8 @@ Those games have **built in** side-by-side mode as well, but they are untested o
 * [Avatar](https://steamdb.info/app/33280/) _(removed from Steam, so the url points to steamdb.info)_
 * [Elite Dangerous](https://store.steampowered.com/app/359320) _(also has native VR mode)_
 
-
 Tweaks for the above games are stored in the [system-wide](https://github.com/360900/tinkergame/wiki/Configuration-Files#Systemwide-Configuration) *(`GLOBALSBSTWEAKS`)*
 and your own in the [User Configurations](https://github.com/360900/tinkergame/wiki/Configuration-Files#User-Configuration) *(`SBSTWEAKDIR`)*
-
 
 # Playing games in Stereo3D using [ReShade](https://github.com/360900/tinkergame/wiki/ReShade) and [Depth3D shader](https://github.com/360900/tinkergame/wiki/Depth3D)
 
@@ -70,7 +68,7 @@ To make switching between the game and vr-video-player windows easier (with HMD)
 So switching between the windows is easily possible with *Alt+Tab*.
 It is also enabled by default in the **SBS-VR** [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections) *(ReShadeVR,SBS-VR,vkVR.conf)*.
 
-![Cyberpunk 2077 VR category German](https://github.com/frostworx/repo-assets/blob/master/pics/stl-vr-gui.jpg)
+![Cyberpunk 2077 VR category German](images/Side-by-Side-VR.png)
 
 # other implementations which hopefully do work one day using Linux/Proton:
 * [Helix Vision](https://steamcommunity.com/app/1127310) **[current problem](https://steamcommunity.com/app/1127310/discussions/0/3106889614412452696/?ctp=3#c3105766884434054003)**
@@ -78,8 +76,4 @@ It is also enabled by default in the **SBS-VR** [Steam Collection](https://githu
 In my latest attempts, it was at least possible to start Vk3DVision via tinkergame before the game (Detroit) and the game started as well. This didn't work [before](https://www.mtbs3d.com/phpbb/viewtopic.php?p=173623#p173623)
 When creating the directory "ProgramData/Vk3DVision" in the [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix) manually, Vk3DVision also extracts all its self-contained data correctly into it and applies the required registry entries.
 Haven't tried any further so far, but maybe it is possible to inject the dlls or the vulkan Implicit Layer Vk3DVision64.json in a different way(?)
-
-
-
-
 

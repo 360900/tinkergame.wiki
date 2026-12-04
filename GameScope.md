@@ -160,9 +160,9 @@ GameScope supports Nvidia's proprietary drivers, but there may still be some hic
 
 ____
 
-**PROTIP**: While troubleshooting issues with certain launch commands being added before GameScope causing crashes, I realized you can add custom launch commands after GameScope like this:
+**Tip**: If a launch command crashes when it runs before GameScope, add it after the `--` in the GameScope arguments instead:
 
-![image](https://user-images.githubusercontent.com/25832539/184712802-59809b3d-5727-4b4b-9692-9e255ea21044.png)
+![GameScope arguments](images/GameScope-Args.png)
 
 Replace `obs-vkcapture` with whatever launch command you want. It has to go after the `--` followed by a single space then the command. No need for `%command%` at the end, that's for when you add it as a Steam launch command.
 

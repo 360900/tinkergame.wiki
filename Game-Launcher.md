@@ -15,4 +15,4 @@ The Launcher has several modes, which can be selected via [Command Line](https:/
 The contents of the corresponding categories are auto-generated on the fly *(in `/dev/shm/`)* using [Game Pictures](https://github.com/360900/tinkergame/wiki/Game-Pictures) and [Game-Desktop-Files](https://github.com/360900/tinkergame/wiki/Game-Desktop-Files).
 With the automatic mode above, both [Game Pictures](https://github.com/360900/tinkergame/wiki/Game-Pictures) and [Game-Desktop-Files](https://github.com/360900/tinkergame/wiki/Game-Desktop-Files) are auto-generated or downloaded if missing.
 
-![tinkergame Game Launcher](https://github.com/frostworx/repo-assets/blob/master/pics/stl-gamelauncher.jpg)
+![tinkergame Game Launcher](images/Game-Launcher.png)

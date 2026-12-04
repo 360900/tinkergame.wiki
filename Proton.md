@@ -5,7 +5,7 @@ The Proton version can be picked in the Quick settings tab of the [Main Menu](ht
 or directly in the [Proton Category Menu](https://github.com/360900/tinkergame/wiki/Category-Menus) *(see picture)*.
 The category menu also supports [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)!
 
-![tinkergame proton category](https://github.com/frostworx/repo-assets/blob/master/pics/proton-category.jpg)
+![tinkergame proton category](images/Proton.png)
 
 * [Backup Support](https://github.com/360900/tinkergame/wiki/Backup-Support): optionally automatically backup/restore the [SteamUser](https://github.com/360900/tinkergame/wiki/SteamUser) directory per Proton game *(also via [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections))*
 * [Proton Autoupdate](https://github.com/360900/tinkergame/wiki/Proton-Autoupdate): optionally Download/Install/Enable version bumps of custom and/or regular Proton version per game
@@ -39,8 +39,6 @@ Also category related but located in a different category internally:
   * [X64dbg](https://github.com/360900/tinkergame/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg *(also via [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections))*
 
 -  [Vkd3d](https://github.com/360900/tinkergame/wiki/Vkd3d): easily configure all available vkd3d-proton options
-
-
 
 Also category related but only available manually:
 * [GFWL/xlive](https://github.com/360900/tinkergame/wiki/GFWL): automatic support for games using GFWL

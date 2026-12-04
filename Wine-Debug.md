@@ -4,4 +4,4 @@ Wine Debug flags can be easily configured via GUI, using the "Wine debug channel
 
 See the [WineHQ](https://wiki.winehq.org/Debug_Channels) documentation on the different debug channels.
 
-![Wine-Debug](https://github.com/frostworx/repo-assets/blob/master/pics/wine-debug-channel.jpg)
+![Wine-Debug](images/Wine-Debug.png)

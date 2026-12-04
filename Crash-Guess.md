@@ -11,4 +11,3 @@ or simply to exit for now.
 ## Crash-Guess Help-Url
 The same requester also has a dropdown menu, from which a [Help-Url](https://github.com/360900/tinkergame/wiki/Help-Url) can be selected to open in the browser automatically when "retry" is chosen.
 
-![crash-guess](https://github.com/frostworx/repo-assets/blob/master/pics/crash-guess.jpg)

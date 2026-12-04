@@ -11,4 +11,4 @@ which in turn can be configured in the [Default Menu](https://github.com/360900/
 
 This menu supports [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)!
 
-![Game Menu](https://github.com/frostworx/repo-assets/blob/master/pics/Game-Menu.jpg)
+![Game Menu](images/Game-Menu.png)

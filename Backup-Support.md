@@ -10,8 +10,6 @@ A `backup-timestamp` file with the current epoch time is written in the same dir
 
 A `STLCFGDIR/backup/steamuser/title/$GAMETITLE` symlink pointing to it will be created as well.
 
-![Backup-Support](https://github.com/frostworx/repo-assets/blob/master/gifs/Backup-Support.gif)
-
 Files and directories can be excluded from the backup, by either adding them into the per-game
 `STLCFGDIR/backup/exclude/exclude-$AID.txt`
 or into the global 

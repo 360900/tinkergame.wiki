@@ -10,8 +10,6 @@ It also
 - shows if editable game config files are found
 - and displays the overall [ProtonDB Rating](https://github.com/360900/tinkergame/wiki/ProtonDB-Rating)
 
-![Wait Requester](https://github.com/frostworx/repo-assets/blob/master/pics/Wait-Requester.jpg)
-
 # [timeout](https://github.com/360900/tinkergame/wiki/Wait-Requester#timeout)
 
 The [Wait requester](#Wait-requester) will wait `WAITEDITOR` seconds for user input *(either Space or the `OK` button)*
@@ -29,7 +27,6 @@ The Wait Requester can also be altered via [Command Line](https://github.com/360
 - skip the Wait Requester temporarily _(*1)_ for all upcoming games
 - unskip the temporary(*1) waitrequester skip
         _(only useful if a temporary skip was activated before)_
-
 
 *1: The Wait Requester is automatically skipped if the file `/dev/shm/tinkergame/SWR.txt` does exist.
 This file is created when skipping the Wait Requester via command line

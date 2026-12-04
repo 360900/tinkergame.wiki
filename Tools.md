@@ -3,7 +3,7 @@
 `Tools` is one of the available [Category Menus](https://github.com/360900/tinkergame/wiki/Category-Menus)
 This category menu supports [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)!
 
-![Tools](https://github.com/frostworx/repo-assets/blob/master/pics/Tools.jpg)
+![Tools](images/Tools.png)
 
 * [Boxtron](https://github.com/360900/tinkergame/wiki/Boxtron): support via `DOSBox` [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections)
 * [Conty](https://github.com/360900/tinkergame/wiki/Conty): automatically start 32-bit games using the container Conty *(also via [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections))*

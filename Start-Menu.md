@@ -10,5 +10,5 @@ Options are:
 - [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu)
 - [Editor Menu](https://github.com/360900/tinkergame/wiki/Editor-Menu)
 
-![Start-Menu](https://github.com/frostworx/repo-assets/blob/master/pics/Start-Menu.jpg)
+![Start-Menu](images/Global-Menu.png)
 

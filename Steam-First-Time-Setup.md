@@ -25,7 +25,6 @@ The file does not exist though; it is temporarily auto-created and removed direc
 This command is called as long as the first command is not finished yet, and its only function is to
 update the current installation state for the Steam status requester.
 
-
 The functionality in **tinkergame** requires some modifications *(but also offers additional options)*:
 
 # Regular-First-Time-Setup
@@ -66,8 +65,6 @@ and finally, the `iscriptevaluator` install process is started using the modifie
 While `EVALSC` is running, Steam repeatedly triggers the `GECUST` command to fetch the Installation Status for the Steam Requester.
 This works the same way in **tinkergame** with the additional feature that the currently running Installation exe is shown inside the same Steam Requester as well.
 
-![first-time-setup](https://github.com/frostworx/repo-assets/blob/master/pics/first-time-setup.jpg)
-
 5) **When the installation is finished, the start process continues as usual**
 
 # Custom-First-Time-Setup
@@ -79,8 +76,6 @@ The `CUSTOM` variant is basically identical to the `REGULAR` one; the decision o
 
 A [Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) and the [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix) inside can be simply recreated for a game, either with the "Reset Wine prefix" row in the Fix problems tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
 or via the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line).
-
-![Ask_Recreate_Compatdata](https://github.com/frostworx/repo-assets/blob/master/pics/Ask_Recreate_Compatdata.jpg)
 
 The [First-Time-Setup](https://github.com/360900/tinkergame/wiki/Steam-First-Time-Setup) is automatically executed as well -
 either as [Regular First-Time-Setup](https://github.com/360900/tinkergame/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) or as [Custom First-Time-Setup](https://github.com/360900/tinkergame/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup).
@@ -106,7 +101,6 @@ The priority between `REGULAR` and `CUSTOM` depends on the launch constellation 
    - if only the `CUSTOM` file exists, it will be used
    - if an `ADDON` file exists in the "addon" subdirectory as well, it will be started after the previous one
 
-
 # Create Custom-First-Time-Setup
 **tinkergame** offers the option to also create a First-Time-Setup Evaluator Script via GUI, either started via the "Steam first run setup" row in the Extras tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
 or via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) *(see the GAME section of `tinkergame help`)*.
@@ -122,7 +116,7 @@ When done with selecting packages, one can choose from the following options:
 - `SAVE AS CUSTOM` *(The created file will be saved as a `CUSTOM` file for further use)*
 - `INSTALL WITHOUT SAVING` *(The created file will be used immediately for installation without storing it permanently)*
 
-![CreateCustomEvaluatorScript](https://github.com/frostworx/repo-assets/blob/master/pics/CreateCustomEvaluatorScript.jpg)
+![CreateCustomEvaluatorScript](images/Steam-First-Time-Setup.png)
 
 **If a valid writeable path is given on the command line instead of a template, the created file will be stored under that filename!**
 

@@ -4,6 +4,6 @@ The Global Menu covers all global configuration options, which are used for all 
 
 Too many options to list them here.
 
-![Global Menu](https://github.com/frostworx/repo-assets/blob/master/pics/Global-Menu.jpg)
+![Global Menu](images/Global-Menu.png)
 
 This menu supports [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)!

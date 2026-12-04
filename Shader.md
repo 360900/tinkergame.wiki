@@ -3,7 +3,7 @@
 `Shader` is one of the available [Category Menus](https://github.com/360900/tinkergame/wiki/Category-Menus)
 This category menu supports [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)!
 
-![Shader](https://github.com/frostworx/repo-assets/blob/master/pics/Shader.jpg)
+![Shader](images/Shader.png)
 
 For detailed Shader information, see also:
 

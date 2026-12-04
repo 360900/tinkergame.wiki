@@ -49,8 +49,6 @@ Vortex 1.8.0 and above require .NET 6, but Vortex can install it itself. On firs
 
 ## Installation
 
-![Install Vortex GUI](https://github.com/frostworx/repo-assets/blob/master/pics/InstallVortexGui.jpg)
-
 ### Latest Stable
 Vortex can be installed *(without starting it)* via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) _(see the MODS section of `tinkergame help`)_.
 
@@ -93,9 +91,7 @@ Most of the Vortex options can either be configured via the "Launch Vortex mod m
 or from the Vortex [Category Menu](https://github.com/360900/tinkergame/wiki/Category-Menus).
 This category menu supports [GUI-Columns](https://github.com/360900/tinkergame/wiki/Gui-Columns)!
 
-![Vortex Category](https://github.com/frostworx/repo-assets/blob/master/pics/VortexCategory.jpg)
-
-![Vortex Options](https://github.com/frostworx/repo-assets/blob/master/pics/VortexOptions.jpg)
+![Vortex Category](images/Vortex.png)
 
 ##### Starting Vortex
 Vortex can be used without any **tinkergame** configuration and will work out of the box with zero configuration. Should you encounter issues, it is recommended to check for Wine compatibility issues and to use the most recent version of GE-Proton that you can.
@@ -117,17 +113,12 @@ Enable `USEVORTEX` in the [Game Menu](https://github.com/360900/tinkergame/wiki/
 A Vortex GUI, where one can enable/disable Vortex for all supported and installed games, can be opened
 from the [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line) _(see the MODS section of `tinkergame help`)_.
 
-![vortex-list-GUI](https://github.com/frostworx/repo-assets/blob/master/pics/vortex-list-gui.jpg)
-
 It is not possible from here to disable Vortex for Games which have it enabled via [Steam Collection](https://github.com/360900/tinkergame/wiki/Steam-Collections).
 In that case simply remove it regularly from the Steam Collection using the Steam Client.
 
 ##### Vortex in the Mods tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu)
 
 ##### Vortex [Tray-Icon](https://github.com/360900/tinkergame/wiki/Tray-Icon)
-
-### tinkergame Vortex gif
-![tinkergame Vortex in action](https://github.com/frostworx/repo-assets/blob/master/gifs/stl-vortex.gif)
 
 ### Vortex Stages
 

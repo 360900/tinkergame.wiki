@@ -15,7 +15,7 @@ The following options and components can be configured. The list is pretty incom
 * [Pause-Unpause](https://github.com/360900/tinkergame/wiki/Pause-Unpause): option to Pause/Unpause specific processes on game start/stop
 * [Standalone-Launcher](https://github.com/360900/tinkergame/wiki/Standalone-Launcher): easily start any linux or windows exe with its own **tinkergame** configs automatically 
 
-![Misc](https://github.com/frostworx/repo-assets/blob/master/pics/Misc.jpg)
+![Misc](images/Misc.png)
 
 Also category related but available in the Extras tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu):
 

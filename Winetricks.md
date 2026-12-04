@@ -18,9 +18,7 @@ From the command line: `tinkergame wine components <appid>`.
 For dotnet installation problems see [DotNet](https://github.com/360900/tinkergame/wiki/DotNet)
 
 ## Category and Proton selection
-A nice winetricks configuration GUI, where packages and the Proton version can be selected, can also be opened directly from the main settings menu:
-
-![winetricks configuration GUI](https://github.com/frostworx/repo-assets/blob/master/pics/winetricks-gui1.jpg)
+A nice winetricks configuration GUI, where packages and the Proton version can be selected, can also be opened directly from the main settings menu.
 
 Following options are available:
 By default, the [Proton](https://github.com/360900/tinkergame/wiki/Proton)/[Wine](https://github.com/360900/tinkergame/wiki/Wine) used for installing packages into the [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix) is the same one the game currently uses.
@@ -36,6 +34,4 @@ Using the `INSTALL` button, it is possible to install all selected packages at o
 
 ## Package selection
 The package selection GUI looks more or less like the original winetricks counterpart.
-
-![winetricks configuration GUI](https://github.com/frostworx/repo-assets/blob/master/pics/winetricks-gui2.jpg)
 

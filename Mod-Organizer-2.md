@@ -119,7 +119,7 @@ There are several more [Command Line](https://github.com/360900/tinkergame/wiki/
 ## Configuration
 ### Overview
 
-![Mod-Organizer 2 Options](https://github.com/frostworx/repo-assets/blob/master/pics/Mod-Organizer-2.jpg)
+![Mod-Organizer 2 Options](images/Mod-Organizer-2.png)
 
 Although TinkerGame automatically configures much of ModOrganizer 2 for you, there are several configuration options available in the [Cateogry Menu](https://github.com/360900/tinkergame/wiki/Category-Menus) to give you extra flexibility. Some of the configuration options include:
 - Changing the default Standalone Mode [Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) path (the default is typically `~/.config/tinkergame/mo2/compatdata/`).

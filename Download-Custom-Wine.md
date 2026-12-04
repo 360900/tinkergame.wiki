@@ -17,7 +17,7 @@ Currently the following Wine builds are available:
 - [Kron4ek Wine](https://github.com/Kron4ek/Wine-Builds)
 - [Lutris Wine](https://github.com/lutris/wine)
 
-![Download-Custom-Wine](https://github.com/frostworx/repo-assets/blob/master/pics/Download-Custom-Wine.jpg)
+![Download-Custom-Wine](images/Download-Custom-Wine.png)
 
 Once downloaded, Wine builds can be used with games. You can choose to use Wine instead of Proton on the Game Menu by enabling the Wine checkbox under the Wine options. From here you can choose your Wine build that you want to use. By default, TinkerGame will attempt to use the Steam Linux Runtime with your game, but you can disable this by toggling the "Use Steam Linux Runtime" checkbox, the same as for Proton games.
 
