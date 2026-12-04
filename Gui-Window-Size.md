@@ -2,10 +2,8 @@
 
 When `SAVESETSIZE` is enabled in the [Global Config](https://github.com/360900/tinkergame/wiki/Configuration-Files#Global-Config) *(e.g. via [Global Menu](https://github.com/360900/tinkergame/wiki/Global-Menu))* *(by default it is)*, resolution changes of every **tinkergame** window are automatically saved
 when the corresponding window is closed. This function requires xwininfo to work.
-The config files are either used globally or per game, depending on the configuration:
-if `USEGENGUICFG` is disabled, the window sizes are stored per game into `$STLGUIDIR/${SCREENRES}/${AID}/$WINDOWTITLE.conf`
-using `$STLGUIDIR/${SCREENRES}/template/$WINDOWTITLE.conf` as template;
-if `USEGENGUICFG` is enabled, only `$STLGUIDIR/${SCREENRES}/template/$WINDOWTITLE.conf` is used.
+The window sizes are stored per game into `$STLGUIDIR/${SCREENRES}/${AID}/$WINDOWTITLE.conf`,
+using `$STLGUIDIR/${SCREENRES}/template/$WINDOWTITLE.conf` as template.
 
 If the template config `$STLGUIDIR/${SCREENRES}/template/$WINDOWTITLE.conf` is not available yet either, **tinkergame** checks if it has its own system-wide
 template in `/usr/share/tinkergame/guicfgs/${SCREENRES}/template/$WINDOWTITLE.conf`.

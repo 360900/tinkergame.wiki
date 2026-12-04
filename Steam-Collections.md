@@ -18,7 +18,7 @@ or in the [system-wide](https://github.com/360900/tinkergame/wiki/Configuration-
 where some collection files are already preconfigured *(list might not always be up to date)*:
 
 - **Backup** The [SteamUser](https://github.com/360900/tinkergame/wiki/SteamUser) files are automatically stored in the [Backup](https://github.com/360900/tinkergame/wiki/Backup-Support)
-- **BlockInternet** game is started with access to the internet blocked. [Block Internet](https://github.com/360900/tinkergame/wiki/Block Internet)
+- **BlockInternet** game is started with access to the internet blocked. [Block Internet](https://github.com/360900/tinkergame/wiki/Block-Internet)
 - **Conty** [Conty](https://github.com/360900/tinkergame/wiki/Conty) container is used to start a 32bit game
 - **DLSS** [DLSS](https://github.com/360900/tinkergame/wiki/DLSS) enable all options required for DLSS
 - **DelCompat** [delete compatdata](https://github.com/360900/tinkergame/wiki/Compatdata-Delete) before game launch
@@ -55,7 +55,7 @@ All settings which are also configured in `$STLGAMECFG` are overridden *(but not
 
 The function can be disabled per game with the option `CHECKCOLLECTIONS` in the [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu)
 
-The same function also checks if a script with the same name *(".sh" suffix expected)* as the Steam collection is in the global `GLOBALTWEAKCMDDIR` and in the user `TWEAKCMDDIR`.
+The same function also checks if a script with the same name *(".sh" suffix expected)* as the Steam collection is in `TWEAKCMDDIR` *(`~/.config/tinkergame/tweaks/cmd`)*.
 When found, it is executed before the game with the following 3 command line parameters
  1) SteamAppID
  2) Game directory

@@ -35,9 +35,10 @@ and an optional "proton version name" can be entered in a separate field.
 
 ###### [Download Custom Proton](https://github.com/360900/tinkergame/wiki/Download-Custom-Proton)
 
-###### Automatic Proton version
-Using the variable `WANTPROTON` in configs and tweaks, it is possible to automatically request a specific proton version to be used with the corresponding game.
-If `AUTOPULLPROTON` is enabled *(it is by default)* **tinkergame** will automatically download the specific proton version and install it.
+###### Missing Proton version
+If the Proton version set with `USEPROTON` in a game config or tweak isn't installed, **tinkergame** uses the newest installed version of the same series *(for GE builds, the newest installed GE build)* and saves it to the game config.
+If there is none, it uses the newest official Proton when `AUTOLASTPROTON` is enabled, or asks which version to use.
+A missing Proton Experimental is replaced by the installed one.
 
 ###### Switching the Proton version for all games using **tinkergame**
 This can be simply done via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line), by setting the `USEPROTON` option for all games at once *(see `tinkergame help`)*.

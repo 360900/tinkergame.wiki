@@ -144,7 +144,7 @@ Every option TinkerGame reads from its [Configuration Files](https://github.com/
 | `REDIRSTEAMUSER` | steamuser redirect mode | Per game | `disabled` | Mode how to handle the steamuser directory on compatdata redirect |
 | `ONLYPROTMAJORREDIRECT` | Only redirect for major Proton versions | Per game | `0` | redirect will only create new compatdata directories for major Proton version changes, such as Proton 8.0, and will ignore minor fix versions, such as Proton 8.0-3c -- Back up any existing compatdatas before using this option |
 | `AUTOBUMPGE` | Keep custom Proton up to date | Per game | `1` | Once a day at most, download the newest GE-Proton or CachyOS Proton and switch this game to it |
-| `AUTOBUMPPROTON` | Auto last Proton | Per game | `0` | Update Proton automatically to the latest version |
+| `AUTOBUMPPROTON` | Keep official Proton up to date | Per game | `0` | Switch this game to the newest installed official Proton |
 | `BACKUPSTEAMUSER` | Backup steamuser | Per game | `0` | Backup non-empty steamuser directories from the game pfx |
 | `RESTORESTEAMUSER` | Restore steamuser mode | Per game | `none` | When is the steamuser data supposed to be restored from an existing backup |
 | `USESUSYM` | steamuser symlink | Per game | `0` | symlink the steamuser directory |
