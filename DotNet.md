@@ -16,7 +16,7 @@ The only options I currently see are
 - roll a custom Proton with an up-to-date vanilla Wine
 
 There doesn't seem to be any pre-compiled custom Proton with vanilla Wine.
-I uploaded a self-rolled _(using TKG)_ proton without staging `wine-6.17.r0.ga8583acae95 ( TkG Plain Esync )` [here](https://github.com/sonic2kk/steamtinkerlaunch-tweaks/releases/tag/Proton-6.17-STL-1)
+A self-rolled _(using TKG)_ Proton without staging `wine-6.17.r0.ga8583acae95 ( TkG Plain Esync )` is available [here](https://github.com/sonic2kk/steamtinkerlaunch-tweaks/releases/tag/Proton-6.17-STL-1)
 which installs dotnet48 correctly _(no changes were made to the original source code)_.
 I'll use this as the default dotnet Proton version for [Vortex](https://github.com/360900/tinkergame/wiki/Vortex) and possibly also [Mod-Organizer 2](https://github.com/360900/tinkergame/wiki/Mod-Organizer-2)
 until an official Proton version with a compatible Wine version is available.

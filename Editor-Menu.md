@@ -3,7 +3,7 @@
 The Editor Menu is a small file selection requester that gives configuration options for the selected files. It can be opened
 - from the "Edit config files" row in the Extras tab of the [Main Menu](https://github.com/360900/tinkergame/wiki/Main-Menu),
 - directly as [Start Menu](https://github.com/360900/tinkergame/wiki/Start-Menu)
-- or via [Command Line](https://github.com/frostworx/wiki/Command-Line).
+- or via [Command Line](https://github.com/360900/tinkergame/wiki/Command-Line).
 
 Available options are:
 - the selected files can be opened with a text editor *(see #texteditor)*

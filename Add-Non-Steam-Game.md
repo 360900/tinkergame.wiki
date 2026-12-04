@@ -173,7 +173,7 @@ You could use these functions to write your own script to generate the Non-Steam
 If you know how to modify the `shortcuts.vdf` file, this means you could generate your own AppID and overwrite the file.
 
 #### Getting all Non-Steam Game AppIDs
-There is a [GitHub Gist](https://gist.github.com/sonic2kk/4a3383b401931a171a4addc29bdf903f) (written by me, sonic2kk) that allows you to get all of the AppIDs for Non-Steam Game shortcuts. You can find out what games these correspond to by pasting the AppID into the Steam Client search bar, as Steam also allows you to search for games by AppID.
+There is a [GitHub Gist](https://gist.github.com/sonic2kk/4a3383b401931a171a4addc29bdf903f) by sonic2kk that allows you to get all of the AppIDs for Non-Steam Game shortcuts. You can find out what games these correspond to by pasting the AppID into the Steam Client search bar, as Steam also allows you to search for games by AppID.
 
 In future, functionality related to this is planned to be incorporated into TinkerGame.
 
