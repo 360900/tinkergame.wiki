@@ -64,7 +64,7 @@ You can start ModOrganizer 2 either in [Standalone Mode](#Standalone-Mode) or [G
 Standalone Mode is good for generic mod configuration and setup, as it can be used without closing TinkerGame, whereas Game Mode is good for launching your game from ModOrganizer 2.
 
 ### Game Mode
-In Game Mode, ModOrganizer 2 is started inside the game [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix)/[Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) using the same [Proton Version](https://github.com/360900/tinkergame/wiki/Proton-Versions) that your game uses. To use Game Mode, ModOrganizer 2 is started by launching your game with TinkerGame. You will be prompted after starting your game to use ModOrganizer in [`MO2 GUI` mode](https://github.com/360900/tinkergame/wiki/Mod-Organizer-2#MO2-Modes).
+In Game Mode, ModOrganizer 2 is started inside the game [Wineprefix](https://github.com/360900/tinkergame/wiki/Wineprefix)/[Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) using the same [Proton Version](https://github.com/360900/tinkergame/wiki/Proton-Versions) that your game uses. To use Game Mode, ModOrganizer 2 is started by launching your game with TinkerGame. You will be prompted after starting your game to use ModOrganizer in [`MO2 GUI` mode](https://github.com/360900/tinkergame/wiki/Mod-Organizer-2#gui).
 
 You can start ModOrganizer 2 through Game Mode by either enabling ModOrganizer 2 in the Game Menu, or using a Steam Collection. Note that ModOrganizer 2 options will not be available unless you have installed it.
 
@@ -121,30 +121,29 @@ There are several more [Command Line](https://github.com/360900/tinkergame/wiki/
 
 ![Mod-Organizer 2 Options](images/Mod-Organizer-2.png)
 
-Although TinkerGame automatically configures much of ModOrganizer 2 for you, there are several configuration options available in the [Cateogry Menu](https://github.com/360900/tinkergame/wiki/Category-Menus) to give you extra flexibility. Some of the configuration options include:
+Although TinkerGame automatically configures much of ModOrganizer 2 for you, there are several configuration options available in the [Category Menu](https://github.com/360900/tinkergame/wiki/Category-Menus) to give you extra flexibility. Some of the configuration options include:
 - Changing the default Standalone Mode [Compatdata](https://github.com/360900/tinkergame/wiki/Compatdata) path (the default is typically `~/.config/tinkergame/mo2/compatdata/`).
 - The [Proton Version](https://github.com/360900/tinkergame/wiki/Proton-Versions) for the standalone mode can be configured (the default is typically the same version Game Mode uses).
   - ModOrganizer 2 is mostly compatible with Wine's Mono implementation, but some versions of Proton use custom Wine themes that may cause graphical glitches. To fix this, you can use [Winecfg](https://github.com/360900/tinkergame/wiki/Winecfg) to disable custom themes, or change the theme that ModOrganizer 2 uses (several very cool ones are built-in at the time of writing).
 - You can enable/disable ModOrganizer per-game, allowing you to disable it for games you no longer wish to use it with. You can set MO2 to either "`disabled`" or "`gui`". This can also be useful for troubleshooting games to ensure they work without ModOrganizer 2.
-- The timeout (in seconds) of the requester dialog asking how to start ModOrganizer (see [MO2 Requester](https://github.com/360900/tinkergame/wiki/Mod-Organizer-2#MO2-Requester)).
+- The timeout (in seconds) of the requester dialog asking how to start ModOrganizer (see [MO2 Requester](https://github.com/360900/tinkergame/wiki/Mod-Organizer-2#mo2-wait-requester)).
 
 ### MO2 Wait Requester
-
-![image](https://user-images.githubusercontent.com/7917345/191867304-7903fbe1-c00d-4226-80a3-bfe55106992b.png)
 
 The timeout value (`WAITMO2`) for the ModOrganizer 2 wait requester dialog is `2`. If the configured value is greater than `0`  and `MO2MODE` is not `disabled`, a requester dialog will open when you start your game. If the Wait Requester times out, the selected ModOrganizer 2 mode (`MO2MODE`) will be used automatically.
 
 If you want to disable the Wait Requester, you can set the ModOrganizer 2 timeout value (`WAITMO2`) to `0` in the Game Menu or the Per-Game Config File. When this is zero, TinkerGame will use the selected ModOrganizer 2 mode without showing the Wait Requester.
 
-For example, if you configured `MO2MODE` as `silent`, if `MO2WAIT` was set to `0` then TinkerGame would always start ModOrganizer 2 in silent mode. If you ever wanted to enable the Wait Requester again, you can set the timeout to a value above `0`.
+For example, if you configured `MO2MODE` as `silent`, if `WAITMO2` was set to `0` then TinkerGame would always start ModOrganizer 2 in silent mode. If you ever wanted to enable the Wait Requester again, you can set the timeout to a value above `0`.
 
 ### Files
 As there is no _(?)_ official way to list all games supported by ModOrganizer 2 with each name and [SteamAppID](https://github.com/360900/tinkergame/wiki/SteamAppID), TinkerGame ships and utilizes its own _hardcoded_ list of supported games in an attempt to improve further automation. TinkerGame can list the **name**, **[SteamAppID](https://github.com/360900/tinkergame/wiki/SteamAppID)** and the **Nexus Mods `gamename`** (used to categorize the Nexus Mods downloads) for each supported game.
 
 The hardcoded list of supported games can be found in the global `misc` directory of your TinkerGame installation. Common locations include:
-- Package Manager: `/usr/share/tinkergame/misc/mo2games.txt`.
-- Steam Deck/ProtonUp-Qt: `~/tg/prefix/misc/mo2games.txt`.
-- Flatpak: `~/.var/lib/tinkergame/misc/mo2games.txt`.
+- System-wide install: `/usr/share/tinkergame/misc/mo2games.txt`.
+- User install: `~/.local/share/tinkergame/misc/mo2games.txt`.
+- Steam Deck: `~/tg/prefix/misc/mo2games.txt`.
+- ProtonPlus: `compatibilitytools.d/TinkerGame/misc/mo2games.txt` in your Steam folder.
 
 This list will need to be updated when MO2 adds support for new games, or when a [SteamAppID](https://github.com/360900/tinkergame/wiki/SteamAppID) is missing in the list. Some games have different ids in different countries.
 
@@ -163,7 +162,7 @@ If this issue is happening for you in Standalone Mode but **not** in Game Mode, 
 ### Re-Creating Prefix and Preserving Mods
 There can be instances where the ModOrganizer 2 prefix gets corrupted, and by default mods are stored to this prefix. A tell-tale sign of a corrupted prefix is the error `wine: could not load kernel32.dll, status c0000135`. Fortunately, the solution is very straightforward.
 1. Change your ModOrganizer 2 Proton version in the Global Menu to a version that you know will work (Proton 9 or newer, see [Proton Requirements](#proton-requirements))
-2. Go to `~/.config/tinkergame/mo2`, this is where the ModOrganizer 2 prefix is created - Note that this path may be different on Flatpak
+2. Go to `~/.config/tinkergame/mo2`, this is where the ModOrganizer 2 prefix is created
 3. Rename the existing prefix so that a new prefix can be generated
 4. Start ModOrganizer 2 from the command line *(see the MODS section of `tinkergame help`)*. Alternatively, using the "Launch Mod Organizer 2" row in the Mods tab of the Main Menu should work as well.
 5. ModOrganizer 2 should open, follow the steps and select an empty instance and then close MO2
@@ -183,7 +182,7 @@ You'll need to find values for the following variables (paths must be absolute):
 
 After this, you'll need to get the path to the ModOrganizer 2 Proton's `proton` script. For example:
 - If you selected GE-Proton8-20 and installed it with ProtonUp-Qt before selecting it in the Global Menu, it would go to `/home/gaben/.local/share/Steam/compatibilitytools.d/GE-Proton8-20/proton`.
-- If the Proton version was downloaded by TinkerGame, it will be under TinkerGame's internal Proton folder. For Non-Flatpak builds, this is typically `$HOME/.config/tinkergame/proton/custom/ProtonVersion`.
+- If the Proton version was downloaded by TinkerGame, it will be under TinkerGame's internal Proton folder. This is typically `$HOME/.config/tinkergame/proton/custom/ProtonVersion`.
 
 You can check the MO2 Proton version in the global config file or the Global Menu.
 

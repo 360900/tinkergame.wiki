@@ -33,8 +33,6 @@ And that's basically it, stranger! If you find any corrections that need to be m
 ### Committee of Zero Patches (STEINS;GATE, CHAOS;HEAD NOAH, etc)
 It is possible to install the [Committee of Zero](http://sonome.dareno.me/) patches for various MAGES visual novel games using TinkerGame. This can be done with the One-Time Run menu, using a vanilla Proton build and the "Use Custom Executable Directory as Working Directory" checkbox.
 
-![image](https://user-images.githubusercontent.com/7917345/216783419-dcbd6493-3236-4283-ac2e-eaf5fc362dbb.png)
-
 The following patches have been confirmed to work with TinkerGame on Linux Desktop and Steam Deck (though the other Committee of Zero patches should work too):
 - CHAOS;HEAD NOAH (Steam, GOG release untested)
 - STEINS;GATE
@@ -145,7 +143,7 @@ The fix for this is to symlink your game folder from this location to the equiva
 As an example, if you're modding "The Elder Scrolls V: Skyrim Special Edition" (489830), once Skyrim Script Extender (SKSE) is installed you could do the below steps to accomplish this. If you're modding another game, such as Fallout 4, the same should apply but the folder names will likely be different.
 1. In your file manager, go to the Vortex prefix and navigate to `drive_c/users/steamuser/AppData/Local` - You should then find a `Skyrim Special Edition` folder here containing two files: `plugins.txt` and `loadorder.txt`
     - If you're unsure where the Vortex prefix is, TinkerGame can print its full path *(see the MODS section of `tinkergame help`)*
-    - The default path is usually `~/.config/tinkergame/vortex/compatdata/pfx` (may be different on Flatpak)
+    - The default path is usually `~/.config/tinkergame/vortex/compatdata/pfx`
 2. In another file manager window, go to your Skyrim game prefix and navigate to the same `drive_c/users/steamuser/AppData/Local` directory
     - If you're unsure where the Skyrim prefix is, TinkerGame can look up the game's compatdata path by name or AppID *(see the GET section of `tinkergame help`)*
     - Generally speaking, the path to the prefix is usually `/path/to/steamapps_with_game/compatdata/game_appid/pfx`, though on Steam Deck this may be different due to a long-standing Steam Client bug

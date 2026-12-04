@@ -4,16 +4,7 @@ The [Wine Discord IPC Bridge](https://github.com/0e4ef622/wine-discord-ipc-bridg
 
 TinkerGame can automate this process using `USE_WDIB` in the [Game Menu](https://github.com/360900/tinkergame/wiki/Game-Menu) and [Default Menu](https://github.com/360900/tinkergame/wiki/Default-Menu).
 
-<details><summary>Screenshots</summary><p>
-
-![image](https://user-images.githubusercontent.com/26621899/183982359-f20e78b2-5604-49cf-a8b1-26918443ea6f.png)
-
-![image](https://user-images.githubusercontent.com/26621899/183982439-4a7c64e0-c076-42cd-a141-5fd67a638875.png)
-
-![image](https://user-images.githubusercontent.com/26621899/183981457-d6fe7303-9148-4361-9476-10c9ab28c3e1.png)
-
-
-</p></details>
+`USE_WDIB` is in the Tools category.
 
 ## WDIB with Flatpak
 
@@ -35,8 +26,6 @@ echo 'L %t/discord-ipc-0 - - - - app/com.discordapp.Discord/discord-ipc-0' > ~/.
 systemctl --user enable --now systemd-tmpfiles-setup.service
 ```
 
-Flatpak Steam may or may not need [permission](https://flathub.org/apps/details/com.github.tchx84.Flatseal) to access `$XDG_RUNTIME_DIR/app/com.discordapp.Discord/` and a symlink at its own `$XDG_RUNTIME_DIR` in `/run/user/$UID/app/com.valvesoftware.Steam/discord-ipc-0` pointing to `/run/user/$UID/app/com.discordapp.Discord/discord-ipc-0`.
-
 </p></details>
 
 ## Caveats to WDIB
@@ -47,7 +36,7 @@ First of all, it only works with games that officially support Rich Presence Dat
 
 Second, it has been tested on certain systems (currently mainly affects Arch-based distributions) to sometimes prevent the launching of the game until the pipe terminal window is closed.
 
-Lastly, there may be issues involving mixing and matching of native vs flatpak Steam and Discord.
+Lastly, there may be issues with Flatpak Discord.
 
 ## Alternative (rpc-wine)
 
@@ -58,10 +47,10 @@ You can also use the older [rpc-wine](https://github.com/mellowagain/rpc-wine) b
 3. Add the dll path to the game's [environment variable](https://github.com/360900/tinkergame/wiki/ENV-Variables) (`WINEDLLPATH=$WINEDLLPATH:/path/to/discord-rpc/bin64:/path/to/discord-rpc/bin32`)
 4. Add the dll override `discord-rpc=n,b` (can also be added manually using winetricks/protontricks)
 
-<details><summary>Example</summary><p>
+For example, with rpc-wine extracted to `~/Applications/discord-rpc`, `~/.config/tinkergame/gamecfgs/customvars/global-custom-vars.conf` would contain:
 
-![image](https://user-images.githubusercontent.com/26621899/183972310-28cb938d-54e1-4055-994f-2c0d328b2636.png)
+```sh
+WINEDLLPATH=$WINEDLLPATH:/home/user/Applications/discord-rpc/bin64:/home/user/Applications/discord-rpc/bin32
+```
 
-![image](https://user-images.githubusercontent.com/26621899/183984315-5bb1bcc1-7f7a-41f8-af55-070906bd7ab0.png)
-
-</p></details>
+and the game's "Wine DLL overrides" (`STLWINEDLLOVERRIDES`, Wine category) would be `discord-rpc=n,b`.
