@@ -29,7 +29,7 @@ A native Steam installation is required.
 | `jq` | |
 | `xxd` | Part of `vim` on some distributions. |
 | `xprop`, `xrandr`, `xwininfo` | `x11-utils` and `x11-xserver-utils` on Debian/Ubuntu. |
-| `switcheroo-control` | Enable its service if your distribution does not: `sudo systemctl enable --now switcheroo-control`. |
+| `switcheroo-control` | Finds the [dedicated GPU](https://github.com/360900/tinkergame/wiki/Dedicated-GPU). On PCs with more than one GPU, the installer and TinkerGame offer to install it and enable its service. cardwire, which replaces it on Bazzite, works too. |
 
 Arch:
 ```sh

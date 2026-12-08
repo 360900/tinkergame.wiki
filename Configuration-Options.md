@@ -12,6 +12,7 @@ Every option TinkerGame reads from its [Configuration Files](https://github.com/
 | `MAXASK` | Max ask | Global | `3` | Show a hint on how to disable the settings requester per game after n rejected requesters |
 | `USENOTIFIER` | Enable notifier | Global | `1` | Enable notifier |
 | `CHECKTGUPDATE` | Tell me about new releases | Global | `1` | Once a day at most, check GitHub for a newer TinkerGame release |
+| `ASKSWITCHEROO` | Offer to set up switcheroo-control | Global | `1` | Ask to install or enable switcheroo-control when it keeps the dedicated GPU switch hidden |
 | `SAVESETSIZE` | Settings size autosave | Global | `1` | Automatically save current settings menu resolution on exit |
 | `STARTMENU` | Start menu | Global | `Menu` | The start menu used |
 | `HEADLINEFONT` | Headline size | Global | `larger` | The font size used in the headlines |
